@@ -48,6 +48,7 @@ def test_repair_is_not_accepted_without_passing_reference_controls(tmp_path,monk
         probes.append((image_id,label))
         return {'python':'3.8','packages':{'numpy':'1.24.4','pytest':'7.4.4' if label=='after' else '8.3.5'}}
     monkeypatch.setattr(module,'probe_versions',probe)
+    monkeypatch.setattr(module,'ensure_parent_image',lambda *args:SimpleNamespace(id='swebench/original:latest'))
     monkeypatch.setitem(sys.modules,'docker',SimpleNamespace(from_env=lambda **kwargs:SimpleNamespace(close=lambda:closed.append(True))))
     commands=[]
     class Run:
@@ -81,7 +82,7 @@ def test_repair_is_not_accepted_without_passing_reference_controls(tmp_path,monk
     assert entry['dependency_pins']=={'pytest':'7.4.4'}
     assert entry['status']==('candidate_pending_controls' if failure else 'gold_and_blank_controls_passed')
     assert (run_path/'repair_validation.json').exists()==(failure is None)
-    assert probes==[('sha256:source','before'),('sha256:repaired','after')] and closed==[True]
+    assert probes==[('sha256:source','before'),('sha256:repaired','after')] and closed==[True,True]
     dockerfile=(run_path/'build/Dockerfile').read_text()
     assert dockerfile.startswith('FROM sha256:source\n') and 'pytest==7.4.4' in dockerfile and 'numpy==' not in dockerfile
     assert all(command[0]!='pip' for command in commands)  # Never downgrade a host environment.

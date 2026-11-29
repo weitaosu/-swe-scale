@@ -2,6 +2,7 @@ scripts/cloud.py
 configs/agent.yaml
 src/swe_study/docker_storage.py
 src/swe_study/context_window.py
+src/swe_study/container_images.py
 src/swe_study/runtime.py
 src/swe_study/serving.py
 src/swe_study/storage.py
@@ -34,6 +35,7 @@ tests/test_cloud_validation.py
 tests/test_container_service.py
 tests/test_context_window.py
 tests/test_task_environment.py
+tests/test_container_images.py
 cloud/nersc/container_env.sh
 cloud/nersc/container_service.sh
 cloud/nersc/recover_containers.sh

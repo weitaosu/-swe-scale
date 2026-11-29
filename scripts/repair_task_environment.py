@@ -7,6 +7,28 @@ from swe_study.common import local_path,setup_environment,read_json,write_json,s
 from swe_study.audit import Run
 from swe_study.storage import StorageGuard
 from swe_study.docker_storage import require_storage
+from swe_study.container_options import pull_reference
+from swe_study.container_images import persist_images
+from swe_study.runtime import require_image_identity
+
+
+def ensure_parent_image(run,client,original,previous,guard):
+    """Fetch a missing original image and retain the recorded parent identity."""
+    import docker
+    try:
+        image=client.images.get(original)
+    except docker.errors.ImageNotFound:
+        digests=(previous or {}).get('base_repo_digests') or []
+        reference=digests[0] if digests else pull_reference(original)
+        guard.check(15*10**9)
+        run.command(['docker','pull',reference],guard=guard,timeout=1800)
+        image=client.images.get(reference)
+    if previous:
+        if previous.get('base_image')!=original:
+            raise ValueError('Recorded repair belongs to a different task image')
+        require_image_identity(image.id,previous['base_image_id'],
+                               'Original task image changed; repair preserved')
+    return image
 def dependency_pins(numpy_version=None,pytest_version=None):
     pins={}
     for name,version in [('numpy',numpy_version),('pytest',pytest_version)]:
@@ -103,9 +125,13 @@ def main(argv=None):
         require_storage();guard=StorageGuard();guard.check(2*10**9)
         task=yaml.safe_load((ROOT/'vendor/swe-bench-tasks/tasks'/a.instance_id/'task.yaml').read_text())
         original=task['image']
-        record=run.command(['docker','image','inspect',original],timeout=20)
-        source=json.loads(Path(record['stdout_path']).read_text())[0]
         manifest=read_json('manifests/image_overrides.json')
+        client=docker.from_env(timeout=120)
+        try:
+            source_image=ensure_parent_image(run,client,original,manifest['overrides'].get(a.instance_id),guard)
+            record=run.command(['docker','image','inspect',source_image.id],timeout=20)
+            source=json.loads(Path(record['stdout_path']).read_text())[0]
+        finally: client.close()
         if a.resume_repair:
             entry,reused_results,command_evidence=resume_candidate(a,pins,manifest,source)
             record=run.command(['docker','image','inspect',entry['image']],timeout=20)
@@ -113,7 +139,11 @@ def main(argv=None):
             if current['Id']!=entry['image_id']:
                 raise ValueError('Repaired image identity changed; pending repair preserved')
             client=docker.from_env(timeout=120)
-            try:after=probe_versions(client,current['Id'],run,'resumed')
+            try:
+                after=probe_versions(client,current['Id'],run,'resumed')
+                if any(after['packages'].get(name)!=version for name,version in pins.items()):
+                    raise ValueError('Pending repair no longer has the requested dependency versions')
+                persist_images(run,client,[current['Id']],guard)
             finally:client.close()
             if any(after['packages'].get(name)!=version for name,version in pins.items()):
                 raise ValueError('Pending repair no longer has the requested dependency versions')
@@ -146,9 +176,10 @@ def main(argv=None):
             record=run.command(['docker','image','inspect',tag],timeout=20)
             info=json.loads(Path(record['stdout_path']).read_text())[0]
             after=probe_versions(client,info['Id'],run,'after')
+            if any(after['packages'].get(name)!=version for name,version in pins.items()):
+                raise ValueError('Repaired task image did not retain the requested dependency versions')
+            persist_images(run,client,[info['Id']],guard)
         finally: client.close()
-        if any(after['packages'].get(name)!=version for name,version in pins.items()):
-            raise ValueError('Repaired task image did not retain the requested dependency versions')
         previous=manifest['overrides'].get(a.instance_id)
         if previous is not None: write_json(run.path/'previous_image_override.json',previous)
         entry={'base_image':original,'base_image_id':source['Id'],

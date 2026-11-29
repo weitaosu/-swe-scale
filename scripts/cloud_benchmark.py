@@ -17,6 +17,7 @@ from swe_study.benchmark import initialize_study,record_path,study_summary,grade
 from swe_study.evaluation import public_instance,merge_grading_metadata,export_predictions,load_grading_task
 from swe_study.storage import StorageGuard
 from swe_study.container_options import pull_reference
+from swe_study.container_images import persist_images
 
 
 @contextmanager
@@ -58,12 +59,15 @@ def prepare(run,row,state,suite):
         if previous:
             try:
                 for image_id in [previous['base_image_id'],previous['runtime_image_id']]: client.images.get(image_id)
+                persist_images(run,client,[previous['base_image_id'],previous['runtime_image_id']],guard)
                 print('Already prepared:',key);return
             except docker.errors.ImageNotFound: pass
         for condition in ('base','adapter'):
             attempt=record_path(state,suite,key,condition)
             if attempt.exists():
                 raise ValueError('A task with recorded predictions lost its prepared images; preserve/restore the exact image IDs before continuing')
+        if previous:
+            write_json(run.path/'previous_preparation.json',previous)
         task=load_grading_task(key)
         merge_grading_metadata(row,task)
         overrides=ROOT/'manifests/image_overrides.json'
@@ -97,6 +101,7 @@ def prepare(run,row,state,suite):
                             '--task-file',public],guard=guard,timeout=3600)
         runtime_run=child_path(result,'benchmark_runtime_prepare')
         runtime=read_json(runtime_run/'runtime.json')
+        persist_images(run,client,[base.id,runtime['runtime_image_id']],guard)
         cache[key]={k:runtime[k] for k in ('base_image','runtime_image','runtime_image_id')}
         write_json(cache_path,cache)
         after={item.id for item in client.images.list(all=True)}

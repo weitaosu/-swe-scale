@@ -589,6 +589,55 @@ through a prepared batch: node-local images may be lost when the allocation ends
 If that happens after predictions, restore the exact recorded image identities
 before continuing; the runner refuses to rebuild a different environment silently.
 
+### Preserve built images across CPU allocations
+
+Podman-HPC automatically migrates pulled images, but locally built dependency
+repairs and runtime images need explicit migration. Preparation now migrates the
+exact accepted image IDs into `.cache/podman/squash` before saving its preparation
+record. Repair also migrates its built image before running reference controls.
+The migration reserves the uncompressed image size plus overhead against the
+same 70 GB cap and records `image_persistence.json`. It does not bypass storage
+accounting. Keep the persistent store; verify API visibility on each new node.
+
+Images created before this fix may exist only in the old node's writable store.
+If neither that store nor an exact persistent/exported copy is available, their
+old image IDs cannot be recovered by rebuilding. Preserve completed episode
+records and their original image identities. Do not rerun completed predictions
+or reset their token ledgers merely because images are missing.
+
+The November 29 recovery found all four old pvlib 807/pydicom 1048 image IDs
+missing. Pvlib already has two graded outcomes and remains historical evidence.
+Pydicom has no predictions, so rebuild its dependency-only image and rerun gold
+and runtime controls in the existing study. The repair helper fetches a missing
+original parent by its recorded registry digest when available and verifies its
+full image ID before rebuilding. It preserves the previous image override, and
+preparation archives the previous preparation record before replacing it.
+
+After installing the updated helpers, run on the allocated CPU worker:
+
+```bash
+cd "$SCRATCH/swe-study-a100"
+source cloud/nersc/container_env.sh
+
+.envs/eval/bin/python scripts/repair_task_environment.py \
+  --instance-id pydicom__pydicom-1048 \
+  --pytest-version 7.4.4 \
+  --evidence results/benchmark_gold_control/20261124T022045-319e08fd &&
+
+.envs/eval/bin/python scripts/cloud_benchmark.py prepare \
+  --adapter checkpoints/cloud/qwen-1.5b-32k-61871419 \
+  --suite development \
+  --state results/benchmark_15b_window_v1 \
+  --instance-id pydicom__pydicom-1048 \
+  --max-tasks 1
+```
+
+Do not use `--resume-repair` here: the previous pending repair was already
+resolved, and its built image is now absent. If the new storage reservation or
+any reference control fails, preserve that failure and resolve it before GPU
+prediction. New model studies can prepare their own validated pvlib environment;
+that does not replace the original 1.5B episode identities.
+
 For a prepared batch of up to three tasks, use `--max-tasks 3` in predict and grade.
 Do not run five-task generation assuming it fits a four-hour allocation: the
 worst-case agent limits alone total five hours for both conditions.
