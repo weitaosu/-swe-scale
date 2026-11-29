@@ -42,7 +42,7 @@ def initialize(accounting=None):
                          "project_root": str(ROOT), "project_initial_bytes": project_bytes() if mode == "project" else 0,
                          "accounting_mode": mode,
                          "initial_free_bytes": disk.free, "volume_total_bytes": disk.total,
-                         "max_incremental_bytes": 70 * 10**9, "min_free_bytes": 25 * 10**9})
+                         "max_incremental_bytes": None, "min_free_bytes": 25 * 10**9})
     write_json(marker, {"project_root": str(ROOT), "baseline_sha256": sha256_file(baseline),
                         "purpose": "Fresh cloud host accounting; no workstation baseline imported"})
 

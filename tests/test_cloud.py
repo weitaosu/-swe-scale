@@ -129,7 +129,7 @@ def test_cloud_initialization_is_idempotent_and_does_not_reset_budget(tmp_path, 
     monkeypatch.setattr(cloud.shutil, "disk_usage", lambda _: SimpleNamespace(free=60 * 10**9, total=200 * 10**9))
     cloud.initialize()
     assert path.read_bytes() == original
-    assert json.loads(original)["max_incremental_bytes"] == 70 * 10**9
+    assert json.loads(original)["max_incremental_bytes"] is None
     assert json.loads(original)["min_free_bytes"] == 25 * 10**9
     data = json.loads(original);data["initial_free_bytes"] = 150 * 10**9
     path.write_text(json.dumps(data))
@@ -190,7 +190,9 @@ def test_shared_filesystem_accounting_ignores_other_users_volume_growth(tmp_path
     monkeypatch.setattr(storage, "project_bytes", lambda: 11e9)
     assert guard.check()["conservative_volume_growth_bytes"] == 10e9
     monkeypatch.setattr(storage, "project_bytes", lambda: 72e9)
-    with pytest.raises(storage.StorageLimit, match="70 GB"): guard.check()
+    report = guard.check()
+    assert report["conservative_volume_growth_bytes"] == 71e9
+    assert report["incremental_cap_enabled"] is False
 
 
 def test_login_node_setup_can_defer_gpu_check():

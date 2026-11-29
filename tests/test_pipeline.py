@@ -167,12 +167,14 @@ def test_storage_guard_stops_before_free_floor(monkeypatch):
     with pytest.raises(StorageLimit,match="free-space"): guard.check(6e9)
 
 
-def test_storage_guard_stops_before_incremental_cap(monkeypatch):
+def test_storage_guard_ignores_retired_incremental_cap(monkeypatch):
     from swe_study.storage import StorageGuard,StorageLimit
     import swe_study.storage as storage
     guard=StorageGuard();guard.baseline={"initial_free_bytes":120e9,"min_free_bytes":25e9,"max_incremental_bytes":70e9}
     monkeypatch.setattr(storage.shutil,"disk_usage",lambda _:SimpleNamespace(free=50e9))
-    with pytest.raises(StorageLimit,match="70 GB"): guard.check(1)
+    report=guard.check(1)
+    assert report["incremental_cap_enabled"] is False
+    assert report["conservative_volume_growth_bytes"]==70e9
 
 
 def test_task_token_budget_is_shared_across_requests_and_cannot_reset(tmp_path):
@@ -224,7 +226,7 @@ def test_docker_volume_growth_is_combined_without_double_counting(tmp_path,monke
     monkeypatch.setattr(storage.shutil,"disk_usage",lambda p:SimpleNamespace(free=100e9 if p==ROOT else 70e9))
     if same_volume: assert guard.check()["conservative_volume_growth_bytes"]==50e9
     else:
-        with pytest.raises(storage.StorageLimit,match="70 GB"): guard.check()
+        assert guard.check()["conservative_volume_growth_bytes"]==80e9
 
 
 def test_continuation_adapters_match_training_configs():

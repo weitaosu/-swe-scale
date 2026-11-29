@@ -5,7 +5,7 @@ from this directory; WSL and workstation absolute paths do not apply here.
 
 - Use Python 3.11 or 3.12 to bootstrap, then `.envs/train/bin/python`.
 - Read `README.md`; use `bash cloud/run.sh` for setup/data/train/infer/serve.
-- Preserve the 70 GB incremental storage cap and 25 GB free-space floor.
+- The user removed the project incremental storage cap. Preserve the 25 GB free-space floor and respect actual filesystem quotas.
   Initialize accounting only in a fresh bundle with `cloud/run.sh setup`.
 - Keep model/data/cache/checkpoints/logs under this project. Preserve run history.
 - Distributed training is single-node DDP, one process and one NF4 replica per

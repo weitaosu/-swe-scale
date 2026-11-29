@@ -22,7 +22,7 @@ As verified on 2026-10-19, this route can access the shared project, the RTX 409
 ## Tracking and scope
 
 - Track commands, stdout/stderr, failures, versions, configurations, dataset/model revisions, and metrics in the project logs/manifests. Use the audited scripts/study.py and stage helpers where available.
-- Preserve the approved 70 GB incremental storage cap and 25 GB free-space floor. Record the physical Docker storage baseline before project image operations.
+- The user removed the project incremental storage cap. Preserve the 25 GB free-space floor and respect actual filesystem quotas. Record the physical Docker storage baseline before project image operations.
 - Preserve existing logs, source snapshots, the proposal, and required checkpoints. Avoid broad Docker pruning, unrelated-file removal, and stopping unrelated workloads.
 - Keep synthetic compatibility checks distinct from real-model/data validation. Both first milestones require their documented acceptance checks before being marked complete. The full nine-run training matrix and full benchmark evaluations are outside the current staged setup scope.
 

@@ -20,9 +20,9 @@ cd swe-study-a100
 
 Requirements: Linux x86_64, Python **3.11 or 3.12** with `venv`/pip, working NVIDIA
 driver and GPU allocation, outbound HTTPS to PyPI/PyTorch/Hugging Face, and persistent
-disk. Start with about **100 GB free** for the default 7B workflow. The scripts retain
-the project's **70 GB incremental cap and 25 GB free-space floor**; unrelated writes
-on that filesystem count conservatively toward the cap. No Docker is needed here.
+disk. Start with about **100 GB free** for the default 7B workflow. The user removed
+the project growth cap; the scripts retain the **25 GB free-space floor** and
+report storage growth. Actual host/user quotas still apply. No Docker is needed here.
 Use the fresh bundle, rather than copying workstation `.envs`, `.cache`, `results`,
 `storage_baseline.json`, or `docker_storage.json`.
 

@@ -70,7 +70,7 @@ The unique `results/cloud_preservation/<run-id>/` directory contains:
 - `preservation.tar.sha256`: checksum of the complete archive.
 
 The archive is uncompressed and needs roughly the size of those files again.
-Storage checks preserve the 70 GB growth cap and 25 GB free-space floor. Original
+The user removed the project growth cap; storage checks retain the 25 GB free-space floor. Apply `scripts/remove_storage_cap.py --root PATH` to an existing runtime; it preserves baseline measurements and backs up the old policy. Original
 files are retained. After the command succeeds, verify the archive:
 
 ```bash
@@ -596,7 +596,7 @@ repairs and runtime images need explicit migration. Preparation now migrates the
 exact accepted image IDs into `.cache/podman/squash` before saving its preparation
 record. Repair also migrates its built image before running reference controls.
 The migration reserves the uncompressed image size plus overhead against the
-same 70 GB cap and records `image_persistence.json`. It does not bypass storage
+remaining filesystem space and records `image_persistence.json`. It does not bypass storage
 accounting. Keep the persistent store; verify API visibility on each new node.
 
 Images created before this fix may exist only in the old node's writable store.
