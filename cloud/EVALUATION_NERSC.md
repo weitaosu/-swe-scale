@@ -1,5 +1,136 @@
 # NERSC 3B baseline and LoRA evaluation
 
+## Context continuity correction: start with 1.5B
+
+The corrected policy is `history-window-v2`, still at 8K total context. It
+preserves recent small command results when a subsequent file read is large.
+Use a fresh study; old predictions and token ledgers remain historical records.
+This correction does not guarantee successful model solutions. Start with the
+saved-request replay below, which requires no GPU and changes no old results.
+
+On the current CPU node, after stopping any benchmark command that is still
+running, install the focused update:
+
+```bash
+(
+  set -e
+  git -C "$HOME/swe-study-source" pull --ff-only origin main
+  python3 "$HOME/swe-study-source/deliverables/nersc_evaluation_patch.py" \
+    --root "$SCRATCH/swe-study-a100" \
+    --only src/swe_study/context_window.py \
+    --only src/swe_study/serving.py \
+    --only scripts/cloud.py \
+    --only configs/agent.yaml \
+    --only scripts/validate_context_window.py \
+    --only scripts/replay_context_window.py \
+    --only tests/test_context_window.py \
+    --only tests/test_cloud_benchmark.py \
+    --only cloud/EVALUATION_NERSC.md \
+    --only BENCHMARK_AGENT_AUDIT.md
+  cd "$SCRATCH/swe-study-a100"
+  source cloud/nersc/env.sh
+  .envs/agent/bin/python scripts/replay_context_window.py \
+    --server-run results/cloud_serve/20261129T210739-84f866b8
+)
+```
+
+The replay writes `results/context_window_replay/<run>/validation.json` and
+prints the old/new counts of preserved compact recent results. It uses local
+tokenizer files and the saved request bodies, not model inference. Confirm
+`reduced_recent_observation_retention` is zero and inspect improvements before
+spending more GPU time. The original server logs are read only.
+
+Prepare all five environments on CPU before requesting the next GPU. Preparation
+also creates the task-budget file needed at server startup. Existing matching
+runtime images can be reused; the controls and image identity checks still run.
+
+```bash
+(
+  set -e
+  cd "$SCRATCH/swe-study-a100"
+  source cloud/nersc/container_env.sh
+  .envs/eval/bin/python scripts/cloud_benchmark.py prepare \
+    --adapter checkpoints/cloud/qwen-1.5b-32k-61871419 \
+    --suite development \
+    --state results/benchmark_15b_context_v4 \
+    --max-tasks 5
+)
+```
+
+If preparation fails, resolve that environment failure before requesting the
+GPU. Repaired `cs6158/...` images are local build artifacts; missing images must
+be restored/rebuilt with `scripts/repair_task_environment.py` and validated
+controls, rather than pulled from Docker Hub. SQLFluff's unavailable registry
+image requires its pinned local task Dockerfile, as in the earlier build.
+
+After CPU preparation finishes, request a fresh GPU from a separate login
+terminal (outside an existing allocation):
+
+```bash
+salloc --account=m4999 --constraint='gpu&hbm40g' \
+  --qos=shared_interactive --nodes=1 --ntasks=1 \
+  --cpus-per-task=32 --gpus=1 --time=04:00:00 --job-name=eval-15b-context-v2
+srun --ntasks=1 --gpus=1 --cpu-bind=none --gpu-bind=none --pty bash -l
+```
+
+Inside that GPU shell, keep the server in the foreground:
+
+```bash
+cd "$SCRATCH/swe-study-a100"
+source cloud/nersc/env.sh
+unset SWE_STUDY_CONTAINER_ENGINE SWE_STUDY_CONTAINER_STORAGE_MANIFEST DOCKER_HOST
+unset PYTORCH_CUDA_ALLOC_CONF
+export PYTORCH_ALLOC_CONF=expandable_segments:True
+hostname -s | tee .cache/benchmark-context-v2-gpu-node.txt
+test -s results/benchmark_15b_context_v4/development/task_budgets.jsonl && \
+bash cloud/run.sh serve \
+  --size 1.5B \
+  --adapter checkpoints/cloud/qwen-1.5b-32k-61871419 \
+  --paired --max-context 8192 --max-new-tokens 2048 \
+  --context-policy history-window-v2 --port 8615 \
+  --task-budget-file results/benchmark_15b_context_v4/development/task_budgets.jsonl \
+  --budget-ledger-dir results/benchmark_15b_context_v4/development/token_ledgers
+```
+
+Wait for the server's startup-complete message. On the CPU node, establish a new
+tunnel on port 8617 and run all five paired tasks. This port deliberately differs
+from the previous 8616 tunnel; a bind error stops the block instead of reusing an
+unverified listener. No old tunnel is killed automatically.
+
+```bash
+(
+  set -e
+  cd "$SCRATCH/swe-study-a100"
+  source cloud/nersc/container_env.sh
+  GPU_NODE=$(cat .cache/benchmark-context-v2-gpu-node.txt)
+  ssh -o ExitOnForwardFailure=yes -o ServerAliveInterval=30 -fN \
+    -L 127.0.0.1:8617:127.0.0.1:8615 "$GPU_NODE"
+  curl --fail --max-time 10 http://127.0.0.1:8617/health
+  echo
+  for STAGE in predict grade
+  do
+    .envs/eval/bin/python scripts/cloud_benchmark.py "$STAGE" \
+      --adapter checkpoints/cloud/qwen-1.5b-32k-61871419 \
+      --suite development \
+      --state results/benchmark_15b_context_v4 \
+      --max-tasks 5 \
+      --base-url http://127.0.0.1:8617/v1
+  done
+  .envs/eval/bin/python scripts/cloud_benchmark.py summary \
+    --adapter checkpoints/cloud/qwen-1.5b-32k-61871419 \
+    --suite development \
+    --state results/benchmark_15b_context_v4
+)
+```
+
+This is the full frozen-five development comparison: five tasks, each with a
+base and LoRA episode. It is separate from the frozen 100-task final suite.
+The prediction stage checks the server policy, adapter hash and task identity,
+and refuses to start an episode too close to the allocation deadline. Graded
+results and the final summary remain under the new state directory.
+
+The remainder of this document covers the general workflow and earlier stages.
+
 Run these stages in order. All compute and containers stay on NERSC. Run the
 paired validation now if a one-GPU allocation is still available; CPU archive
 work can run separately. The local CPU tests and random NF4/LoRA validation pass.
@@ -383,20 +514,26 @@ permits, before requesting a GPU. Start with one task to validate the workflow.
 
 ### Context-budget protocol and completed agent failures
 
-The configured `history-window-v1` policy keeps the total context at 8,192 tokens
+The configured `history-window-v2` policy keeps the total context at 8,192 tokens
 and reserves up to 2,048 output tokens. The pinned agent's `max_input_tokens`
 setting does not enforce that bound by itself. Start paired servers with
-`--context-policy history-window-v1`; prediction checks the health response against
+`--context-policy history-window-v2`; prediction checks the health response against
 the frozen study policy and refuses a mismatched server.
 
 The server counts the exact model chat template, preserves the system/issue
-prefix and latest action/observation exchange, and removes oldest complete
-exchanges only when necessary. If one recent observation alone is too large,
-it retains its head/tail around an explicit clipping marker. It never clips the
+prefix and bounds large observations before removing older complete exchanges.
+When windowing is needed, observations are initially bounded to 1,024 content
+tokens plus the clipping marker, preserving their head/tail. The two newest exchanges have
+priority: their observation cap is reduced further if needed to keep both.
+Only if their protected actions still cannot fit does it fall back to the newest
+exchange alone. After selecting exchanges, spare space is filled with additional
+original observation content. Compact command results remain verbatim when they fit. It never clips the
 initial issue or assistant action/tool-call data. Original requests, effective
 windowed messages, removed indices, clipping hashes and token counts are saved
 in the server's `events.jsonl`. A protected prefix/action that still cannot fit
-is rejected. Both model aliases use the same policy.
+is rejected. Both model aliases use the same policy. The previous
+`history-window-v1` remains available for historical reproduction; its large-read
+eviction behavior is not the configured policy for new studies.
 
 `api_attempts: 1` means one OpenHands call and zero retries in this pinned fork.
 The project entry point also disables OpenAI SDK retries. This prevents repeated
@@ -497,7 +634,7 @@ export PYTORCH_ALLOC_CONF=expandable_segments:True
 bash cloud/run.sh serve --size 3B \
   --adapter checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1 \
   --paired --max-context 8192 --max-new-tokens 2048 --port 8615 \
-  --context-policy history-window-v1 \
+  --context-policy history-window-v2 \
   --task-budget-file results/benchmark_3b/development/task_budgets.jsonl \
   --budget-ledger-dir results/benchmark_3b/development/token_ledgers
 ```
@@ -681,7 +818,7 @@ Start a fresh paired GPU server using 4a, changing only its task-budget paths:
 bash cloud/run.sh serve --size 3B \
   --adapter checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1 \
   --paired --max-context 8192 --max-new-tokens 2048 --port 8615 \
-  --context-policy history-window-v1 \
+  --context-policy history-window-v2 \
   --task-budget-file results/benchmark_3b/final/task_budgets.jsonl \
   --budget-ledger-dir results/benchmark_3b/final/token_ledgers
 ```

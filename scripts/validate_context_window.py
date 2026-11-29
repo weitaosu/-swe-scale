@@ -11,7 +11,7 @@ from types import SimpleNamespace
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src'));sys.path.insert(0,str(ROOT/'vendor/SWE-Gym-OpenHands'))
 from swe_study.audit import Run
-from swe_study.common import setup_environment,write_json
+from swe_study.common import setup_environment,write_json,write_jsonl
 from swe_study.context_window import fit_history
 
 
@@ -35,7 +35,7 @@ def main():
         # Convert text blocks exactly as the serving path does.
         from swe_study.data import text_content
         rows=[{**m,'content':text_content(m.get('content'))} for m in rows]
-        results={}
+        results={};replay_events=[]
         for size in ('1.5B','3B','7B'):
             tokenizer=AutoTokenizer.from_pretrained(ROOT/'models'/('Qwen2.5-Coder-'+size+'-Instruct'),local_files_only=True)
             def count(value):return len(tokenizer.encode(tokenizer.apply_chat_template(value,tools=None,tokenize=False,add_generation_prompt=True),add_special_tokens=False))
@@ -52,8 +52,54 @@ def main():
                         {'role':'user','content':'EXECUTION RESULT of [execute_bash]:\n'+('large observation\n'*10000)}]
             clipped,clip_audit=fit_history(large,None,tokenizer,6144,issue)
             assert clip_audit['clipped_messages'] and count(clipped)<=6144
+            # Reproduce the reported read/grep/read cycle using the real pinned
+            # prompt and tokenizer. This is a tool-history fixture, not inference.
+            rereads=deepcopy(rows);continuity=[]
+            for turn in range(3):
+                rereads.extend([
+                    {'role':'assistant','content':'<function=execute_bash>\n<parameter=command>grep -n "def dcmread" filereader.py</parameter>\n</function>'},
+                    {'role':'user','content':'EXECUTION RESULT of [execute_bash]:\n759:def dcmread(fp, defer_size=None):'},
+                    {'role':'assistant','content':'<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/repo/filereader.py</parameter>\n</function>'},
+                    {'role':'user','content':'EXECUTION RESULT of [str_replace_editor]:\nFILE HEAD\n'+('    source line with code and comments\n'*1200)+'FILE TAIL'}])
+                saved=deepcopy(rereads)
+                effective,current=fit_history(rereads,None,tokenizer,6144,issue)
+                legacy,old=fit_history(rereads,None,tokenizer,6144,issue,policy='history-window-v1')
+                assert rereads==saved and effective[-4:-1]==rereads[-4:-1]
+                assert current['retained_exchange_count']>=2 and count(effective)<=6144
+                assert not any('759:def dcmread' in m['content'] for m in legacy)
+                assert any(issue in m['content'] for m in effective if m.get('role')=='user')
+                if size=='1.5B':
+                    request_id='fixture-'+str(turn)
+                    replay_events.extend([
+                        json.dumps({'event':'context_window','request_id':request_id,
+                                    'effective_messages':legacy if old['changed'] else None,**old}),
+                        json.dumps({'event':'completion','request_id':request_id,
+                                    'task_id':folder.name,'condition':'adapter',
+                                    'request':{'messages':rereads}})])
+                continuity.append({'turn':turn+1,'prompt_tokens':count(effective),
+                                   'original_prompt_tokens':current['original_prompt_tokens'],
+                                   'recent_location_preserved':True,'legacy_location_preserved':False,
+                                   'retained_exchanges':current['retained_exchange_count'],
+                                   'dropped_message_indices':current['dropped_message_indices'],
+                                   'clipped_messages':current['clipped_messages']})
             results[size]={'initial_prompt_tokens':initial,'windowed_tokens':count(fitted),
-                           'dropped_messages':len(audit['dropped_message_indices']),'clipped_observation_prompt_tokens':count(clipped)}
+                           'dropped_messages':len(audit['dropped_message_indices']),'clipped_observation_prompt_tokens':count(clipped),
+                           'read_grep_read_continuity':continuity}
+        fixture=ROOT/'.cache/tmp'/('context-replay-'+run.id)
+        fixture.mkdir(parents=True)
+        task_file=fixture/'tasks.jsonl'
+        write_jsonl(task_file,[{'instance_id':folder.name,'problem_statement':issue}])
+        write_json(fixture/'run.json',{'config':{'size':'1.5B','task_budget_file':str(task_file)}})
+        (fixture/'events.jsonl').write_text('\n'.join(replay_events)+'\n')
+        before=sorted((path.name,path.read_bytes()) for path in fixture.iterdir())
+        run.command([sys.executable,ROOT/'scripts/replay_context_window.py','--server-run',fixture],timeout=180)
+        assert before==sorted((path.name,path.read_bytes()) for path in fixture.iterdir())
+        replay_path=Path(json.loads(Path(run.path/'command-001.json').read_text())['stdout_path'])
+        replay_root=next(Path(line.removeprefix('Run log: ')) for line in replay_path.read_text().splitlines() if line.startswith('Run log: '))
+        replay_report=json.loads((replay_root/'validation.json').read_text())
+        assert replay_report['summary']['requests']==3
+        assert replay_report['summary']['improved_recent_observation_retention']==3
+        assert replay_report['summary']['reduced_recent_observation_retention']==0
         # Exercise the actual installed SDK using the exact entry-point override.
         import openai,httpx
         tree=ast.parse((ROOT/'scripts/openhands_entry.py').read_text())
@@ -80,7 +126,8 @@ def main():
         try:fail()
         except RuntimeError:pass
         assert len(attempts)==1
-        report={'passed':True,'real_local_tokenizers':results,'pinned_mock_tool_prompt':True,
+        report={'passed':True,'policy':'history-window-v2','real_local_tokenizers':results,'pinned_mock_tool_prompt':True,
+                'read_only_replay_fixture':replay_report['summary'],
                 'sdk_requests_on_413':len(calls),'openhands_attempts':len(attempts),'synthetic_histories':True,
                 'limitation':'CPU tokenization and mocked API errors; no GPU performance or agent-resolution claim'}
         write_json(run.path/'validation.json',report);print(json.dumps(report,indent=2))

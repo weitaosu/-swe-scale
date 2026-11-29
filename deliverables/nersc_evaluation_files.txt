@@ -19,6 +19,7 @@ scripts/cloud_benchmark.py
 scripts/benchmark_progress.py
 scripts/cloud_validation.py
 scripts/validate_context_window.py
+scripts/replay_context_window.py
 scripts/openhands_entry.py
 scripts/prepare_task_runtime.py
 scripts/repair_task_environment.py

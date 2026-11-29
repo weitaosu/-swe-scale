@@ -108,7 +108,8 @@ def serve(run,model_path,adapter=None,port=8615,max_context=8192,max_new_tokens=
     from .storage import StorageGuard
     from contextlib import nullcontext
     from .common import local_path,sha256_file
-    if context_policy not in ('reject','history-window-v1'):raise ValueError('Unknown context policy')
+    from .context_window import POLICIES
+    if context_policy not in ('reject',*POLICIES):raise ValueError('Unknown context policy')
     if context_policy!='reject' and not task_file:raise ValueError('History window requires frozen task identities')
     if paired and (not adapter or not task_file): raise ValueError("Paired serving requires an adapter and frozen task-budget file")
     ledger_dir=local_path(budget_ledger_dir) if budget_ledger_dir else run.path
@@ -157,10 +158,10 @@ def serve(run,model_path,adapter=None,port=8615,max_context=8192,max_new_tokens=
             if budget and budget.remaining(task_key)==0: raise HTTPException(429,"Frozen task completion-token budget exhausted")
             output_cap=min(int(body.get("max_tokens",body.get("max_completion_tokens",max_new_tokens))),max_new_tokens)
             if budget: output_cap=min(output_cap,budget.remaining(task_key))
-            if context_policy=='history-window-v1':
+            if context_policy in POLICIES:
                 from .context_window import fit_history
                 try:
-                    messages,window=fit_history(messages,tools,tokenizer,max_context-output_cap,budget.tasks[task_key])
+                    messages,window=fit_history(messages,tools,tokenizer,max_context-output_cap,budget.tasks[task_key],policy=context_policy)
                 except ValueError as exc:
                     run.event('context_rejected',request_id=request_id,condition=condition,task_id=task_key,policy=context_policy,error=str(exc))
                     raise HTTPException(413,str(exc))

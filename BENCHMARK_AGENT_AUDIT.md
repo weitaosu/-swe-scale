@@ -86,4 +86,51 @@ Local validation: `results/cloud_evaluation_validation/20261129T204733-7d16ee82/
 recorded 129 passing CPU tests, including the real-editor regression. Installer
 guards, backups and idempotence passed in
 `results/evaluation_installer_validation/20261129T204822-f6404035/`.
-At the end of this local audit the correction has not been installed on NERSC.
+At the end of that initial local audit the correction had not been installed on NERSC.
+
+## Follow-up: confirmed context eviction and v2 correction
+
+The user subsequently supplied four completed 1.5B `editor_v3` trajectories and
+the matching context-window records from NERSC server run
+`results/cloud_serve/20261129T210739-84f866b8`. These are user-supplied remote
+observations, not direct local access to NERSC. The directory overlay is active
+and lists real repository files. All four patches are empty. The base pvlib
+episode writes a placeholder outside the Git checkout and repeats a no-op edit;
+the base pydicom episode repeatedly tries to create a file at the repository
+directory path. Neither base episode undergoes context windowing. Those failures
+are not explained by context eviction or by the fixed directory listing.
+
+The LoRA episodes do encounter substantial context pressure. On pvlib turn 4,
+an 11,519-token observation is reduced to 2,374 tokens after earlier exchanges
+are removed. On pydicom, the `759:def dcmread` grep result survives turns 4 and
+6 but disappears after subsequent full-file reads at turns 5 and 7. The v1
+algorithm evicts older exchanges before clipping a large latest observation.
+This confirms loss of useful findings and a plausible contributor to the
+read/grep/read loop. It does not prove that retaining the finding will solve the
+task, or that every zero score is caused by the runtime.
+
+The new `history-window-v2` policy bounds observations before selecting which
+exchanges to evict. It initially allocates 1,024 content tokens per large output,
+prioritizes the two newest complete exchanges, and shares the available space
+between their observations if necessary. After selecting exchanges it fills
+spare space with original observation content. Small results remain verbatim
+when they fit. Assistant actions, tool-call IDs and the public issue are never
+rewritten; omissions and original-content hashes remain recorded. If two sets
+of protected actions cannot fit, the oldest is removed as a complete exchange.
+The legacy v1 policy remains selectable for historical reproduction.
+
+The configured context stays at 8,192 total tokens, with 2,048 output tokens and
+a 32,768 generated-token task budget. Model weights, decoding temperature,
+reference patches and scoring are unchanged. V2 is an explicit protocol change:
+preserve v1/editor_v3 records and use a fresh state and fresh ledgers such as
+`results/benchmark_15b_context_v4`. The fixed directory overlay must remain
+installed as well. The deployment sequence is in `cloud/EVALUATION_NERSC.md`.
+
+`scripts/validate_context_window.py` exercises the reported read/grep/read
+pattern with pinned OpenHands prompts and all three real Qwen tokenizers. It
+checks that the location survives each repeated file read, demonstrates its
+loss under v1, verifies the exact input bound, and leaves source histories
+unchanged. These are synthetic histories and CPU tokenization, not generated
+solutions. `scripts/replay_context_window.py` additionally audits original
+saved server requests on NERSC without inference or ledger changes. Live model
+behavior and improved task resolution still require a separate NERSC run.

@@ -189,7 +189,7 @@ def test_paired_server_switches_adapter_and_has_separate_persistent_budgets(tmp_
         assert json.loads((tmp_path/'ledgers'/(condition+'_task_tokens.json')).read_text())['completion_tokens_by_task']['one']==1
 
 
-@pytest.mark.parametrize('policy,status',[('reject',413),('history-window-v1',200)])
+@pytest.mark.parametrize('policy,status',[('reject',413),('history-window-v1',200),('history-window-v2',200)])
 def test_context_policy_uses_exact_prompt_budget_without_resetting_paired_ledgers(tmp_path,monkeypatch,policy,status):
     import swe_study.training as training
     import swe_study.storage as storage
@@ -222,6 +222,7 @@ def test_context_policy_uses_exact_prompt_budget_without_resetting_paired_ledger
     serve(run,'models/Qwen2.5-Coder-3B-Instruct',str(adapter),max_context=1024,max_new_tokens=16,
           task_file=tasks,paired=True,budget_ledger_dir=tmp_path/'ledgers',context_policy=policy)
     messages=[{'role':'system','content':'instructions'},{'role':'user','content':'Fix widget'},
+              {'role':'assistant','content':'grep location'},{'role':'user','content':'759:def dcmread(fp):'},
               {'role':'assistant','content':'inspect file'},{'role':'user','content':'BEGIN '+('x'*4000)+' END'}]
     with TestClient(apps[0]) as client:
         health=client.get('/health').json();assert health['context_policy']==policy
@@ -232,6 +233,9 @@ def test_context_policy_uses_exact_prompt_budget_without_resetting_paired_ledger
         assert len(lengths)==2
         windows=[record for name,record in events if name=='context_window']
         assert len(windows)==2 and all(w['changed'] and w['effective_messages'] for w in windows)
+        assert all(w['policy']==policy for w in windows)
+        if policy=='history-window-v2':
+            assert all(any(m.get('content')=='759:def dcmread(fp):' for m in w['effective_messages']) for w in windows)
         for condition in ('base','adapter'):
             assert json.loads((tmp_path/'ledgers'/(condition+'_task_tokens.json')).read_text())['completion_tokens_by_task']['one']==1
     else:assert not lengths and not list((tmp_path/'ledgers').glob('*_task_tokens.json'))

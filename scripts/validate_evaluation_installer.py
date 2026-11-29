@@ -59,7 +59,9 @@ def main():
         # A focused runtime fix must preserve unrelated operator edits and policy.
         for selected in (['scripts/prepare_task_runtime.py','tests/test_checkout_identity.py'],
                          ['src/swe_study/evaluation.py','src/swe_study/benchmark.py'],
-                         ['src/swe_study/runtime.py','scripts/prepare_task_runtime.py','tests/test_editor_directory_view.py']):
+                         ['src/swe_study/runtime.py','scripts/prepare_task_runtime.py','tests/test_editor_directory_view.py'],
+                         ['src/swe_study/context_window.py','src/swe_study/serving.py','scripts/cloud.py',
+                          'configs/agent.yaml','scripts/replay_context_window.py']):
             for name in selected:
                 if name in before:(project/name).write_text(before[name])
             snapshot={name:(project/name).read_bytes() for name in files}
@@ -77,6 +79,9 @@ def main():
                 'v2_upgrade_without_head_module':'passed'}
         report['unrelated_packager_preserved']=True
         report['selective_install_preserves_unrelated_edits']=True
+        command_result=run.command([sys.executable,'scripts/cloud.py','serve','--help'],timeout=30)
+        assert 'history-window-v2' in Path(command_result['stdout_path']).read_text()
+        report['context_v2_cli_and_focused_install']='passed'
         write_json(run.path/'validation.json',report);print(json.dumps(report,indent=2))
 
 

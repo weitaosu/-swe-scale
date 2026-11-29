@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/replay_context_window.py",
+    "--server-run",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/context-replay-20261129T224052-504545de"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/context_window_validation/20261129T224052-504545de/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/context_window_validation/20261129T224052-504545de/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 10.267968203999772
+}
