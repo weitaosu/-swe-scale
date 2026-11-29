@@ -1,0 +1,24 @@
+{
+  "run_id": "20261129T173450-c33b7764",
+  "stage": "checkout_permission_validation",
+  "started_at": "2026-11-29T17:34:50.950672+00:00",
+  "status": "passed",
+  "config": {
+    "trigger": "NERSC SQLFluff chmod-only setup commit rejected by strict tree comparison"
+  },
+  "config_sha256": "017debc92f2191af5330a937318f6de2e654d263e5c538e8812648ec03888046",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    ".cache/tmp/validate_checkout_modes.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 15431,
+  "parent_pid": 15426,
+  "condition_id": null,
+  "source_snapshot_sha256": "3396f381b5a398b29ce9cc1bf0294b195ca8900817a9d9d7e60dd917df59d465",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T17:37:08.996686+00:00",
+  "elapsed_seconds": 137.17216975200017
+}

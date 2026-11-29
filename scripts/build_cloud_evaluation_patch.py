@@ -17,7 +17,7 @@ NAMES=[
     'src/swe_study/memory_head.py','src/swe_study/benchmark.py','src/swe_study/validation.py','src/swe_study/container_options.py','src/swe_study/container_archives.py','src/swe_study/evaluation.py',
     'scripts/check_container_api.py','scripts/stop_container_service.py','scripts/cloud_benchmark.py','scripts/benchmark_progress.py','scripts/cloud_validation.py','scripts/validate_context_window.py','scripts/openhands_entry.py',
     'scripts/prepare_task_runtime.py','scripts/repair_task_environment.py','scripts/validate_pytest_legacy_setup.py','scripts/review_prestart_failure.py','scripts/reuse_task_preparation.py','scripts/preserve_cloud_results.py','scripts/validate_cloud_evaluation.py','scripts/validate_distributed_validation.py','scripts/swebench_entry.py','scripts/validate_task_metadata.py','scripts/validate_podman_builder.py',
-    'tests/test_cloud_benchmark.py','tests/test_cloud_validation.py','tests/test_container_service.py','tests/test_context_window.py','tests/test_task_environment.py','tests/test_container_images.py','tests/test_storage_policy.py',
+    'tests/test_cloud_benchmark.py','tests/test_cloud_validation.py','tests/test_container_service.py','tests/test_checkout_identity.py','tests/test_context_window.py','tests/test_task_environment.py','tests/test_container_images.py','tests/test_storage_policy.py',
     'cloud/nersc/container_env.sh','cloud/nersc/container_service.sh','cloud/nersc/recover_containers.sh','cloud/nersc/containers-network.toml','cloud/nersc/podman-bin/docker',
     'cloud/EVALUATION_NERSC.md']
 
@@ -47,11 +47,13 @@ def sha(text):return hashlib.sha256(text.encode()).hexdigest()
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root',required=True,type=Path)
+    parser.add_argument('--only',action='append',choices=sorted(FILES),help='Install only these named helpers; repeat for multiple files')
     args=parser.parse_args();root=args.root.resolve()
+    selected={name:item for name,item in FILES.items() if not args.only or name in args.only}
     if not (root/'pyproject.toml').is_file() or not (root/'cloud/nersc/env.sh').is_file():
         raise SystemExit('Choose the extracted swe-study-a100 project root.')
     changes=[]
-    for name,item in FILES.items():
+    for name,item in selected.items():
         target=(root/name).resolve()
         if not target.is_relative_to(root):raise SystemExit('Target escaped project root')
         if name.endswith('.py'):compile(item['text'],name,'exec')
@@ -74,11 +76,11 @@ def main():
             Path(temporary).replace(target)
         finally:Path(temporary).unlink(missing_ok=True)
         print('Installed',name)
-    for name in FILES:
+    for name in selected:
         if name.endswith('.sh') or name=='cloud/nersc/podman-bin/docker':os.chmod(root/name,0o755)
     log=root/'logs'/('evaluation-patch-'+stamp+'.json');log.parent.mkdir(parents=True,exist_ok=True)
     log.write_text(json.dumps({'changed':[name for name,*_ in changes],'backup':str(backup),
-                              'installed_sha256':{name:sha(item['text']) for name,item in FILES.items()}},indent=2))
+                              'installed_sha256':{name:sha(item['text']) for name,item in selected.items()}},indent=2))
     print('Evaluation helpers installed. Start with cloud/EVALUATION_NERSC.md.')
     print('Installation log:',log)
 if __name__=='__main__':main()

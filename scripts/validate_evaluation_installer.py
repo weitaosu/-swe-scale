@@ -56,10 +56,24 @@ def main():
             assert (project/name).stat().st_mode&0o111
         for name in (ROOT/'deliverables/nersc_evaluation_files.txt').read_text().splitlines():
             assert (ROOT/name).is_file(),name
+        # A focused runtime fix must preserve unrelated operator edits and policy.
+        selected=['scripts/prepare_task_runtime.py','tests/test_checkout_identity.py']
+        (project/selected[0]).write_text(before[selected[0]])
+        snapshot={name:(project/name).read_bytes() for name in files}
+        focused=command+[part for name in selected for part in ['--only',name]]
+        prior_logs=set((project/'logs').glob('evaluation-patch-*.json'))
+        run.command(focused,timeout=60)
+        for name in files:
+            expected=files[name]['text'].encode() if name in selected else snapshot[name]
+            assert (project/name).read_bytes()==expected
+        new_log,=set((project/'logs').glob('evaluation-patch-*.json'))-prior_logs
+        log=json.loads(new_log.read_text())
+        assert set(log['installed_sha256'])==set(selected)
         report={'passed':True,'backs_up_known_sources':True,'idempotent':True,
                 'unknown_sources_rejected_before_writes':True,'shell_syntax_and_executable_modes':True,
                 'v2_upgrade_without_head_module':'passed'}
         report['unrelated_packager_preserved']=True
+        report['selective_install_preserves_unrelated_edits']=True
         write_json(run.path/'validation.json',report);print(json.dumps(report,indent=2))
 
 

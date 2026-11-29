@@ -1,0 +1,5 @@
+{
+  "passed": 16,
+  "deselected": 44,
+  "scope": "Real Git checkout cases; executable transitions in both directions, indexed/committed modes, changed contents/paths/types, and legacy setup-commit checks"
+}

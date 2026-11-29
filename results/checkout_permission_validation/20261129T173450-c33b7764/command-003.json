@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "scripts/validate_evaluation_installer.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_permission_validation/20261129T173450-c33b7764/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_permission_validation/20261129T173450-c33b7764/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 9.00912328000004
+}

@@ -1,0 +1,17 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "deliverables/nersc_evaluation_patch.py",
+    "--root",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/evaluation-installer-20261129T173700-89a62b7a",
+    "--only",
+    "scripts/prepare_task_runtime.py",
+    "--only",
+    "tests/test_checkout_identity.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/evaluation_installer_validation/20261129T173700-89a62b7a/command-008.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/evaluation_installer_validation/20261129T173700-89a62b7a/command-008.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.2549339379997946
+}

@@ -25,14 +25,58 @@ def control_action(run,runtime,action):
     return observation,record
 
 
+CHECKOUT_PROBE = r"""
+import hashlib
+import json
+import subprocess
+import sys
+
+repository, base = sys.argv[1:]
+git = ['git', '-c', 'safe.directory=' + repository,
+       '-c', 'core.fileMode=false', '-C', repository]
+
+def output(*args):
+    return subprocess.check_output(git + list(args))
+
+head = output('rev-parse', 'HEAD').decode().strip()
+output('cat-file', '-e', base + '^{commit}')
+report = {'head': head, 'expected_base_commit': base,
+          'permission_only_differences': {}, 'permission_diff_sha256': {}}
+for label, selector in [('HEAD', [base, 'HEAD']), ('index', ['--cached', base])]:
+    raw = output('diff', '--raw', '--no-abbrev', '-z', '--no-renames',
+                 '--no-ext-diff', '--no-textconv', '--ignore-submodules=none',
+                 *selector, '--')
+    fields = raw.split(b'\0')
+    if fields[-1] != b'' or (len(fields) - 1) % 2:
+        raise SystemExit('Malformed Git checkout diff')
+    count = 0
+    for index in range(0, len(fields) - 1, 2):
+        header, path = fields[index:index + 2]
+        modes = header.split()
+        if (len(modes) != 5 or modes[0] not in (b':100644', b':100755')
+                or modes[1] not in (b'100644', b'100755')
+                or modes[0][1:] == modes[1] or modes[2] != modes[3]
+                or modes[4] != b'M'):
+            raise SystemExit(label + ' differs in tracked contents, paths or file types: '
+                             + repr(path))
+        count += 1
+    report['permission_only_differences'][label] = count
+    report['permission_diff_sha256'][label] = hashlib.sha256(raw).hexdigest()
+# Compare the live working tree with its already-validated index. core.fileMode
+# affects filesystem permission changes; committed/index modes were checked above.
+subprocess.run(git + ['diff', '--exit-code', '--no-ext-diff', '--no-textconv',
+                     '--ignore-submodules=none', '--'], check=True)
+print(json.dumps(report, sort_keys=True))
+print('SWE_STUDY_CHECKOUT_OK')
+"""
+
+
 def checkout_command(base_commit,repository='/testbed'):
     if not re.fullmatch('[0-9a-f]{40}',base_commit): raise ValueError('Expected the frozen full Git base commit')
-    git='git -c '+shlex.quote('safe.directory='+str(repository))+' -C '+shlex.quote(str(repository))
-    return (git+' rev-parse HEAD && '+git+' cat-file -e '+base_commit+'^{commit} && '+
-            git+' diff --exit-code '+base_commit+' HEAD -- && '+
-            git+' diff --exit-code '+base_commit+' -- && '+
-            git+' diff --cached --exit-code '+base_commit+' -- && '+
-            "printf 'SWE_STUDY_CHECKOUT_OK\\n'")
+    # Historical task Dockerfiles chmod tracked files before their setup commit.
+    # Permit only regular-file executable-bit changes with identical blob IDs.
+    return ('python3 -c '+shlex.quote(CHECKOUT_PROBE)+' '+
+            shlex.quote(str(repository))+' '+shlex.quote(base_commit))
 
 
 def main():
@@ -94,7 +138,7 @@ def main():
             write_json(run.path/'runtime.json',{'passed':True,'instance_id':rows[0]['instance_id'],
                          'base_image':image,'runtime_image':details['Config']['Image'],
                          'runtime_image_id':details['Image'],'tool_execution':'view/edit/test/patch passed',
-                         'checkout_validation':'HEAD tree, index and tracked working tree match frozen base; image setup commit IDs may differ'})
+                         'checkout_validation':'Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json'})
         finally:
             if runtime.container is not None:
                 try:

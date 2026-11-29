@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "scripts/build_cloud_evaluation_patch.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_permission_validation/20261129T173450-c33b7764/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_permission_validation/20261129T173450-c33b7764/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 6.023188442999981
+}

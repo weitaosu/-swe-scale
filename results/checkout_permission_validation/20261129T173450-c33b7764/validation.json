@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "permission_only_differences": "accepted only for regular files with identical blob IDs; counts and hashes recorded",
+  "changed_contents_paths_types": "rejected",
+  "repository_mutation": false,
+  "installer": "source guards, backups, idempotence and shell modes passed",
+  "scope": "Local CPU regressions and installer; NERSC must rerun preparation on its existing built image"
+}
