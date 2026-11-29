@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "normalization": "Terminal CRLF framing to LF; append one final LF when absent; no stripping",
+  "preserves_original_predictions": true,
+  "hunks_or_model_answer_repaired": false,
+  "grade_reuses_existing_predictions": true,
+  "gpu_regeneration_required": false,
+  "scope": "Local CPU regression tests, real Git apply checks and installer checks; NERSC must retry CPU grading"
+}

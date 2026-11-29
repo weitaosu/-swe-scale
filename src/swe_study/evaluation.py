@@ -1,5 +1,6 @@
 from __future__ import annotations
 import json
+import hashlib
 import os
 import subprocess
 import sys
@@ -24,6 +25,21 @@ def public_instance(row):
     return result
 
 
+def normalize_patch_transport(patch):
+    """Normalize terminal CRLF framing and restore a final LF; never trim hunks."""
+    if not isinstance(patch,str): raise ValueError("Patch must be a string")
+    normalized=patch.replace('\r\n','\n')
+    added_newline=bool(normalized and not normalized.endswith('\n'))
+    if added_newline: normalized+='\n'
+    report={'changed':normalized!=patch,'crlf_pairs_normalized':patch.count('\r\n'),
+            'final_newline_added':added_newline,
+            'original_sha256':hashlib.sha256(patch.encode()).hexdigest(),
+            'submitted_sha256':hashlib.sha256(normalized.encode()).hexdigest(),
+            'original_characters':len(patch),'submitted_characters':len(normalized),
+            'scope':'Patch transport framing only; no hunk counts, paths or line contents repaired'}
+    return normalized,report
+
+
 def export_predictions(run,input_path,output_path,model_name,expected_ids=None):
     converted=[];seen=set()
     for _,row in read_jsonl(input_path):
@@ -32,7 +48,8 @@ def export_predictions(run,input_path,output_path,model_name,expected_ids=None):
         if expected_ids is not None and instance_id not in expected_ids: raise ValueError("Prediction is outside the frozen task manifest")
         patch=row.get("model_patch")
         if patch is None: patch=(row.get("test_result") or {}).get("git_patch","")
-        if not isinstance(patch,str): raise ValueError("Patch must be a string")
+        patch,transport=normalize_patch_transport(patch)
+        if transport['changed']:run.event('prediction_patch_transport_normalized',instance_id=instance_id,**transport)
         converted.append({"instance_id":instance_id,"model_name_or_path":model_name,"model_patch":patch});seen.add(instance_id)
     if expected_ids is not None:
         for missing in sorted(set(expected_ids)-seen):

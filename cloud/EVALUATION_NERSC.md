@@ -559,6 +559,17 @@ with `scancel JOB_ID`, using the GPU job ID printed in 4a. Preserve the separate
 
 ### 4d. Grade saved patches — CPU only
 
+Patch export and grading normalize the terminal's CRLF line framing to LF and
+append a final newline when missing. The pinned agent exporter uses `.strip()`,
+so its saved Git diff can end mid-line even when all declared hunk lines exist.
+Grading writes a normalized copy and `patch_transport.json` with both SHA-256
+hashes; it preserves the saved prediction and original agent output. It does not
+change hunk counts, infer missing lines, remove files or generate another answer.
+For a saved prediction that failed only because its final newline was missing,
+install the corrected `evaluation.py` and `benchmark.py` helpers and rerun `grade`
+in the same study. No GPU inference or token-ledger reset is required.
+
+
 ```bash
 .envs/eval/bin/python scripts/cloud_benchmark.py grade \
   --suite development --state results/benchmark_3b --max-tasks 1

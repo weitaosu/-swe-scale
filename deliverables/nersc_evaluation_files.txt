@@ -35,6 +35,7 @@ tests/test_cloud_benchmark.py
 tests/test_cloud_validation.py
 tests/test_container_service.py
 tests/test_checkout_identity.py
+tests/test_patch_transport.py
 tests/test_context_window.py
 tests/test_task_environment.py
 tests/test_container_images.py

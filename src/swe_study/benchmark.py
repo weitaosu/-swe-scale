@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from .common import ROOT, canonical_hash, local_path, read_json, sha256_file, write_json, write_jsonl
 from .data import records
-from .evaluation import public_instance, validate_grader_report
+from .evaluation import public_instance, validate_grader_report, normalize_patch_transport
 
 
 def suite_rows(suite):
@@ -130,7 +130,11 @@ def grader_failure_details(run,reason,report=None):
 def grade_one(run,row,prediction,control=None):
     """Use the pinned official task-repository grader, keeping gold grader-only."""
     dataset=run.path/"grading_dataset.json";write_json(dataset,[row])
-    predictions=run.path/"predictions.jsonl";write_jsonl(predictions,[prediction])
+    patch,transport=normalize_patch_transport(prediction['model_patch'])
+    write_json(run.path/"patch_transport.json",{'instance_id':row['instance_id'],**transport,
+               'saved_prediction_unchanged':True})
+    predictions=run.path/"predictions.jsonl"
+    write_jsonl(predictions,[{**prediction,'model_patch':patch}])
     command=[str(ROOT/".envs/eval/bin/python"),str(ROOT/"scripts/swebench_entry.py"),
              "--dataset_name",str(dataset),"--predictions_path",str(predictions),
              "--max_workers","1","--run_id",run.id,"--instance_ids",row["instance_id"]]
