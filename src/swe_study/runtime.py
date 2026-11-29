@@ -4,6 +4,71 @@ import atexit,hashlib,json,os,shutil,tomllib
 from .common import ROOT,read_json,write_json,sha256_file
 
 
+EDITOR_DIRECTORY_VIEW_BOOTSTRAP = r'''
+def _swe_study_install_directory_view():
+    import importlib.metadata
+    import inspect
+    import shlex
+    import openhands_aci.editor.editor as editor
+    version = 'starting-symlink-directory-view-v1'
+    installed = getattr(editor.OHEditor, '_swe_study_directory_view', None)
+    if installed == version:
+        return
+    if installed is not None or importlib.metadata.version('openhands-aci') != '0.1.0':
+        raise RuntimeError('Unexpected editor version; directory overlay not installed')
+    original = editor.OHEditor.view
+    source = inspect.getsource(original)
+    if 'find {path} -maxdepth 2' not in source:
+        raise RuntimeError('Unexpected editor directory implementation')
+    def view(self, path, view_range=None):
+        if path.is_symlink() and path.is_dir() and not view_range:
+            # Follow only the command-line directory symlink, not nested links.
+            command = 'find -H ' + shlex.quote(str(path)) + " -maxdepth 2 -not -path '*/\\.*'"
+            _, stdout, stderr = editor.run_shell_cmd(command)
+            if not stderr:
+                stdout = ("Here's the files and directories up to 2 levels deep in "
+                          + str(path) + ', excluding hidden items:\n' + stdout + '\n')
+            return editor.CLIResult(output=stdout, error=stderr)
+        return original(self, path, view_range)
+    editor.OHEditor.view = view
+    editor.OHEditor._swe_study_directory_view = version
+_swe_study_install_directory_view()
+print('SWE_STUDY_DIRECTORY_VIEW_READY')
+'''
+
+
+def configure_editor_directory_views(runtime_class, log_dir):
+    """Install a runtime-kernel overlay before its first real editor action.
+
+    The agent's action and observation are passed through unchanged. The internal
+    bootstrap does not alter the task checkout, model prompt or reference tests.
+    """
+    if getattr(runtime_class, '_swe_study_directory_view_wrapper', False):
+        return
+    from openhands.events.action import IPythonRunCellAction
+    original = runtime_class.run_action
+    def run_action(self, action):
+        if isinstance(action, IPythonRunCellAction) and not getattr(self, '_swe_study_directory_view_ready', False):
+            bootstrap = IPythonRunCellAction(code=EDITOR_DIRECTORY_VIEW_BOOTSTRAP, include_extra=False)
+            bootstrap.timeout = 60
+            observation = original(self, bootstrap)
+            content = getattr(observation, 'content', '')
+            if (type(observation).__name__ != 'IPythonRunCellObservation'
+                    or 'SWE_STUDY_DIRECTORY_VIEW_READY' not in content
+                    or 'Traceback' in content):
+                raise RuntimeError('Runtime editor directory overlay failed: ' + content)
+            self._swe_study_directory_view_ready = True
+            write_json(Path(log_dir)/'editor_directory_overlay.json', {
+                'policy': 'starting-symlink-directory-view-v1',
+                'bootstrap_sha256': hashlib.sha256(EDITOR_DIRECTORY_VIEW_BOOTSTRAP.encode()).hexdigest(),
+                'bootstrap_observation': content,
+                'scope': 'Directory view follows its starting symlink only; task files unchanged',
+            })
+        return original(self, action)
+    runtime_class.run_action = run_action
+    runtime_class._swe_study_directory_view_wrapper = True
+
+
 def canonical_image_id(value):
     """Compare complete image hashes across Docker API and Podman CLI spelling."""
     import re
@@ -145,6 +210,7 @@ def configure_task_images(rows,log_dir,run_id):
     import uuid,subprocess,yaml
     from openhands.core.config import AppConfig,SandboxConfig
     from openhands.runtime.impl.eventstream.eventstream_runtime import EventStreamRuntime
+    configure_editor_directory_views(EventStreamRuntime, log_dir)
     repairs=read_json('manifests/image_overrides.json')['overrides'] if (ROOT/'manifests/image_overrides.json').exists() else {}
     mapping={};runtime_images={}
     cache=read_json('manifests/runtime_cache.json') if (ROOT/'manifests/runtime_cache.json').exists() else {}

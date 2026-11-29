@@ -122,6 +122,22 @@ def main():
             if getattr(observation,'exit_code',None)!=0 or 'SWE_STUDY_CHECKOUT_OK' not in observation.content:
                 print(json.dumps(checkout,indent=2))
                 raise ValueError('Runtime task checkout/command execution failed; inspect '+str(run.path/'checkout.json'))
+            # The agent-facing workspace is a symlink. A file-only probe under
+            # /testbed cannot catch an editor that reports that directory empty.
+            listing_alias='/tmp/swe_study_directory_'+run.id
+            listing_code=('from pathlib import Path; '
+                          'Path('+repr(listing_alias)+').symlink_to("/testbed", target_is_directory=True)')
+            observation,record=control_action(run,runtime,CmdRunAction(command='python -c '+shlex.quote(listing_code)))
+            if getattr(observation,'exit_code',None)!=0:
+                raise ValueError('Runtime directory-view fixture failed')
+            observation,record=control_action(run,runtime,IPythonRunCellAction(
+                code='print(file_editor(command="view", path='+repr(listing_alias)+'))',include_extra=False))
+            write_json(run.path/'workspace_directory_view.json',record)
+            # The editor bounds long listings. Require a real descendant line,
+            # rather than a sentinel which could fall beyond that output limit.
+            if (not any(line.startswith(listing_alias+'/') for line in observation.content.splitlines())
+                    or 'ERROR:' in observation.content):
+                raise ValueError('Runtime editor cannot list the symlinked workspace; inspect workspace_directory_view.json')
             marker='/testbed/.swe_study_probe_'+run.id.replace('-','_')
             actions=[IPythonRunCellAction(code='print(file_editor(command="create", path='+repr(marker)+', file_text="before\\n"))'),
                      IPythonRunCellAction(code='print(file_editor(command="view", path='+repr(marker)+'))'),
@@ -138,6 +154,7 @@ def main():
             write_json(run.path/'runtime.json',{'passed':True,'instance_id':rows[0]['instance_id'],
                          'base_image':image,'runtime_image':details['Config']['Image'],
                          'runtime_image_id':details['Image'],'tool_execution':'view/edit/test/patch passed',
+                         'workspace_directory_view':'starting-symlink listing passed',
                          'checkout_validation':'Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json'})
         finally:
             if runtime.container is not None:

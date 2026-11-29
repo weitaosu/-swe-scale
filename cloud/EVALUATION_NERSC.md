@@ -722,6 +722,14 @@ Rerun preservation after evaluation to archive the new results too.
 
 ## Sources and remaining validation
 
+The [agent directory-view audit](../BENCHMARK_AGENT_AUDIT.md) documents a defect
+in the pinned editor's listing of the symlinked workspace. The runtime overlay
+corrects starting-symlink directory views and preparation now checks this exact
+tool behavior. After installing that runtime change, use a new benchmark state
+and new server token-ledger directory; keep the original studies unchanged.
+First validate the CPU directory-view check on NERSC. Local editor regression
+tests do not establish improved task resolution.
+
 - [NERSC Podman-HPC](https://docs.nersc.gov/development/containers/podman-hpc/overview/)
 - [Podman Docker-compatible API service](https://docs.podman.io/en/latest/markdown/podman-system-service.1.html)
 - [NERSC interactive jobs](https://docs.nersc.gov/jobs/interactive/)

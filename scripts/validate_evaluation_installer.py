@@ -58,7 +58,8 @@ def main():
             assert (ROOT/name).is_file(),name
         # A focused runtime fix must preserve unrelated operator edits and policy.
         for selected in (['scripts/prepare_task_runtime.py','tests/test_checkout_identity.py'],
-                         ['src/swe_study/evaluation.py','src/swe_study/benchmark.py']):
+                         ['src/swe_study/evaluation.py','src/swe_study/benchmark.py'],
+                         ['src/swe_study/runtime.py','scripts/prepare_task_runtime.py','tests/test_editor_directory_view.py']):
             for name in selected:
                 if name in before:(project/name).write_text(before[name])
             snapshot={name:(project/name).read_bytes() for name in files}

@@ -36,6 +36,7 @@ tests/test_cloud_validation.py
 tests/test_container_service.py
 tests/test_checkout_identity.py
 tests/test_patch_transport.py
+tests/test_editor_directory_view.py
 tests/test_context_window.py
 tests/test_task_environment.py
 tests/test_container_images.py
@@ -46,6 +47,7 @@ cloud/nersc/recover_containers.sh
 cloud/nersc/containers-network.toml
 cloud/nersc/podman-bin/docker
 cloud/EVALUATION_NERSC.md
+BENCHMARK_AGENT_AUDIT.md
 scripts/package_cloud.py
 scripts/build_cloud_evaluation_patch.py
 scripts/validate_evaluation_installer.py
