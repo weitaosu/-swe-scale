@@ -1,0 +1,15 @@
+{
+  "incremental_cap_enabled": false,
+  "status": "applied",
+  "authorization": "User explicitly requested removal of the project 70 GB limit",
+  "min_free_bytes": 25000000000,
+  "initial_usage_baseline_preserved": true,
+  "backup": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-policy-backups/20261129T022640-50647",
+  "changed": [
+    {
+      "path": "manifests/storage_baseline.json",
+      "before_sha256": "0de572f1a8905d7298b13ae2f8dc6ea3948b5ebf919fd5b9710ce63bda3b5928",
+      "after_sha256": "b2930c47392ba7fd4687d46ac00a6253db53dfbe6901d44a653472d6d8832a04"
+    }
+  ]
+}

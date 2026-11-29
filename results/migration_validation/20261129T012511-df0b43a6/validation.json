@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "scope": "Synthetic CPU artifact and local Git LFS round trips; not a real NERSC export or GitHub binary download"
+}

@@ -182,7 +182,7 @@ tar -czf "backups/adapter-$(date -u +%Y%m%dT%H%M%S).tar.gz" \
   checkpoints/cloud/qwen-7b-32k.plan.json manifests \
   data/metadata results/cloud_train results/cloud_train_rank0 \
   results/validate-checkpoint'''),
-    prose("The 70 GB project-growth cap and 25 GB filesystem-free floor remain enabled. Project accounting ignores other users' filesystem growth; its directory-size sample is cached for up to 60 seconds. It does not replace NERSC user quotas: run showquota before large operations. Keep backups within the remaining budget. [3]"),
+    prose("The user removed the project-growth cap. The 25 GB filesystem-free floor remains enabled. Project accounting reports growth and caches its directory-size sample for up to 60 seconds. It does not replace NERSC user quotas: run showquota before large operations and retain sufficient space for temporary copies. [3]"),
     prose("No CUDA device: run through the GPU launcher, not directly on the login node. Submission rejected: verify the CPU/GPU account, constraint, QOS and GPU count. Out of memory: use the 16K fallback below. Nonempty output: resume a complete checkpoint or choose a fresh output. For any other error, keep the job ID, Slurm .out/.err and results run directory."),
     heading("Prepare and test the 16K fallback"),
     code(r'''sbatch -A "$CPU_ACCOUNT" --export=ALL,CONTEXT=16384 \

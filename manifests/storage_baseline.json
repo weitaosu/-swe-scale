@@ -5,6 +5,6 @@
   "project_initial_bytes": 139270,
   "initial_free_bytes": 102881542144,
   "volume_total_bytes": 1023119716352,
-  "max_incremental_bytes": 70000000000,
+  "max_incremental_bytes": null,
   "min_free_bytes": 25000000000
 }

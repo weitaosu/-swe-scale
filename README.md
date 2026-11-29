@@ -1,5 +1,16 @@
 # CS6158 Qwen QLoRA and SWE agent study
 
+## Moving servers and preserving trained weights
+
+**A normal Git push does not back up the trained adapters.** `checkpoints/`,
+detailed result logs and source snapshot ZIPs are ignored. The committed NERSC
+snapshot contains metadata, not the three completed cloud adapter weight files.
+Use the [migration and upload guide](docs/migration_and_upload.md) and
+`scripts/migrate_results.py` to export complete checkpoints and result records
+into checksummed Git LFS parts. Pretrained base weights can be downloaded again;
+retain their exact revisions and the trained LoRA weights. Verify a fresh
+download on the destination before retiring the original server.
+
 ## Current NERSC results
 
 Status at the **2026-11-24 03:16 UTC** NERSC export: the real 1.5B, 3B and 7B
@@ -92,10 +103,11 @@ of process liveness. Inspect the recorded PID, child process and inner build
 logs when a preparation stage is quiet. The 30-step bar is an episode limit;
 the development denominator remains five tasks and ten episodes per model.
 
-The approved 70 GB incremental storage cap and 25 GB free-space floor still
-apply. They are project safeguards, separate from NERSC quota. The scratch
-project already resides on `/pscratch`; changing its path does not create more
-budget. Preserve models, checkpoints, logs and token ledgers. Verify durable
+The user removed the project incremental storage cap. The **25 GB free-space
+floor** remains enabled; actual NERSC quotas still apply. Existing initialized
+projects can apply the policy with `scripts/remove_storage_cap.py --root PATH`;
+the helper backs up the old policy and preserves the measured usage baseline.
+Preserve models, checkpoints, logs and token ledgers. Verify durable
 archive copies before removing staging archives; this export does not confirm
 completion of an HPSS transfer.
 

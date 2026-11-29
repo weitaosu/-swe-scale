@@ -1,0 +1,34 @@
+{
+  "scope": "Fetched Git main and workstation files only; no live NERSC filesystem access",
+  "head": "8da6a7490c4d06f9564bdae7e25fbcdb936d76c5",
+  "remote_main": "8da6a7490c4d06f9564bdae7e25fbcdb936d76c5",
+  "remote_url": "https://github.com/weitaosu/-swe-scale.git",
+  "lfs_version": "git-lfs/3.4.1 (GitHub; linux amd64; go 1.22.2)",
+  "trained_cloud_adapters": [
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+      "local_weights_present": false,
+      "weight_tracked_on_remote_main": false
+    },
+    {
+      "path": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1",
+      "local_weights_present": false,
+      "weight_tracked_on_remote_main": false
+    },
+    {
+      "path": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+      "local_weights_present": false,
+      "weight_tracked_on_remote_main": false
+    }
+  ],
+  "tracked_checkpoint_files": 0,
+  "tracked_nersc_snapshot_files": 38,
+  "ignored_critical_paths": [
+    "checkpoints/",
+    "results/**/*.log",
+    "results/**/source_snapshot.zip",
+    "data/processed/"
+  ],
+  "status": "incomplete_backup_cloud_weights_not_uploaded",
+  "guide": "docs/migration_and_upload.md"
+}

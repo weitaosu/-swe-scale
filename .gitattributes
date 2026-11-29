@@ -1,0 +1,2 @@
+# Migration archives contain trained weights and optimizer states; never plain Git.
+artifacts/migration/**/payload.tar.part-* filter=lfs diff=lfs merge=lfs -text

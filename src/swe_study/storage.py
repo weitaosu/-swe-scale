@@ -55,9 +55,8 @@ class StorageGuard:
                 growth+=max(0,docker["initial_physical_free_bytes"]-docker_free)
         if free-reserve_bytes < self.baseline["min_free_bytes"]:
             raise StorageLimit("The operation would violate the 25 GB free-space floor")
-        if growth+reserve_bytes > self.baseline["max_incremental_bytes"]:
-            raise StorageLimit("The operation would exceed the approved 70 GB incremental storage cap")
-        return {"free_bytes":free,"conservative_volume_growth_bytes":growth,"reserved_bytes":reserve_bytes,"docker_physical_free_bytes":docker_free,
+        # Project growth is measured for reporting; no incremental cap is enforced.
+        return {"incremental_cap_enabled":False,"free_bytes":free,"conservative_volume_growth_bytes":growth,"reserved_bytes":reserve_bytes,"docker_physical_free_bytes":docker_free,
                 "accounting_mode":self.baseline.get("accounting_mode","filesystem"),"measurement_cache_seconds":60 if project_accounting else 0}
     def snapshot(self):
         d = self.check()
