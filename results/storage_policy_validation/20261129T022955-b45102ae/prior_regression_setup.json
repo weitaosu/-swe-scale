@@ -1,0 +1,6 @@
+{
+  "prior_run": "results/storage_policy_validation/20261129T022504-fda8ba6e",
+  "storage_tests": "66 passed",
+  "evaluation_tests": "105 passed; 2 failed because the isolated worktree lacks the ignored pinned vendor package",
+  "correction": "Use the existing main-workspace pinned SWE-bench package through PYTHONPATH."
+}

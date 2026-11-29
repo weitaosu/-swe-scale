@@ -2,9 +2,13 @@
 
 ## Moving servers and preserving trained weights
 
-**A normal Git push does not back up the trained adapters.** `checkpoints/`,
-detailed result logs and source snapshot ZIPs are ignored. The committed NERSC
-snapshot contains metadata, not the three completed cloud adapter weight files.
+**A normal Git push does not back up ignored checkpoint files.** The verified
+Git LFS archive in `artifacts/nersc/nersc-20261129T014403Z` contains all three final
+cloud LoRA adapters, retained training state, processed data, and result records.
+The archive was uploaded and a fresh download/restoration passed all checksums.
+Pretrained base model weights are excluded and can be downloaded at their pinned
+revisions. The older `results/nersc_uploaded/20261124T031613Z` export contains
+metadata rather than adapter weight files.
 Use the [migration and upload guide](docs/migration_and_upload.md) and
 `scripts/migrate_results.py` to export complete checkpoints and result records
 into checksummed Git LFS parts. Pretrained base weights can be downloaded again;

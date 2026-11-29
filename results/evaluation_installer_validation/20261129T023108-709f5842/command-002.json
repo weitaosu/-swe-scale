@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "deliverables/nersc_evaluation_patch.py",
+    "--root",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/.cache/tmp/evaluation-installer-20261129T023108-709f5842"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/results/evaluation_installer_validation/20261129T023108-709f5842/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/results/evaluation_installer_validation/20261129T023108-709f5842/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.771737998999015
+}

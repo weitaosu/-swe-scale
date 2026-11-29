@@ -1,0 +1,7 @@
+{
+  "scope": "First isolated pytest invocation",
+  "passed": 43,
+  "setup_errors": 23,
+  "cause": "The new checkout did not yet have .cache/tmp; pytest basetemp requires its parent directory.",
+  "correction": "Call setup_environment before validation and explicitly select the isolated src directory."
+}

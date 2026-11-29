@@ -1,0 +1,25 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "-m",
+    "pytest",
+    "tests/test_cloud_validation.py",
+    "tests/test_cloud_benchmark.py",
+    "tests/test_container_service.py",
+    "tests/test_context_window.py",
+    "tests/test_task_environment.py",
+    "tests/test_container_images.py",
+    "tests/test_storage_policy.py",
+    "-q",
+    "--capture=sys",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/.cache/tmp/pytest-cloud-eval-20261129T022956-1741584d"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/results/cloud_evaluation_validation/20261129T022956-1741584d/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/storage-cap-removal/results/cloud_evaluation_validation/20261129T022956-1741584d/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 66.80161954399955
+}
