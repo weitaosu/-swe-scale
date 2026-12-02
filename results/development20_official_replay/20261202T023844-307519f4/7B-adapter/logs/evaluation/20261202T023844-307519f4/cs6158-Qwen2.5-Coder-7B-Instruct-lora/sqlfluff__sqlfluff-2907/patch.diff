@@ -1,0 +1,57 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..b971c8ae
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,22 @@
++# Reproduce SQLFluff Jinja variable issue
++with open('temp.sql', 'w') as f:
++    f.write("""
++{% if True %}
++    {% set some_var %}1{% endset %}
++    SELECT {{some_var}}
++{% endif %}
++""")
++
++import subprocess
++
++# Run SQLFluff lint
++result = subprocess.run(['sqlfluff', 'lint', './temp.sql'], capture_output=True, text=True)
++print("SQLFluff Output:")
++print(result.stdout)
++
++# Check for error message
++error_message = "Undefined jinja template variable"
++if error_message in result.stdout:
++    print(f"Error reproduced successfully: {error_message}")
++else:
++    print("Error not reproduced.")
+\ No newline at end of file
+diff --git a/src/sqlfluff/core/templaters/jinja.py b/src/sqlfluff/core/templaters/jinja.py
+index 709e03d5..71b8dc3c 100644
+--- a/src/sqlfluff/core/templaters/jinja.py
++++ b/src/sqlfluff/core/templaters/jinja.py
+@@ -203,6 +203,16 @@ class JinjaTemplater(PythonTemplater):
+                 line_no=line_no,
+                 line_pos=pos,
+             )
++        elif isinstance(tree, jinja2.nodes.If):
++            # Check for variables set within the condition
++            for node in tree.body:
++                if isinstance(node, jinja2.nodes.Assign):
++                    for target in node.targets:
++                        if isinstance(target, jinja2.nodes.Name):
++                            variable_names.add(target.name)
++            # Recursively crawl through the body to track variables
++            for node in tree.body:
++                yield from cls._crawl_tree(node, variable_names, raw)
+ 
+     def _get_jinja_env(self, config=None):
+         """Get a properly configured jinja environment."""
+diff --git a/temp.sql b/temp.sql
+new file mode 100644
+index 00000000..1b123d4e
+--- /dev/null
++++ b/temp.sql
+@@ -0,0 +1 @@
++{% if True %}\n    {% set some_var %}1{% endset %}\n    SELECT {{some_var}}\n{% endif %}

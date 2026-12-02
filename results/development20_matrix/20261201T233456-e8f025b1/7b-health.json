@@ -1,0 +1,18 @@
+{
+  "status": "ready",
+  "model": "cs6158-Qwen2.5-Coder-7B-Instruct",
+  "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+  "quantization": "nf4",
+  "max_context": 8192,
+  "paired": true,
+  "models": [
+    "cs6158-Qwen2.5-Coder-7B-Instruct-base",
+    "cs6158-Qwen2.5-Coder-7B-Instruct-lora"
+  ],
+  "adapter_weights_sha256": "d569190773a1a634a4434caec333ff005979a11d6cb47e4e4c0a71b5c10e5394",
+  "task_token_budget": 32768,
+  "max_new_tokens": 2048,
+  "task_set_sha256": "818201c4b1d1a84fda9453b1a90b919cb5055231057c5edd3ad9256e7fcf58b1",
+  "allocation_deadline_unix": null,
+  "context_policy": "history-window-v2"
+}

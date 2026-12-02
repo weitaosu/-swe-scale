@@ -1,0 +1,14 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py",
+    "report"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261130T221620-137a849b/command-014.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261130T221620-137a849b/command-014.stderr.log",
+  "returncode": 1,
+  "error_type": "RuntimeError",
+  "error": "Command failed (1): /mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python\nTraceback (most recent call last):\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py\", line 279, in main\n    entry = grade_saved(run, episode, calibration)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py\", line 120, in grade_saved\n    history = json.loads(output.read_text())[\"history\"]\n              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'history'\nTraceback (most recent call last):\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py\", line 293, in <module>\n    main()\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py\", line 279, in main\n    entry = grade_saved(run, episode, calibration)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py\", line 120, in grade_saved\n    history = json.loads(output.read_text())[\"history\"]\n              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'history'\n",
+  "elapsed_seconds": 13.809311168999557
+}

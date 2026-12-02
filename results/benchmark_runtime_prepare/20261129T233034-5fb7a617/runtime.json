@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pvlib__pvlib-python-1048",
+  "base_image": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_rc8pbvwtgvzuok1k_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json"
+}

@@ -1,0 +1,48 @@
+{
+  "instance_id": "pvlib__pvlib-python-807",
+  "image": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+  "kind": "untouched",
+  "statuses": {
+    "pvlib/test/test_scaling.py": "ERROR"
+  },
+  "log": "results/partial_control/20261130T220446-be738e21/logs/evaluation/20261130T220446-be738e21/untouched/pvlib__pvlib-python-807/test_output.txt",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "pvlib/test/test_scaling.py::test_latlon_to_xy_zero",
+          "pvlib/test/test_scaling.py::test_latlon_to_xy_single",
+          "pvlib/test/test_scaling.py::test_latlon_to_xy_array",
+          "pvlib/test/test_scaling.py::test_latlon_to_xy_list",
+          "pvlib/test/test_scaling.py::test_compute_wavelet_series",
+          "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex",
+          "pvlib/test/test_scaling.py::test_compute_wavelet_array",
+          "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid",
+          "pvlib/test/test_scaling.py::test_wvm_series",
+          "pvlib/test/test_scaling.py::test_wvm_array",
+          "pvlib/test/test_scaling.py::test_wvm_series_xyaslist",
+          "pvlib/test/test_scaling.py::test_wvm_invalid"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-807/prepared.json"
+}

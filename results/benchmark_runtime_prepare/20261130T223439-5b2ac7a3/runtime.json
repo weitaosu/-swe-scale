@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pylint-dev__astroid-983",
+  "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-983:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_qb3x6os0oxrw81m8_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:78ad866b7229c97a24baaa295ad90f1d313a11d7be28a61fdd82e7a06f6d0e82",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit"
+}

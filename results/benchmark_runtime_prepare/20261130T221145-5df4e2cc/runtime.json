@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "marshmallow-code__marshmallow-1229",
+  "base_image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_r6pbble2nzmsg9ro_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:145d63ea4720fcdc56a4bfbd48894e710b829abb4e40d83d2d620e9ffcd23bf1",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit"
+}

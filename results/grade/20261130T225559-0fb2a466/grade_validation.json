@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "control": "gold",
+  "total_instances": 1,
+  "resolved_instances": 1,
+  "resolved_ids": [
+    "pydicom__pydicom-811"
+  ],
+  "scope": "control",
+  "official_report": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225559-0fb2a466/logs/evaluation/20261130T225559-0fb2a466/results.json"
+}

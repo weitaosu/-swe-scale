@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "instance_id": "pydicom__pydicom-938",
+  "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_atqa2ktajgod37n9_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:8c02369ea38eeee3f9496207d6149104f81b0d301799ddd31179919af67cf2cc",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+  "base_image_id": "sha256:9649878d5264e487216fae34839cc91f20711506f186d6b6953405e45384f7e7",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938@sha256:9dba070c20d0e9df2bc2d82d7dd070932463bbeba1c075206349744e04b9d1a4"
+  ],
+  "gold_control": "results/benchmark_gold_control/20261130T222359-726e0fc6",
+  "gold_passed": true,
+  "blank_control": "results/benchmark_blank_control/20261130T222435-e40b2ce4",
+  "new_image_ids": [
+    "sha256:8c02369ea38eeee3f9496207d6149104f81b0d301799ddd31179919af67cf2cc",
+    "sha256:9649878d5264e487216fae34839cc91f20711506f186d6b6953405e45384f7e7"
+  ],
+  "runtime_run": "results/benchmark_runtime_prepare/20261130T222505-98f0ed97"
+}

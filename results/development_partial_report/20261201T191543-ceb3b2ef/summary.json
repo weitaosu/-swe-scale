@@ -1,0 +1,954 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "inference_protocol": "checkout-prompt-v1",
+  "reproduction_metric_sha256": "3a1dcb0e0b0c708bea4f8c2a1c05f4edae3e727a7112f35d433945fa6826532e",
+  "reporter_sha256": "f88e5c993aa2f969b49db9c5f2ee73e6aa749be992fea2a620496ac6c593b05b",
+  "cohorts": {
+    "all20": {
+      "expected_per_condition": 20,
+      "groups": {
+        "1.5B base": {
+          "graded": 19,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 2,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 19,
+              "mean": 8109.421052631579
+            },
+            "episode_seconds": {
+              "episodes": 19,
+              "mean": 298.21729071815736
+            },
+            "decoded_tool_actions": {
+              "episodes": 19,
+              "mean": 0
+            },
+            "malformed_tool_observations": {
+              "episodes": 19,
+              "mean": 24.68421052631579
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 19,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 19,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1229"
+          ],
+          "official_resolved": 0,
+          "nonempty": 6,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 12,
+          "episodes_with_package_edit": 5,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 19,
+              "mean": 2238.7368421052633
+            },
+            "episode_seconds": {
+              "episodes": 19,
+              "mean": 177.1003244936317
+            },
+            "decoded_tool_actions": {
+              "episodes": 19,
+              "mean": 20.894736842105264
+            },
+            "malformed_tool_observations": {
+              "episodes": 19,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 19,
+              "mean": 1.6842105263157894
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 6,
+              "mean": 11.666666666666666
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 0.9238095238095239
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 5,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 4762.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 234.74616221319994
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 20.4
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 7,
+          "missing_ids": [
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 4,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 3,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 7,
+              "mean": 2443.8571428571427
+            },
+            "episode_seconds": {
+              "episodes": 7,
+              "mean": 227.79948916142843
+            },
+            "decoded_tool_actions": {
+              "episodes": 7,
+              "mean": 24.428571428571427
+            },
+            "malformed_tool_observations": {
+              "episodes": 7,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 7,
+              "mean": 2.5714285714285716
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 4,
+              "mean": 5.75
+            },
+            "regression_retention": {
+              "episodes": 3,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 100
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 18,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 18,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 18,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 18,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 6,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 6,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 6,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 6,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "anchors5": {
+      "expected_per_condition": 5,
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 2,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 14631.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 478.8663627498001
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 22
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 2,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 1,
+          "collection_errors": 1,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 1976
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 167.32602193900038
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 21.8
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 1.2
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 2,
+              "mean": 11
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 4762.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 234.74616221319994
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 20.4
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 2,
+          "episodes_with_package_edit": 2,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 2657.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 237.73697924160007
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 25.6
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 3.4
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 4
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "new15": {
+      "expected_per_condition": 15,
+      "groups": {
+        "1.5B base": {
+          "graded": 14,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 14,
+              "mean": 5780
+            },
+            "episode_seconds": {
+              "episodes": 14,
+              "mean": 233.69976499257064
+            },
+            "decoded_tool_actions": {
+              "episodes": 14,
+              "mean": 0
+            },
+            "malformed_tool_observations": {
+              "episodes": 14,
+              "mean": 25.642857142857142
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 14,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 14,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 14,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1229"
+          ],
+          "official_resolved": 0,
+          "nonempty": 4,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 8,
+          "episodes_with_package_edit": 4,
+          "collection_errors": 1,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 14,
+              "mean": 2332.5714285714284
+            },
+            "episode_seconds": {
+              "episodes": 14,
+              "mean": 180.59114683457145
+            },
+            "decoded_tool_actions": {
+              "episodes": 14,
+              "mean": 20.571428571428573
+            },
+            "malformed_tool_observations": {
+              "episodes": 14,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 14,
+              "mean": 1.8571428571428572
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 4,
+              "mean": 12
+            },
+            "regression_retention": {
+              "episodes": 14,
+              "mean": 0.9183673469387755
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        },
+        "3B adapter": {
+          "graded": 2,
+          "missing_ids": [
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 1,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 2,
+          "episodes_with_package_edit": 1,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 2,
+              "mean": 1909
+            },
+            "episode_seconds": {
+              "episodes": 2,
+              "mean": 202.95576396099932
+            },
+            "decoded_tool_actions": {
+              "episodes": 2,
+              "mean": 21.5
+            },
+            "malformed_tool_observations": {
+              "episodes": 2,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 2,
+              "mean": 0.5
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 1,
+              "mean": 11
+            },
+            "regression_retention": {
+              "episodes": 2,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 100
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 13,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 13,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 13,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 13,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 1,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 1,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 1,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 1,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

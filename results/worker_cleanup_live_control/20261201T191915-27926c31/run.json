@@ -1,0 +1,24 @@
+{
+  "run_id": "20261201T191915-27926c31",
+  "stage": "worker_cleanup_live_control",
+  "started_at": "2026-12-01T19:19:15.556415+00:00",
+  "status": "passed",
+  "config": {
+    "scope": "two owned disposable Docker containers; no inference"
+  },
+  "config_sha256": "11f15c9868e66245dd2b420b243991ff060069beb9c886298e896ccd3f65826e",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+  "argv": [
+    "-c"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 10205,
+  "parent_pid": 10200,
+  "condition_id": null,
+  "source_snapshot_sha256": "b6f9b80ec378dc0e23262dda9819df1e0cc1aa3bab7a26dace2d75c0fcaa8729",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T19:19:19.865756+00:00",
+  "elapsed_seconds": 2.6195655559999977
+}

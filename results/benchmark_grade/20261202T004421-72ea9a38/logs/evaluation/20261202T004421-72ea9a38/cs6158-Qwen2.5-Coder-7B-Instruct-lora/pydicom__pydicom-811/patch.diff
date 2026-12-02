@@ -1,0 +1,17 @@
+diff --git a/pydicom/filereader.py b/pydicom/filereader.py
+index 9e7bd8dc4..5f7ef9d6e 100644
+--- a/pydicom/filereader.py
++++ b/pydicom/filereader.py
+@@ -689,7 +689,8 @@ def read_partial(fileobj, stop_when=None, defer_size=None,
+ 
+     # Check to see if there's anything left to read
+     peek = fileobj.read(1)
+-    fileobj.seek(-1, 1)
++    if peek != '':
++        fileobj.seek(-1, 1)
+ 
+     # `filobj` should be positioned at the start of the dataset by this point.
+     # Ensure we have appropriate values for `is_implicit_VR` and
+diff --git a/testfile.dcm b/testfile.dcm
+new file mode 100644
+index 000000000..e69de29bb

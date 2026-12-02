@@ -1,0 +1,23 @@
+{
+  "args": [
+    "docker",
+    "buildx",
+    "build",
+    "--progress=plain",
+    "--load",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_rt6epm0jpli62wws_y766p9z6jyxsud5c",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_rt6epm0jpli62wws",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_cs6158_s_pyvista__pyvista-4329-vtk-9.2.6",
+    "--platform",
+    "linux/amd64",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/tmpa3t1pptp"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/runtime_build/20261130T232305-b73b4f64/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/runtime_build/20261130T232305-b73b4f64/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 155.74411186400175
+}

@@ -1,0 +1,792 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   examples/00-load/create-poly.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit 9038b52981cf7a2f007ff9a12b3df87b0e9f493c
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:40:22 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff b9ee9b9c0625d737dfd4a60e9ed10609e7e0b7fd
+diff --git a/examples/00-load/create-poly.py b/examples/00-load/create-poly.py
+index 243d57a6..c2d979d7 100644
+--- a/examples/00-load/create-poly.py
++++ b/examples/00-load/create-poly.py
+@@ -22,7 +22,7 @@ import pyvista as pv
+ vertices = np.array([[0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0.5, 0.5, -1]])
+ 
+ # mesh faces
+-faces = np.hstack(
++faces = []
+     [
+         [4, 0, 1, 2, 3],  # square
+         [3, 0, 1, 4],  # triangle
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: imageio in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (2.27.0)
+Requirement already satisfied: matplotlib>=3.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (3.7.1)
+Requirement already satisfied: numpy in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (1.24.4)
+Requirement already satisfied: pillow in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (9.5.0)
+Requirement already satisfied: pooch in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (1.7.0)
+Requirement already satisfied: scooby>=0.5.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (0.7.4)
+Requirement already satisfied: vtk in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.39.dev0) (9.2.6)
+Requirement already satisfied: contourpy>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (1.3.0)
+Requirement already satisfied: cycler>=0.10 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (1.4.7)
+Requirement already satisfied: packaging>=20.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (25.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (3.2.3)
+Requirement already satisfied: python-dateutil>=2.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (2.9.0.post0)
+Requirement already satisfied: importlib-resources>=3.2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.39.dev0) (6.5.2)
+Requirement already satisfied: zipp>=3.1.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from importlib-resources>=3.2.0->matplotlib>=3.0.1->pyvista==0.39.dev0) (3.21.0)
+Requirement already satisfied: six>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from python-dateutil>=2.7->matplotlib>=3.0.1->pyvista==0.39.dev0) (1.17.0)
+Requirement already satisfied: platformdirs>=2.5.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.39.dev0) (4.3.7)
+Requirement already satisfied: requests>=2.19.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.39.dev0) (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.39.dev0) (3.4.2)
+Requirement already satisfied: idna<4,>=2.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.39.dev0) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.39.dev0) (2.4.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.39.dev0) (2025.4.26)
+Building wheels for collected packages: pyvista
+  Building editable for pyvista (pyproject.toml): started
+  Building editable for pyvista (pyproject.toml): finished with status 'done'
+  Created wheel for pyvista: filename=pyvista-0.39.dev0-0.editable-py3-none-any.whl size=8653 sha256=b6d26a5b4b8fa88ef473ffc599550e94b561aae0e2d3f32060103325ef894664
+  Stored in directory: /tmp/pip-ephem-wheel-cache-nxa3jbkb/wheels/7d/66/67/70d1ee2124ccf21d601c352e25cdca10f611f7c8b3f9ffb9e4
+Successfully built pyvista
+Installing collected packages: pyvista
+  Attempting uninstall: pyvista
+    Found existing installation: pyvista 0.39.dev0
+    Uninstalling pyvista-0.39.dev0:
+      Successfully uninstalled pyvista-0.39.dev0
+Successfully installed pyvista-0.39.dev0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout b9ee9b9c0625d737dfd4a60e9ed10609e7e0b7fd tests/test_grid.py tests/test_polydata.py
+Updated 0 paths from 78340996
++ git apply -v -
+Checking patch tests/test_grid.py...
+Checking patch tests/test_polydata.py...
+Applied patch tests/test_grid.py cleanly.
+Applied patch tests/test_polydata.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA tests/test_grid.py tests/test_polydata.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-7.3.2, pluggy-1.5.0
+rootdir: /testbed
+configfile: pyproject.toml
+plugins: memprof-0.2.0, anyio-4.9.0, cov-4.0.0, pytest_pyvista-0.1.8, hypothesis-6.74.1, xdist-3.2.1
+collected 207 items
+
+tests/test_grid.py .s.....FF............................................ [ 25%]
+...............................................................          [ 56%]
+tests/test_polydata.py ..F............sss............................... [ 79%]
+..................sssss...................                               [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_init_from_arrays[False] _________________________
+
+specify_offset = False
+
+    @pytest.mark.parametrize('specify_offset', [False, True])
+    def test_init_from_arrays(specify_offset):
+        offset, cells, cell_type, points = create_hex_example()
+        if specify_offset:
+            grid = pyvista.UnstructuredGrid(cells, cell_type, points, deep=False)
+        else:
+            with pytest.warns(UserWarning, match="no longer accepts an offset array"):
+                grid = pyvista.UnstructuredGrid(offset, cells, cell_type, points, deep=False)
+    
+        assert grid.n_cells == 2
+        assert np.allclose(cells, grid.cells)
+        assert np.allclose(grid.cell_connectivity, np.arange(16))
+    
+        # grid.cells is not mutable
+>       assert not grid.cells.flags['WRITEABLE']
+E       assert not True
+
+tests/test_grid.py:150: AssertionError
+_________________________ test_init_from_arrays[True] __________________________
+
+specify_offset = True
+
+    @pytest.mark.parametrize('specify_offset', [False, True])
+    def test_init_from_arrays(specify_offset):
+        offset, cells, cell_type, points = create_hex_example()
+        if specify_offset:
+            grid = pyvista.UnstructuredGrid(cells, cell_type, points, deep=False)
+        else:
+            with pytest.warns(UserWarning, match="no longer accepts an offset array"):
+                grid = pyvista.UnstructuredGrid(offset, cells, cell_type, points, deep=False)
+    
+        assert grid.n_cells == 2
+        assert np.allclose(cells, grid.cells)
+        assert np.allclose(grid.cell_connectivity, np.arange(16))
+    
+        # grid.cells is not mutable
+>       assert not grid.cells.flags['WRITEABLE']
+E       assert not True
+
+tests/test_grid.py:150: AssertionError
+____________________________ test_init_from_arrays _____________________________
+
+    def test_init_from_arrays():
+        vertices = np.array([[0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0.5, 0.5, -1]])
+    
+        # mesh faces
+        faces = np.hstack([[4, 0, 1, 2, 3], [3, 0, 1, 4], [3, 1, 2, 4]]).astype(np.int8)
+    
+        mesh = pyvista.PolyData(vertices, faces)
+        assert mesh.n_points == 5
+        assert mesh.n_cells == 3
+    
+        mesh = pyvista.PolyData(vertices, faces, deep=True)
+        vertices[0] += 1
+        assert not np.allclose(vertices[0], mesh.points[0])
+    
+        # ensure that polydata raises a warning when inputting non-float dtype
+        with pytest.warns(Warning):
+            mesh = pyvista.PolyData(vertices.astype(np.int32), faces)
+    
+        # array must be immutable
+        with pytest.raises(ValueError):
+>           mesh.faces[0] += 1
+E           Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_polydata.py:87: Failed
+==================================== PASSES ====================================
+__________________________ test_extract_feature_edges __________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Extracting Feature Edges:   0%|          [00:00<?]Extracting Feature Edges: 100%|██████████[00:00<00:00]Extracting Feature Edges: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Extracting Feature Edges:   0%|          [00:00<?]Extracting Feature Edges: 100%|██████████[00:00<00:00]Extracting Feature Edges: 100%|██████████[00:00<00:00]
+___________________________ test_remove_cells[ind2] ____________________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-02 02:41:16.090 (   1.384s) [        E042E440]vtkGenericDataArray.txx:640    ERR| vtkUnsignedCharArray (0x346db00): Source array too small, requested tuple at index 54983502, but there are only 40 tuples in the array.
+2026-12-02 02:41:16.091 (   1.384s) [        E042E440]vtkGenericDataArray.txx:640    ERR| vtkTypeFloat64Array (0x35c5f00): Source array too small, requested tuple at index 140195792199920, but there are only 99 tuples in the array.
+------------------------------ Captured log call -------------------------------
+ERROR    root:errors.py:118 Source array too small, requested tuple at index 54983502, but there are only 40 tuples in the array.
+ERROR    root:errors.py:118 Source array too small, requested tuple at index 140195792199920, but there are only 99 tuples in the array.
+_____________________ test_remove_cells_not_inplace[ind2] ______________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-02 02:41:16.095 (   1.389s) [        E042E440]vtkGenericDataArray.txx:640    ERR| vtkUnsignedCharArray (0x35b6720): Source array too small, requested tuple at index 56316611, but there are only 40 tuples in the array.
+2026-12-02 02:41:16.095 (   1.389s) [        E042E440]vtkGenericDataArray.txx:640    ERR| vtkTypeFloat64Array (0x35e4720): Source array too small, requested tuple at index 140195792200048, but there are only 99 tuples in the array.
+------------------------------ Captured log call -------------------------------
+ERROR    root:errors.py:118 Source array too small, requested tuple at index 56316611, but there are only 40 tuples in the array.
+ERROR    root:errors.py:118 Source array too small, requested tuple at index 140195792200048, but there are only 99 tuples in the array.
+________________________________ test_edge_mask ________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Computing Edges:   0%|          [00:00<?]Computing Edges: 100%|██████████[00:00<00:00]Computing Edges: 100%|██████████[00:00<00:00]
+_______________________ test_boolean_union_intersection ________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Performing Boolean Operation:   0%|          [00:00<?]Performing Boolean Operation: 100%|██████████[00:00<00:00]Performing Boolean Operation: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Performing Boolean Operation:   0%|          [00:00<?]Performing Boolean Operation: 100%|██████████[00:00<00:00]Performing Boolean Operation: 100%|██████████[00:00<00:00]
+___________________________ test_boolean_difference ____________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Performing Boolean Operation:   0%|          [00:00<?]Performing Boolean Operation: 100%|██████████[00:00<00:00]Performing Boolean Operation: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Performing Boolean Operation:   0%|          [00:00<?]Performing Boolean Operation: 100%|██████████[00:00<00:00]Performing Boolean Operation: 100%|██████████[00:00<00:00]
+__________________________________ test_merge __________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Merging:   0%|          [00:00<?]Merging: 100%|██████████[00:00<00:00]Merging: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Merging:   0%|          [00:00<?]Merging: 100%|██████████[00:00<00:00]Merging: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Merging:   0%|          [00:00<?]Merging: 100%|██████████[00:00<00:00]Merging: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Merging:   0%|          [00:00<?]Merging: 100%|██████████[00:00<00:00]Merging: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Merging:   0%|          [00:00<?]Merging: 100%|██████████[00:00<00:00]Merging: 100%|██████████[00:00<00:00]
+______________________________ test_intersection _______________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Computing the intersection between two meshes:   0%|          [00:00<?]Computing the intersection between two meshes: 100%|██████████[00:00<00:00]Computing the intersection between two meshes: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Computing the intersection between two meshes:   0%|          [00:00<?]Computing the intersection between two meshes: 100%|██████████[00:00<00:00]Computing the intersection between two meshes: 100%|██████████[00:00<00:00]
+___________________________ test_curvature[maximum] ____________________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 0 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 1 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 5 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 6 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 13 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 14 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 21 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 22 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 29 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 30 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 37 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 38 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 45 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 46 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 53 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 54 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 61 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 62 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 69 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 70 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 77 have a large computation error... The maximum curvature is likely off.
+2026-12-02 02:41:16.369 (   1.663s) [        E042E440]      vtkCurvatures.cxx:373   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 78 have a large computation error... The maximum curvature is likely off.
+___________________________ test_curvature[minimum] ____________________________
+----------------------------- Captured stderr call -----------------------------
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 0 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 1 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 5 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 6 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 13 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 14 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 21 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 22 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 29 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 30 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 37 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 38 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 45 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 46 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 53 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 54 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 61 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 62 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 69 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 70 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 77 have a large computation error... The minimum curvature is likely off.
+2026-12-02 02:41:16.371 (   1.665s) [        E042E440]      vtkCurvatures.cxx:416   WARN| vtkCurvatures (0x3729b00): The Gaussian or mean curvature at point 78 have a large computation error... The minimum curvature is likely off.
+_________________________ test_subdivision[butterfly] __________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Subdividing Mesh:   0%|          [00:00<?]Subdividing Mesh: 100%|██████████[00:00<00:00]Subdividing Mesh: 100%|██████████[00:00<00:00]
+____________________________ test_subdivision[loop] ____________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Subdividing Mesh:   0%|          [00:00<?]Subdividing Mesh: 100%|██████████[00:00<00:00]Subdividing Mesh: 100%|██████████[00:00<00:00]
+___________________________ test_subdivision[linear] ___________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Subdividing Mesh:   0%|          [00:00<?]Subdividing Mesh: 100%|██████████[00:00<00:00]Subdividing Mesh: 100%|██████████[00:00<00:00]
+________________________________ test_decimate _________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Decimating Mesh:   0%|          [00:00<?]Decimating Mesh: 100%|██████████[00:00<00:00]Decimating Mesh: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Decimating Mesh:   0%|          [00:00<?]Decimating Mesh: 100%|██████████[00:00<00:00]Decimating Mesh: 100%|██████████[00:00<00:00]
+______________________________ test_decimate_pro _______________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Decimating Mesh:   0%|          [00:00<?]Decimating Mesh: 100%|██████████[00:00<00:00]Decimating Mesh: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Decimating Mesh:   0%|          [00:00<?]Decimating Mesh: 100%|██████████[00:00<00:00]Decimating Mesh: 100%|██████████[00:00<00:00]
+_______________________________ test_clip_plane ________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Clipping with Function:   0%|          [00:00<?]Clipping with Function: 100%|██████████[00:00<00:00]Clipping with Function: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Clipping with Function:   0%|          [00:00<?]Clipping with Function: 100%|██████████[00:00<00:00]Clipping with Function: 100%|██████████[00:00<00:00]
+_________________________ test_project_points_to_plane _________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Extracting Geometry:   0%|          [00:00<?]Extracting Geometry: 100%|██████████[00:00<00:00]Extracting Geometry: 100%|██████████[00:00<00:00]
+__________________________________ test_tube ___________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Creating Tube:   0%|          [00:00<?]Creating Tube: 100%|██████████[00:00<00:00]Creating Tube: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Creating Tube:   0%|          [00:00<?]Creating Tube: 100%|██████████[00:00<00:00]Creating Tube: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Creating Tube:   0%|          [00:00<?]Creating Tube: 100%|██████████[00:00<00:00]Creating Tube: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Creating Tube:   0%|          [00:00<?]Creating Tube: 100%|██████████[00:00<00:00]Creating Tube: 100%|██████████[00:00<00:00]
+_____________________________ test_smooth_inplace ______________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Smoothing Mesh:   0%|          [00:00<?]Smoothing Mesh: 100%|██████████[00:00<00:00]Smoothing Mesh: 100%|██████████[00:00<00:00]
+_______________________________ test_delaunay_2d _______________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Computing 2D Triangulation:   0%|          [00:00<?]Computing 2D Triangulation: 100%|██████████[00:00<00:00]Computing 2D Triangulation: 100%|██████████[00:00<00:00]
+  0%|          [00:00<?]Computing 2D Triangulation:   0%|          [00:00<?]Computing 2D Triangulation: 100%|██████████[00:00<00:00]Computing 2D Triangulation: 100%|██████████[00:00<00:00]
+______________________________ test_ribbon_filter ______________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Computing the Arc Length:   0%|          [00:00<?]Computing the Arc Length: 100%|██████████[00:00<00:00]Computing the Arc Length: 100%|██████████[00:00<00:00]
+_________________________________ test_extrude _________________________________
+----------------------------- Captured stderr call -----------------------------
+  0%|          [00:00<?]Extruding:   0%|          [00:00<?]Extruding: 100%|██████████[00:00<00:00]Extruding: 100%|██████████[00:00<00:00]
+========================= memory consumption estimates =========================
+tests::test_grid.py::test_fft_and_rfft                        - 9.4 MB
+tests::test_grid.py::test_fft_high_pass                       - 4.6 MB
+tests::test_grid.py::test_init_from_numpy_arrays              - 4.2 MB
+tests::test_grid.py::test_no_copy_rectilinear_grid            - 4.2 MB
+tests::test_polydata.py::test_polydata_repr_str               - 4.2 MB
+tests::test_polydata.py::test_project_points_to_plane         - 4.2 MB
+tests::test_grid.py::test_surface_indices                     - 4.1 MB
+tests::test_grid.py::test_extract_cells[False]                - 4.0 MB
+tests::test_grid.py::test_read_rectilinear_grid_from_pathlib  - 4.0 MB
+tests::test_grid.py::test_hide_cells[ind2]                    - 4.0 MB
+tests::test_polydata.py::test_save[.ply-True]                 - 4.0 MB
+tests::test_grid.py::test_gaussian_smooth                     - 2.8 MB
+tests::test_grid.py::test_fft_low_pass                        - 2.4 MB
+tests::test_grid.py::test_init_from_dict[True-True]           - 504.0 KB
+tests::test_grid.py::test_slice_structured                    - 504.0 KB
+tests::test_polydata.py::test_boolean_difference              - 504.0 KB
+tests::test_polydata.py::test_decimate_pro                    - 504.0 KB
+tests::test_grid.py::test_remove_cells_not_inplace[ind1]      - 476.0 KB
+tests::test_polydata.py::test_save[.vtk-True]                 - 476.0 KB
+tests::test_grid.py::test_init_polyhedron                     - 252.0 KB
+tests::test_grid.py::test_save[.vtu-True]                     - 200.0 KB
+tests::test_grid.py::test_cast_rectilinear_grid               - 200.0 KB
+tests::test_grid.py::test_volume                              - 100.0 KB
+tests::test_grid.py::test_init_from_polydata                  - 100.0 KB
+tests::test_grid.py::test_triangulate_inplace                 - 100.0 KB
+=========================== short test summary info ============================
+PASSED tests/test_grid.py::test_volume
+PASSED tests/test_grid.py::test_init_from_polydata
+PASSED tests/test_grid.py::test_init_from_structured
+PASSED tests/test_grid.py::test_init_from_unstructured
+PASSED tests/test_grid.py::test_init_from_numpy_arrays
+PASSED tests/test_grid.py::test_init_bad_input
+PASSED tests/test_grid.py::test_init_from_dict[False-False]
+PASSED tests/test_grid.py::test_init_from_dict[False-True]
+PASSED tests/test_grid.py::test_init_from_dict[True-False]
+PASSED tests/test_grid.py::test_init_from_dict[True-True]
+PASSED tests/test_grid.py::test_init_polyhedron
+PASSED tests/test_grid.py::test_cells_dict_hexbeam_file
+PASSED tests/test_grid.py::test_cells_dict_variable_length
+PASSED tests/test_grid.py::test_cells_dict_empty_grid
+PASSED tests/test_grid.py::test_cells_dict_alternating_cells
+PASSED tests/test_grid.py::test_destructor
+PASSED tests/test_grid.py::test_surface_indices
+PASSED tests/test_grid.py::test_extract_feature_edges
+PASSED tests/test_grid.py::test_triangulate_inplace
+PASSED tests/test_grid.py::test_save[.vtu-True]
+PASSED tests/test_grid.py::test_save[.vtu-False]
+PASSED tests/test_grid.py::test_save[.vtk-True]
+PASSED tests/test_grid.py::test_save[.vtk-False]
+PASSED tests/test_grid.py::test_pathlib_read_write
+PASSED tests/test_grid.py::test_init_bad_filename
+PASSED tests/test_grid.py::test_save_bad_extension
+PASSED tests/test_grid.py::test_linear_copy
+PASSED tests/test_grid.py::test_linear_copy_surf_elem
+PASSED tests/test_grid.py::test_extract_cells[True]
+PASSED tests/test_grid.py::test_extract_cells[False]
+PASSED tests/test_grid.py::test_merge
+PASSED tests/test_grid.py::test_merge_not_main
+PASSED tests/test_grid.py::test_merge_list
+PASSED tests/test_grid.py::test_merge_invalid
+PASSED tests/test_grid.py::test_init_structured_raise
+PASSED tests/test_grid.py::test_init_structured
+PASSED tests/test_grid.py::test_no_copy_polydata_init
+PASSED tests/test_grid.py::test_no_copy_polydata_points_setter
+PASSED tests/test_grid.py::test_no_copy_structured_mesh_init
+PASSED tests/test_grid.py::test_no_copy_structured_mesh_points_setter
+PASSED tests/test_grid.py::test_no_copy_pointset_init
+PASSED tests/test_grid.py::test_no_copy_pointset_points_setter
+PASSED tests/test_grid.py::test_no_copy_unstructured_grid_points_setter
+PASSED tests/test_grid.py::test_no_copy_rectilinear_grid
+PASSED tests/test_grid.py::test_grid_repr
+PASSED tests/test_grid.py::test_slice_structured
+PASSED tests/test_grid.py::test_invalid_init_structured
+PASSED tests/test_grid.py::test_save_structured[.vtk-True]
+PASSED tests/test_grid.py::test_save_structured[.vtk-False]
+PASSED tests/test_grid.py::test_save_structured[.vts-True]
+PASSED tests/test_grid.py::test_save_structured[.vts-False]
+PASSED tests/test_grid.py::test_load_structured_bad_filename
+PASSED tests/test_grid.py::test_instantiate_by_filename
+PASSED tests/test_grid.py::test_create_rectilinear_grid_from_specs
+PASSED tests/test_grid.py::test_create_rectilinear_after_init
+PASSED tests/test_grid.py::test_create_rectilinear_grid_from_file
+PASSED tests/test_grid.py::test_read_rectilinear_grid_from_file
+PASSED tests/test_grid.py::test_read_rectilinear_grid_from_pathlib
+PASSED tests/test_grid.py::test_raise_rectilinear_grid_non_unique
+PASSED tests/test_grid.py::test_cast_rectilinear_grid
+PASSED tests/test_grid.py::test_create_uniform_grid_from_specs
+PASSED tests/test_grid.py::test_uniform_grid_invald_args
+PASSED tests/test_grid.py::test_uniform_setters
+PASSED tests/test_grid.py::test_create_uniform_grid_from_file
+PASSED tests/test_grid.py::test_read_uniform_grid_from_file
+PASSED tests/test_grid.py::test_read_uniform_grid_from_pathlib
+PASSED tests/test_grid.py::test_cast_uniform_to_structured
+PASSED tests/test_grid.py::test_cast_uniform_to_rectilinear
+PASSED tests/test_grid.py::test_uniform_grid_to_tetrahedra
+PASSED tests/test_grid.py::test_fft_and_rfft
+PASSED tests/test_grid.py::test_fft_low_pass
+PASSED tests/test_grid.py::test_fft_high_pass
+PASSED tests/test_grid.py::test_save_rectilinear[.vtk-True]
+PASSED tests/test_grid.py::test_save_rectilinear[.vtk-False]
+PASSED tests/test_grid.py::test_save_rectilinear[.vtr-True]
+PASSED tests/test_grid.py::test_save_rectilinear[.vtr-False]
+PASSED tests/test_grid.py::test_save_uniform[.vtk-True]
+PASSED tests/test_grid.py::test_save_uniform[.vtk-False]
+PASSED tests/test_grid.py::test_save_uniform[.vti-True]
+PASSED tests/test_grid.py::test_save_uniform[.vti-False]
+PASSED tests/test_grid.py::test_grid_points
+PASSED tests/test_grid.py::test_grid_extract_selection_points
+PASSED tests/test_grid.py::test_gaussian_smooth
+PASSED tests/test_grid.py::test_remove_cells[ind0]
+PASSED tests/test_grid.py::test_remove_cells[ind1]
+PASSED tests/test_grid.py::test_remove_cells[ind2]
+PASSED tests/test_grid.py::test_remove_cells_not_inplace[ind0]
+PASSED tests/test_grid.py::test_remove_cells_not_inplace[ind1]
+PASSED tests/test_grid.py::test_remove_cells_not_inplace[ind2]
+PASSED tests/test_grid.py::test_remove_cells_invalid
+PASSED tests/test_grid.py::test_hide_cells[ind0]
+PASSED tests/test_grid.py::test_hide_cells[ind1]
+PASSED tests/test_grid.py::test_hide_cells[ind2]
+PASSED tests/test_grid.py::test_hide_points[ind0]
+PASSED tests/test_grid.py::test_hide_points[ind1]
+PASSED tests/test_grid.py::test_hide_points[ind2]
+PASSED tests/test_grid.py::test_set_extent
+PASSED tests/test_grid.py::test_UnstructuredGrid_cast_to_explicit_structured_grid
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_init
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_cast_to_unstructured_grid
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_save
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_hide_cells
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_show_cells
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_dimensions
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_visible_bounds
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_cell_id
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_cell_coords
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_neighbors
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_compute_connectivity
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_compute_connections
+PASSED tests/test_grid.py::test_ExplicitStructuredGrid_raise_init
+PASSED tests/test_grid.py::test_copy_no_copy_wrap_object
+PASSED tests/test_grid.py::test_copy_no_copy_wrap_object_vtk9
+PASSED tests/test_polydata.py::test_init
+PASSED tests/test_polydata.py::test_init_from_pdata
+PASSED tests/test_polydata.py::test_init_from_arrays_with_vert
+PASSED tests/test_polydata.py::test_init_from_arrays_triangular
+PASSED tests/test_polydata.py::test_init_as_points
+PASSED tests/test_polydata.py::test_init_as_points_from_list
+PASSED tests/test_polydata.py::test_invalid_init
+PASSED tests/test_polydata.py::test_invalid_file
+PASSED tests/test_polydata.py::test_lines_on_init
+PASSED tests/test_polydata.py::test_polydata_repr_str
+PASSED tests/test_polydata.py::test_geodesic
+PASSED tests/test_polydata.py::test_geodesic_fail
+PASSED tests/test_polydata.py::test_geodesic_distance
+PASSED tests/test_polydata.py::test_ray_trace
+PASSED tests/test_polydata.py::test_edge_mask
+PASSED tests/test_polydata.py::test_boolean_union_intersection
+PASSED tests/test_polydata.py::test_boolean_difference
+PASSED tests/test_polydata.py::test_boolean_difference_fail
+PASSED tests/test_polydata.py::test_subtract
+PASSED tests/test_polydata.py::test_merge
+PASSED tests/test_polydata.py::test_add
+PASSED tests/test_polydata.py::test_intersection
+PASSED tests/test_polydata.py::test_curvature[mean]
+PASSED tests/test_polydata.py::test_curvature[gaussian]
+PASSED tests/test_polydata.py::test_curvature[maximum]
+PASSED tests/test_polydata.py::test_curvature[minimum]
+PASSED tests/test_polydata.py::test_invalid_curvature
+PASSED tests/test_polydata.py::test_save[.ply-True]
+PASSED tests/test_polydata.py::test_save[.ply-False]
+PASSED tests/test_polydata.py::test_save[.vtp-True]
+PASSED tests/test_polydata.py::test_save[.vtp-False]
+PASSED tests/test_polydata.py::test_save[.stl-True]
+PASSED tests/test_polydata.py::test_save[.stl-False]
+PASSED tests/test_polydata.py::test_save[.vtk-True]
+PASSED tests/test_polydata.py::test_save[.vtk-False]
+PASSED tests/test_polydata.py::test_save_ply_texture_array[3-True]
+PASSED tests/test_polydata.py::test_save_ply_texture_array[3-False]
+PASSED tests/test_polydata.py::test_save_ply_texture_array[4-True]
+PASSED tests/test_polydata.py::test_save_ply_texture_array[4-False]
+PASSED tests/test_polydata.py::test_save_ply_texture_array_catch[True]
+PASSED tests/test_polydata.py::test_save_ply_texture_array_catch[False]
+PASSED tests/test_polydata.py::test_pathlib_read_write
+PASSED tests/test_polydata.py::test_invalid_save
+PASSED tests/test_polydata.py::test_triangulate_filter
+PASSED tests/test_polydata.py::test_subdivision[butterfly]
+PASSED tests/test_polydata.py::test_subdivision[loop]
+PASSED tests/test_polydata.py::test_subdivision[linear]
+PASSED tests/test_polydata.py::test_invalid_subdivision
+PASSED tests/test_polydata.py::test_extract_feature_edges
+PASSED tests/test_polydata.py::test_extract_feature_edges_no_data
+PASSED tests/test_polydata.py::test_decimate
+PASSED tests/test_polydata.py::test_decimate_pro
+PASSED tests/test_polydata.py::test_compute_normals
+PASSED tests/test_polydata.py::test_compute_normals_inplace
+PASSED tests/test_polydata.py::test_compute_normals_split_vertices
+PASSED tests/test_polydata.py::test_point_normals
+PASSED tests/test_polydata.py::test_cell_normals
+PASSED tests/test_polydata.py::test_face_normals
+PASSED tests/test_polydata.py::test_clip_plane
+PASSED tests/test_polydata.py::test_extract_largest
+PASSED tests/test_polydata.py::test_clean
+PASSED tests/test_polydata.py::test_area
+PASSED tests/test_polydata.py::test_volume
+PASSED tests/test_polydata.py::test_remove_points_any
+PASSED tests/test_polydata.py::test_remove_points_all
+PASSED tests/test_polydata.py::test_remove_points_fail
+PASSED tests/test_polydata.py::test_vertice_cells_on_read
+PASSED tests/test_polydata.py::test_center_of_mass
+PASSED tests/test_polydata.py::test_project_points_to_plane
+PASSED tests/test_polydata.py::test_tube
+PASSED tests/test_polydata.py::test_smooth_inplace
+PASSED tests/test_polydata.py::test_delaunay_2d
+PASSED tests/test_polydata.py::test_lines
+PASSED tests/test_polydata.py::test_strips
+PASSED tests/test_polydata.py::test_ribbon_filter
+PASSED tests/test_polydata.py::test_is_all_triangles
+PASSED tests/test_polydata.py::test_extrude
+PASSED tests/test_polydata.py::test_extrude_capping_warnings
+PASSED tests/test_polydata.py::test_flip_normals
+PASSED tests/test_polydata.py::test_n_verts
+PASSED tests/test_polydata.py::test_n_lines
+PASSED tests/test_polydata.py::test_geodesic_disconnected
+SKIPPED [1] tests/test_grid.py:31: Requires system to support plotting
+SKIPPED [1] tests/test_polydata.py:247: Requires system to support plotting
+SKIPPED [1] tests/test_polydata.py:257: could not import 'rtree': No module named 'rtree'
+SKIPPED [1] tests/test_polydata.py:273: Requires system to support plotting
+SKIPPED [1] tests/test_polydata.py:676: Requires system to support plotting
+SKIPPED [4] tests/test_polydata.py:682: Requires system to support plotting
+FAILED tests/test_grid.py::test_init_from_arrays[False] - assert not True
+FAILED tests/test_grid.py::test_init_from_arrays[True] - assert not True
+FAILED tests/test_polydata.py::test_init_from_arrays - Failed: DID NOT RAISE ...
+=================== 3 failed, 195 passed, 9 skipped in 1.17s ===================
+>>>>> Test Exit Code: 1
++ SWEBENCH_TEST_EXIT_CODE=1
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 1'
++ git checkout b9ee9b9c0625d737dfd4a60e9ed10609e7e0b7fd tests/test_grid.py tests/test_polydata.py
+Updated 2 paths from 78340996

@@ -1,0 +1,239 @@
+{
+  "passed": true,
+  "policy": "history-window-v2",
+  "real_local_tokenizers": {
+    "1.5B": {
+      "initial_prompt_tokens": 3352,
+      "windowed_tokens": 5778,
+      "dropped_messages": 32,
+      "clipped_observation_prompt_tokens": 4452,
+      "read_grep_read_continuity": [
+        {
+          "turn": 1,
+          "prompt_tokens": 4527,
+          "original_prompt_tokens": 13073,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 2,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 22794,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 32515,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "clipped_messages": [
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 13,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        }
+      ]
+    },
+    "3B": {
+      "initial_prompt_tokens": 3352,
+      "windowed_tokens": 5778,
+      "dropped_messages": 32,
+      "clipped_observation_prompt_tokens": 4452,
+      "read_grep_read_continuity": [
+        {
+          "turn": 1,
+          "prompt_tokens": 4527,
+          "original_prompt_tokens": 13073,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 2,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 22794,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 32515,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "clipped_messages": [
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 13,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        }
+      ]
+    },
+    "7B": {
+      "initial_prompt_tokens": 3352,
+      "windowed_tokens": 5778,
+      "dropped_messages": 32,
+      "clipped_observation_prompt_tokens": 4452,
+      "read_grep_read_continuity": [
+        {
+          "turn": 1,
+          "prompt_tokens": 4527,
+          "original_prompt_tokens": 13073,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 2,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 2,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 22794,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [],
+          "clipped_messages": [
+            {
+              "message_index": 5,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        },
+        {
+          "turn": 3,
+          "prompt_tokens": 5680,
+          "original_prompt_tokens": 32515,
+          "recent_location_preserved": true,
+          "legacy_location_preserved": false,
+          "retained_exchanges": 4,
+          "dropped_message_indices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "clipped_messages": [
+            {
+              "message_index": 9,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            },
+            {
+              "message_index": 13,
+              "original_tokens": 9615,
+              "retained_content_tokens": 1047,
+              "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pinned_mock_tool_prompt": true,
+  "sdk_requests_on_413": 1,
+  "openhands_attempts": 1,
+  "synthetic_histories": true,
+  "limitation": "CPU tokenization and mocked API errors; no GPU performance or agent-resolution claim"
+}

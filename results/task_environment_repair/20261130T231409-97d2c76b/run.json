@@ -1,0 +1,38 @@
+{
+  "run_id": "20261130T231409-97d2c76b",
+  "stage": "task_environment_repair",
+  "started_at": "2026-11-30T23:14:09.622724+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pyvista__pyvista-4406",
+    "numpy_version": null,
+    "pytest_version": null,
+    "vtk_version": "9.2.6",
+    "python_version": null,
+    "utf8_locale": false,
+    "runtime_parent": null,
+    "evidence": "results/benchmark_gold_control/20261130T224018-957ca0c2",
+    "resume_repair": null
+  },
+  "config_sha256": "4e7df2cc95c580e9c2fea8dec78455470df1384f9e917116f56a0efe8600919c",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/repair_task_environment.py",
+    "--instance-id",
+    "pyvista__pyvista-4406",
+    "--evidence",
+    "results/benchmark_gold_control/20261130T224018-957ca0c2",
+    "--vtk-version",
+    "9.2.6"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 205757,
+  "parent_pid": 195464,
+  "condition_id": null,
+  "source_snapshot_sha256": "2724313d416c88c6d89f150de82f8e8851cedcf5d9d60a585f3a5c1ea9018832",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:15:29.632085+00:00",
+  "elapsed_seconds": 78.59201746300096
+}

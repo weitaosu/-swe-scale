@@ -1,0 +1,32 @@
+diff --git a/astroid/inference.py b/astroid/inference.py
+index dd9a565a..9bd8e5a8 100644
+--- a/astroid/inference.py
++++ b/astroid/inference.py
+@@ -952,6 +952,10 @@ def infer_functiondef(self, context=None):
+         yield self
+         return dict(node=self, context=context)
+ 
++    if not self.body:
++        yield const.NoneType()
++        return dict(node=self, context=context)
++
+     prop_func = objects.Property(
+         function=self,
+         name=self.name,
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..c2efb432
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,11 @@
++import astroid
++
++try:
++    node = astroid.extract_node("""
++def f():
++    pass
++""")
++    inferred_types = node.inferred()
++    print("Inferred types:", inferred_types)
++except StopIteration as e:
++    print("Error:", e)

@@ -37,14 +37,14 @@ def test_repair_is_not_accepted_without_passing_reference_controls(tmp_path,monk
     monkeypatch.setattr(module,'local_path',lambda path:tmp_path/path)
     monkeypatch.setattr(module,'StorageGuard',lambda:SimpleNamespace(check=lambda *args:None))
     def read(path):
-        if str(path)=='manifests/dev_tasks.json':return {'instance_ids':[task]}
+        if str(path)=='manifests/development20_v1.json':return {'instance_ids':[task]}
         return json.loads((tmp_path/path).read_text())
     def write(path,value):
         target=tmp_path/path;target.parent.mkdir(parents=True,exist_ok=True)
         target.write_text(json.dumps(value))
     monkeypatch.setattr(module,'read_json',read);monkeypatch.setattr(module,'write_json',write)
     probes=[];closed=[]
-    def probe(client,image_id,run,label):
+    def probe(client,image_id,run,label,packages):
         probes.append((image_id,label))
         return {'python':'3.8','packages':{'numpy':'1.24.4','pytest':'7.4.4' if label=='after' else '8.3.5'}}
     monkeypatch.setattr(module,'probe_versions',probe)

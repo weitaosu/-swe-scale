@@ -1,0 +1,14 @@
+diff --git a/astroid/inference.py b/astroid/inference.py
+index dd9a565a..55afa630 100644
+--- a/astroid/inference.py
++++ b/astroid/inference.py
+@@ -949,6 +949,10 @@ def _cached_generator(func, instance, args, kwargs, _cache={}):  # noqa: B006
+ @_cached_generator
+ def infer_functiondef(self, context=None):
+     if not self.decorators or not bases._is_property(self):
++        if not self.body:
++            yield None
++            return None
++
+         yield self
+         return dict(node=self, context=context)

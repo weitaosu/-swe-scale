@@ -1,0 +1,2 @@
+{"time": "2026-11-30T22:12:25.353344+00:00", "event": "run_started", "config": {"command": "calibrate", "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json", "baseline": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"}}
+{"time": "2026-11-30T22:12:25.529032+00:00", "event": "run_finished", "status": "passed", "error": null}

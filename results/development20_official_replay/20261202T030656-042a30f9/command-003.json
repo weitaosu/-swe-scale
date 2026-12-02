@@ -1,0 +1,19 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/swebench_entry.py",
+    "--dataset_name",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_official_replay/20261202T030656-042a30f9/3B-base/tasks.json",
+    "--predictions_path",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_official_replay/20261202T030656-042a30f9/3B-base/predictions.jsonl",
+    "--run_id",
+    "20261202T030656-042a30f9",
+    "--max_workers",
+    "1"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_official_replay/20261202T030656-042a30f9/3B-base",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_official_replay/20261202T030656-042a30f9/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_official_replay/20261202T030656-042a30f9/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 19.863795393001055
+}

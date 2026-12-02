@@ -1,0 +1,25 @@
+{
+  "run_id": "20261202T042350-4e0b7db2",
+  "stage": "development20_grader_regression_tests",
+  "started_at": "2026-12-02T04:23:50.459863+00:00",
+  "status": "passed",
+  "config": {
+    "selection": "tests/test_partial_grading.py",
+    "capture": "sys"
+  },
+  "config_sha256": "b29ee7e932c09b69e95056dd9a1f093c366190cdef0d4c95d85e21c3e9dcfbaf",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "-"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 304335,
+  "parent_pid": 304334,
+  "condition_id": null,
+  "source_snapshot_sha256": "8b5b0b9e6c723ef0d2c17b1fe6f04b916f9d85656347994bb44719cfbafd9181",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T04:23:57.202669+00:00",
+  "elapsed_seconds": 5.808329036000941
+}

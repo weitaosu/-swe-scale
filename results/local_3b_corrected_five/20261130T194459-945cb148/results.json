@@ -1,0 +1,301 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "summary": {
+    "suite": "development",
+    "denominator": 5,
+    "complete": true,
+    "base": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "adapter": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "valid_comparison": true,
+    "adapter_minus_base_percentage_points": 0.0
+  },
+  "episodes": [
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "message": 5
+      },
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T202759-53217b09"
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 1154,
+      "files": [
+        "a/pvlib/scaling.py b/pvlib/scaling.py"
+      ],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 11,
+        "run": 8
+      },
+      "errors": [],
+      "grader": "results/benchmark_grade/20261130T202820-b1c06032"
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "message": 5
+      },
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T202902-9690c826"
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {
+        "run_ipython": 29,
+        "run": 1
+      },
+      "errors": [
+        "ERROR:\nInvalid `view_range` parameter: [990, 1010]. Its second element `1010` should be smaller than the number of lines in the file: `995`.",
+        "ERROR:\nInvalid `view_range` parameter: [990, 1000]. Its second element `1000` should be smaller than the number of lines in the file: `995`.",
+        "ERROR:\nNo replacement was performed, old_str `if isinstance(fp, (str, Path)):` did not appear verbatim in /workspace/pydicom__pydicom__1.4/pydicom/filereader.py.",
+        "ERROR:\nInvalid `view_range` parameter: [990, 1010]. Its second element `1010` should be smaller than the number of lines in the file: `995`."
+      ],
+      "grader": "results/benchmark_grade/20261130T202923-5961e02c"
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "message": 4
+      },
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T202943-de469713"
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 1016,
+      "files": [
+        "a/reproduce_error.py b/reproduce_error.py",
+        "a/temp.sql b/temp.sql"
+      ],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {
+        "run_ipython": 21,
+        "run": 9
+      },
+      "errors": [
+        "ERROR:\nInvalid `view_range` parameter: [1100, 1150]. Its second element `1150` should be smaller than the number of lines in the file: `1125`.",
+        "ERROR:\nInvalid `view_range` parameter: [1125, 1175]. Its second element `1175` should be smaller than the number of lines in the file: `1125`.",
+        "ERROR:\nNo replacement was performed, old_str `results = linter.lint_path('temp.sql').linted_dir` did not appear verbatim in /workspace/sqlfluff__sqlfluff__0.10/reproduce_error.py.",
+        "ERROR:\nNo replacement was performed, old_str `results = linter.lint_path('temp.sql').linted_dir` did not appear verbatim in /workspace/sqlfluff__sqlfluff__0.10/reproduce_error.py."
+      ],
+      "grader": "results/benchmark_grade/20261130T203003-a4860f68"
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {},
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T203044-265cc3c4"
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 525,
+      "files": [
+        "a/astroid/typing.py b/astroid/typing.py"
+      ],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {
+        "run_ipython": 21,
+        "run": 9
+      },
+      "errors": [
+        "ERROR:\nInvalid `path` parameter: /workspace/pylint-dev__astroid__2.15/astroid/typing.py. File already exists at: /workspace/pylint-dev__astroid__2.15/astroid/typing.py. Cannot overwrite files using command `create`.",
+        "ERROR:\nNo replacement was performed, old_str `from .util import Uninferable\n\nclass UninferableType:\n    \"\"\"Special inference object, which is returned when inference fails.\"\"\"\n    pass\n` did not appear verbatim in /workspace/pylint-dev__astroid__2.15",
+        "ERROR:\nNo replacement was performed, old_str `from .typing import Uninferable` did not appear verbatim in /workspace/pylint-dev__astroid__2.15/astroid/util.py.",
+        "ERROR:\nNo replacement was performed, old_str `from .typing import Uninferable` did not appear verbatim in /workspace/pylint-dev__astroid__2.15/astroid/util.py."
+      ],
+      "grader": "results/benchmark_grade/20261130T203104-1a3e5786"
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {
+        "message": 2
+      },
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'command'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T203145-f859bc14"
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 16,
+        "run": 3
+      },
+      "errors": [
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py. The path /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py. The path /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py. The path /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py. The path /workspace/pvlib__pvlib-python__0.7/pvlib/tests/test_sdm.py does not exist. Please provide a valid path."
+      ],
+      "grader": "results/benchmark_grade/20261130T203206-133c7e42"
+    }
+  ]
+}

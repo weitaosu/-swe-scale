@@ -1,0 +1,28 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "-m",
+    "pytest",
+    "tests/test_cloud_validation.py",
+    "tests/test_cloud_benchmark.py",
+    "tests/test_container_service.py",
+    "tests/test_checkout_identity.py",
+    "tests/test_patch_transport.py",
+    "tests/test_editor_directory_view.py",
+    "tests/test_context_window.py",
+    "tests/test_task_environment.py",
+    "tests/test_container_images.py",
+    "tests/test_storage_policy.py",
+    "-q",
+    "--capture=sys",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/pytest-cloud-eval-20261129T223715-3c01339e"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_evaluation_validation/20261129T223715-3c01339e/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_evaluation_validation/20261129T223715-3c01339e/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 102.48233627399895
+}

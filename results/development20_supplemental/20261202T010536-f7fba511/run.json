@@ -1,0 +1,29 @@
+{
+  "run_id": "20261202T010536-f7fba511",
+  "stage": "development20_supplemental",
+  "started_at": "2026-12-02T01:05:36.829346+00:00",
+  "status": "passed",
+  "config": {
+    "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "image": "sha256:06f3189be5a07bae6bbf6ae0f40c3bc755fd4a295eec4792529837d9fef6805d",
+    "patch_hash": "b4c9258b744037c049df74111a3410ff8554a909a63ee3c09da02e27be6545d2"
+  },
+  "config_sha256": "8397bb9c2749fa8d3cfa6fafe532f54623b88652ace12b3d7bd081f270b10386",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/partial_report.py",
+    "report",
+    "--tool-guide-v2"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 209832,
+  "parent_pid": 209826,
+  "condition_id": null,
+  "source_snapshot_sha256": "49a799828ee92a1d84984117ef9feaf37b111dab489dd9ebf19288472b2aed23",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T01:06:02.569755+00:00",
+  "elapsed_seconds": 24.740552011000545
+}

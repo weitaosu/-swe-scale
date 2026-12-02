@@ -1,0 +1,34 @@
+{
+  "run_id": "20261130T221924-6e251415",
+  "stage": "benchmark_blank_control",
+  "started_at": "2026-11-30T22:19:24.540094+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pydicom__pydicom-1033",
+    "suite": "development20"
+  },
+  "config_sha256": "4e6853e8b152666795bddd8c4fe60815ab5438861610ec6b2bdc404de3afeaf5",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pydicom__pydicom-1033"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 128433,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "44ee201afb1c679bb70aacf0c6d8786d623b67539ca40bbd5db150a34666968b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:19:56.659424+00:00",
+  "elapsed_seconds": 30.516017827001633
+}

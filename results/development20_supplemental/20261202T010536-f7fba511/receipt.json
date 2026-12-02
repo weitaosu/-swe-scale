@@ -1,0 +1,10 @@
+{
+  "identity": {
+    "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "image": "sha256:06f3189be5a07bae6bbf6ae0f40c3bc755fd4a295eec4792529837d9fef6805d",
+    "patch_hash": "b4c9258b744037c049df74111a3410ff8554a909a63ee3c09da02e27be6545d2"
+  },
+  "evidence": "results/partial_control/20261202T010544-fff08152/observed.json",
+  "evidence_sha256": "348fb0e2f445c3cb2c8f80063879684eb0853ccd1bebaaddabe74e2de9fac2b0"
+}

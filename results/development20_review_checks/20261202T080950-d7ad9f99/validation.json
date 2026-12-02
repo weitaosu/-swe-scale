@@ -1,0 +1,16 @@
+{
+  "links_checked": 29,
+  "attempts": 120,
+  "matched_change_to_verification_script": [
+    "7B",
+    "pylint-dev__astroid-983",
+    21
+  ],
+  "baseline_target_states": {
+    "COLLECTION_ERROR -> COLLECTION_ERROR": 34,
+    "FAILED -> FAILED": 46
+  },
+  "report_sha256": "83bb9a68563d900bc577a9862b3a222e7a0023aa0e8fc273ec81f015ec967c2e",
+  "derivation_sha256": "64e3ab7d71bcefdad99da458ce43bf0653f6bca4bf02fa272407c17b013314d7",
+  "per_attempt_sha256": "2ff939780402eedddcb1a541adb7cbf7ebd68afd87aac9769aae39dc8aa4005b"
+}

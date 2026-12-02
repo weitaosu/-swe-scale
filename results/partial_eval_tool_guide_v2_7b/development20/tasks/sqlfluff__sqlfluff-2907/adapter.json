@@ -1,0 +1,38 @@
+{
+  "instance_id": "sqlfluff__sqlfluff-2907",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-7B-Instruct-lora",
+    "model_patch": "diff --git a/reproduce_error.py b/reproduce_error.py\nnew file mode 100644\nindex 00000000..b971c8ae\n--- /dev/null\n+++ b/reproduce_error.py\n@@ -0,0 +1,22 @@\n+# Reproduce SQLFluff Jinja variable issue\n+with open('temp.sql', 'w') as f:\n+    f.write(\"\"\"\n+{% if True %}\n+    {% set some_var %}1{% endset %}\n+    SELECT {{some_var}}\n+{% endif %}\n+\"\"\")\n+\n+import subprocess\n+\n+# Run SQLFluff lint\n+result = subprocess.run(['sqlfluff', 'lint', './temp.sql'], capture_output=True, text=True)\n+print(\"SQLFluff Output:\")\n+print(result.stdout)\n+\n+# Check for error message\n+error_message = \"Undefined jinja template variable\"\n+if error_message in result.stdout:\n+    print(f\"Error reproduced successfully: {error_message}\")\n+else:\n+    print(\"Error not reproduced.\")\n\\ No newline at end of file\ndiff --git a/src/sqlfluff/core/templaters/jinja.py b/src/sqlfluff/core/templaters/jinja.py\nindex 709e03d5..71b8dc3c 100644\n--- a/src/sqlfluff/core/templaters/jinja.py\n+++ b/src/sqlfluff/core/templaters/jinja.py\n@@ -203,6 +203,16 @@ class JinjaTemplater(PythonTemplater):\n                 line_no=line_no,\n                 line_pos=pos,\n             )\n+        elif isinstance(tree, jinja2.nodes.If):\n+            # Check for variables set within the condition\n+            for node in tree.body:\n+                if isinstance(node, jinja2.nodes.Assign):\n+                    for target in node.targets:\n+                        if isinstance(target, jinja2.nodes.Name):\n+                            variable_names.add(target.name)\n+            # Recursively crawl through the body to track variables\n+            for node in tree.body:\n+                yield from cls._crawl_tree(node, variable_names, raw)\n \n     def _get_jinja_env(self, config=None):\n         \"\"\"Get a properly configured jinja environment.\"\"\"\ndiff --git a/temp.sql b/temp.sql\nnew file mode 100644\nindex 00000000..1b123d4e\n--- /dev/null\n+++ b/temp.sql\n@@ -0,0 +1 @@\n+{% if True %}\\n    {% set some_var %}1{% endset %}\\n    SELECT {{some_var}}\\n{% endif %}\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261201T235745-8cf0a1e4/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261201T235745-8cf0a1e4",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_j18wjreljkxw9f4j_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:1012a6617524f9fc2629d7cf5d3d4dc9403fd3e579f7751a09f143e8029103ed",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:dbe11c219eda52562187962f180e2654113dc2550f621d4dddca2c40655c8922",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183755-c5d0b86e",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183835-20b03e57",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183858-a94ad1f3",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/sqlfluff__sqlfluff-2907/prepared.json",
+      "source_sha256": "a28380f4c00bf790ffb23bfce62d3ed5b2b67e572d7e5aea3cca64198f6232ea",
+      "review_run": "results/benchmark_preparation_reuse/20261201T233504-2336fd9a",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261202T000351-c3b8257e"
+}

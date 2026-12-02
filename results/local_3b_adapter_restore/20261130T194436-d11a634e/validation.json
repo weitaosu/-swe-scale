@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "files": {
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1/adapter_config.json": "2c4e0efa28b6b01cbb9fc2580f0fe45c7c2595a8077717f322c84feac6eedcc0",
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1/adapter_model.safetensors": "3d269a0f1e612d2e9dd93de545b6504c5c9112998cfec562a3ad221f47205d14",
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1/experiment.json": "85269127929bbe03420ad1a3b6a019aec5446005e2e1353c01dd061edef49dd0"
+  }
+}

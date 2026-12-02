@@ -1,0 +1,2 @@
+{"time": "2026-12-01T20:46:21.913487+00:00", "event": "run_started", "config": {"repo": "weitaosu/-swe-scale", "commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125", "archive": "artifacts/nersc/nersc-20261129T014403Z"}}
+{"time": "2026-12-01T20:59:35.674934+00:00", "event": "run_finished", "status": "passed", "error": null}

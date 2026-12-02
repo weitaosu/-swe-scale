@@ -1,0 +1,20 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pylint-dev__astroid-1903"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_prepare/20261130T220534-3fff87fe/command-008.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_prepare/20261130T220534-3fff87fe/command-008.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 282.44644015499944
+}

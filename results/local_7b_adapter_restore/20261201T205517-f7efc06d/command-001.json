@@ -1,0 +1,22 @@
+{
+  "args": [
+    "curl",
+    "--http1.1",
+    "-fLsS",
+    "--retry",
+    "5",
+    "--retry-all-errors",
+    "--max-time",
+    "240",
+    "-r",
+    "844641792-1006174983",
+    "https://media.githubusercontent.com/media/weitaosu/-swe-scale/696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125/artifacts/nersc/nersc-20261129T014403Z/payload.tar.part-00002?final-adapter=844641792-1006174983",
+    "-o",
+    "checkpoints/cloud/.7b-restore-20261201T205250-0f3d898f/adapter_model.safetensors"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_7b_adapter_restore/20261201T205517-f7efc06d/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_7b_adapter_restore/20261201T205517-f7efc06d/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 12.658231030000024
+}

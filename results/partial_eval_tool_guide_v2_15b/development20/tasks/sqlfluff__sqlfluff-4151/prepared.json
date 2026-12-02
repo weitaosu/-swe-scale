@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "instance_id": "sqlfluff__sqlfluff-4151",
+  "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4151:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_c476p7fijbfrbpwt_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:2ba8633d8bc1698ca676da10c39dcb8f8958b6992299b0090d0c10126b900bb1",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+  "base_image_id": "sha256:e94bdb60faf454aea1b3873e553746201c03bfd290621d2dd9a81bad524b6c04",
+  "base_repo_digests": [],
+  "gold_control": "results/benchmark_gold_control/20261130T233324-ae2ffce8",
+  "gold_passed": true,
+  "blank_control": "results/benchmark_blank_control/20261130T233427-48a54fde",
+  "new_image_ids": [],
+  "runtime_run": "results/benchmark_runtime_prepare/20261130T233454-5b93525d",
+  "reused_preparation": {
+    "source": "results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-4151/prepared.json",
+    "source_sha256": "c868b549ca85f4e9ba3fc2fdb8a94de63fea4db37e0f441b57ec071886728d14",
+    "review_run": "results/benchmark_preparation_reuse/20261201T193855-7988734d",
+    "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+  }
+}

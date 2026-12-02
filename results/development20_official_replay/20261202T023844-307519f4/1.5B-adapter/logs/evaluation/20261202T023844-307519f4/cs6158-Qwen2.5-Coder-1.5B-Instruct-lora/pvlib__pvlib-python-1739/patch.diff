@@ -1,0 +1,13 @@
+diff --git a/pvlib/iotools/pvgis.py b/pvlib/iotools/pvgis.py
+index edfb28c..18c75b3 100644
+--- a/pvlib/iotools/pvgis.py
++++ b/pvlib/iotools/pvgis.py
+@@ -76,7 +76,7 @@ def get_pvgis_hourly(latitude, longitude, start=None, end=None,
+         Otherwise only global irradiance is returned.
+     surface_tilt: float, default: 0
+         Tilt angle from horizontal plane. Ignored for two-axis tracking.
+-    surface_azimuth: float, default: 0
++    surface_azimuth: float, default: 180
+         Orientation (azimuth angle) of the (fixed) plane. 0=south, 90=west,
+         -90: east. Ignored for tracking systems.
+     usehorizon: bool, default: True

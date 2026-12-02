@@ -1,0 +1,442 @@
+{
+  "inference_protocol": "tool-guide-v2",
+  "report": "results/development_partial_report/20261201T210836-71ab9ff2",
+  "planned_attempts": 40,
+  "valid_attempts": 40,
+  "paired_tasks": [
+    "pvlib__pvlib-python-807",
+    "pydicom__pydicom-1048",
+    "sqlfluff__sqlfluff-2907",
+    "pylint-dev__astroid-1741",
+    "pvlib__pvlib-python-1048",
+    "marshmallow-code__marshmallow-1359",
+    "marshmallow-code__marshmallow-1229",
+    "pvlib__pvlib-python-1782",
+    "pvlib__pvlib-python-1739",
+    "pydicom__pydicom-811",
+    "pydicom__pydicom-1033",
+    "pydicom__pydicom-938",
+    "pylint-dev__astroid-1903",
+    "pylint-dev__astroid-983",
+    "pyvista__pyvista-4417",
+    "pyvista__pyvista-4406",
+    "pyvista__pyvista-4329",
+    "sqlfluff__sqlfluff-4151",
+    "sqlfluff__sqlfluff-2625",
+    "sqlfluff__sqlfluff-4997"
+  ],
+  "unavailable": [],
+  "cohorts": {
+    "all20": {
+      "groups": {
+        "1.5B base": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 813.7
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 81.72960718035011
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 5.75
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0.1
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 6,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 11,
+          "episodes_with_package_edit": 5,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 2171.9
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 184.01831690635007
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 20.95
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0.9
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 6,
+              "mean": 9
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "functional_grade": {
+          "paired_tasks": 20,
+          "expected_tasks": 20,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 20,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "official_resolved": {
+          "paired_tasks": 20,
+          "expected_tasks": 20,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 20,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "anchors5": {
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 676.4
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 79.00908584259996
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 4.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 3,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 2762.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 217.3997713405999
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 23.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 3
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 9.666666666666666
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "functional_grade": {
+          "paired_tasks": 5,
+          "expected_tasks": 5,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 5,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "official_resolved": {
+          "paired_tasks": 5,
+          "expected_tasks": 5,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 5,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "new15": {
+      "groups": {
+        "1.5B base": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 859.4666666666667
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 82.63644762626683
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 6.266666666666667
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0.13333333333333333
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 7,
+          "episodes_with_package_edit": 2,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 1974.9333333333334
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 172.8911654282668
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 20.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0.2
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 8.333333333333334
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "functional_grade": {
+          "paired_tasks": 15,
+          "expected_tasks": 15,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 15,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "official_resolved": {
+          "paired_tasks": 15,
+          "expected_tasks": 15,
+          "complete": true,
+          "mean_delta": 0,
+          "wins": 0,
+          "ties": 15,
+          "losses": 0,
+          "paired_task_bootstrap_95": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "driver_error": null,
+  "paired_behavior": {
+    "base": {
+      "episodes": 20,
+      "nonempty": 0,
+      "mean_generated_tokens": 813.7,
+      "mean_seconds": 81.72960718035011,
+      "decoded_tool_actions": 115,
+      "malformed_tool_observations": 2,
+      "reproduction_invocations": 0,
+      "reproduction_exit_zero": 0,
+      "test_runner_episodes": 0,
+      "regression_status_counts": {
+        "PASSED": 1290
+      },
+      "stop_reasons": {
+        "Agent got stuck in a loop": 20
+      }
+    },
+    "adapter": {
+      "episodes": 20,
+      "nonempty": 6,
+      "mean_generated_tokens": 2171.9,
+      "mean_seconds": 184.01831690635007,
+      "decoded_tool_actions": 419,
+      "malformed_tool_observations": 0,
+      "reproduction_invocations": 35,
+      "reproduction_exit_zero": 6,
+      "test_runner_episodes": 0,
+      "regression_status_counts": {
+        "PASSED": 1290
+      },
+      "stop_reasons": {
+        "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00": 6,
+        "Agent got stuck in a loop": 13,
+        "no agent error": 1
+      }
+    }
+  }
+}

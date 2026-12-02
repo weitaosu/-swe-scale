@@ -1,0 +1,24 @@
+diff --git a/astroid/brain/brain_builtin_inference.py b/astroid/brain/brain_builtin_inference.py
+index e2455e54..bff30681 100644
+--- a/astroid/brain/brain_builtin_inference.py
++++ b/astroid/brain/brain_builtin_inference.py
+@@ -952,7 +952,7 @@ def _infer_str_format_call(
+ 
+     try:
+         formatted_string = format_template.format(*pos_values, **keyword_values)
+-    except (IndexError, KeyError, TypeError, ValueError):
++    except (IndexError, KeyError, TypeError, ValueError, AttributeError) as e:
+         # IndexError: there are too few arguments to interpolate
+         # TypeError: Unsupported format string
+         # ValueError: Unknown format code
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..0787e98d
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,5 @@
++daniel_age = 12
++try:
++    print("My name is {0.name}".format(daniel_age))
++except AttributeError as e:
++    print(f"Caught AttributeError: {e}")

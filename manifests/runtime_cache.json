@@ -1,0 +1,102 @@
+{
+  "pydicom__pydicom-1048": {
+    "base_image": "cs6158/pydicom__pydicom-1048-pytest-7.4.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_ap6fe882d4wk8vtg_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:8856e53807c5fa28f249510a87ef96a07676f98aacb81a605288e6efa9866612"
+  },
+  "pvlib__pvlib-python-807": {
+    "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272"
+  },
+  "sqlfluff__sqlfluff-2907": {
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_j18wjreljkxw9f4j_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:1012a6617524f9fc2629d7cf5d3d4dc9403fd3e579f7751a09f143e8029103ed"
+  },
+  "pylint-dev__astroid-1741": {
+    "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_4hpktddk86yfqigp_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf"
+  },
+  "pvlib__pvlib-python-1048": {
+    "base_image": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_rc8pbvwtgvzuok1k_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3"
+  },
+  "marshmallow-code__marshmallow-1359": {
+    "base_image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1359:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_7jk0snpsnehlzskx_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:6731df751f1733b88f014262d660cb943a9bd3b32c1ae06b8db864e93897f9d3"
+  },
+  "marshmallow-code__marshmallow-1229": {
+    "base_image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_r6pbble2nzmsg9ro_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:145d63ea4720fcdc56a4bfbd48894e710b829abb4e40d83d2d620e9ffcd23bf1"
+  },
+  "pydicom__pydicom-1033": {
+    "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_tof3wkpfffnxtl9h_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2bd220826d9fe6b0cbd55c8d9d9b0192f72cb819abf6261e1aac3c01b2f8cfb9"
+  },
+  "pylint-dev__astroid-1903": {
+    "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_evtn0y5j2qpfrp6x_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:4d49675be41bd71673a1c13136184f9e1b2a00996f2700702dfbe95057d38146"
+  },
+  "pylint-dev__astroid-983": {
+    "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-983:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_qb3x6os0oxrw81m8_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:78ad866b7229c97a24baaa295ad90f1d313a11d7be28a61fdd82e7a06f6d0e82"
+  },
+  "pvlib__pvlib-python-1782": {
+    "base_image": "cs6158/pvlib__pvlib-python-1782-numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_yuefipk1zgj8y7hc_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:b59cf0d471c1880a3345abbd4a62e4b169829fde964bfe480deee800ad0bf5c4"
+  },
+  "pvlib__pvlib-python-1739": {
+    "base_image": "cs6158/pvlib__pvlib-python-1739-numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_44p3evwvu86qsdkt_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:0821d16b91e046e6c1c4e2e5dd12e6ae5a41fdad010f627b190ee7d61ba01bcd"
+  },
+  "pydicom__pydicom-811": {
+    "base_image": "cs6158/pydicom__pydicom-811-utf8",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_n99tog1nj06s1v44_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:5ff1607a55a4dff015732e3771a47d5dcb0827ddf829640e9b0c19b2e67b0830"
+  },
+  "pyvista__pyvista-4417": {
+    "base_image": "cs6158/pyvista__pyvista-4417-vtk-9.2.6",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_ljz5q7s02ogqonq3_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:f1a5ac10c8e0049acb61ed1bb7f1f9f4ff483e3e7aea1229e9a323700591bcac"
+  },
+  "pyvista__pyvista-4406": {
+    "base_image": "cs6158/pyvista__pyvista-4406-vtk-9.2.6",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_miucdl2ioiuolu5g_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:38fe1393c8cb12ea9becbadf1fdec2e1609843d05d40c26d823d2b2cfd3dcb8c"
+  },
+  "pyvista__pyvista-4329": {
+    "base_image": "cs6158/pyvista__pyvista-4329-vtk-9.2.6",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_rt6epm0jpli62wws_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:0eefcbc6df62552413c9e1efe6bc5ba31075824c3b2fa71559f3914ee8e2f67a"
+  },
+  "pydicom__pydicom-938": {
+    "base_image": "cs6158/pydicom__pydicom-938-pytest-7.4.4-utf8-python-3.8",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_zq9r4zsmc10scbff_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:feb0b235135e4ff325a9583f1aa7bb777de1b7f81aa4c880dd35483497ca11e6"
+  },
+  "sqlfluff__sqlfluff-4151": {
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4151:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_c476p7fijbfrbpwt_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2ba8633d8bc1698ca676da10c39dcb8f8958b6992299b0090d0c10126b900bb1"
+  },
+  "sqlfluff__sqlfluff-2625": {
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2625:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_j1zlmcz8jqwc961h_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:d07176784b64e63332fae116d160d197c874dcc35a0350ac38a40be85c2f8266"
+  },
+  "sqlfluff__sqlfluff-4997": {
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_fe8mar3edoetvot5_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:dd9011176d9ddfab7a61da2e1b9920c1db1663fd120e3540e0350cab71b6341a"
+  }
+}

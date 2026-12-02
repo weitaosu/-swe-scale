@@ -1,0 +1,26 @@
+{
+  "run_id": "20261130T180832-0b719ddc",
+  "stage": "benchmark_runtime_prepare",
+  "started_at": "2026-11-30T18:08:32.701290+00:00",
+  "status": "passed",
+  "config": {
+    "task_file": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T180721-00301b6f/public_task.json"
+  },
+  "config_sha256": "2f0faa307c8c138a4cc2865c83fee6d3ddfff1244edbf23f83dc509bd214d93b",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/prepare_task_runtime.py",
+    "--task-file",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T180721-00301b6f/public_task.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 25950,
+  "parent_pid": 25105,
+  "condition_id": null,
+  "source_snapshot_sha256": "679aad30d16f1106aff721f1528b8200c03b50ce4f40692e6fc5d2a1fd741310",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T18:09:11.968120+00:00",
+  "elapsed_seconds": 38.40701461899971
+}

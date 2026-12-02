@@ -1,0 +1,2273 @@
+{
+  "summary": {
+    "suite": "development",
+    "denominator": 5,
+    "complete": true,
+    "base": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "adapter": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "valid_comparison": true,
+    "adapter_minus_base_percentage_points": 0.0
+  },
+  "gold_controls": [
+    {
+      "task": "pvlib__pvlib-python-807",
+      "control": "results/benchmark_gold_control/20261129T225118-02fd0692",
+      "resolved": true,
+      "base_image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+      "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272"
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "control": "results/benchmark_gold_control/20261129T233412-c54e9ba3",
+      "resolved": true,
+      "base_image_id": "sha256:11bd32e87d634d94419f888c1b5111204843073377576a627f074b9445cdd764",
+      "runtime_image_id": "sha256:8856e53807c5fa28f249510a87ef96a07676f98aacb81a605288e6efa9866612"
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "control": "results/benchmark_gold_control/20261129T231827-e4046d79",
+      "resolved": true,
+      "base_image_id": "sha256:dbe11c219eda52562187962f180e2654113dc2550f621d4dddca2c40655c8922",
+      "runtime_image_id": "sha256:1012a6617524f9fc2629d7cf5d3d4dc9403fd3e579f7751a09f143e8029103ed"
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "control": "results/benchmark_gold_control/20261129T232354-078c22ee",
+      "resolved": true,
+      "base_image_id": "sha256:f468bd3ab5e29d52c604f7becd51f6e598346e4bc49714a59d052ea9090e07ee",
+      "runtime_image_id": "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf"
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "control": "results/benchmark_gold_control/20261129T232935-404080ff",
+      "resolved": true,
+      "base_image_id": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa",
+      "runtime_image_id": "sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3"
+    }
+  ],
+  "episodes": [
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T230009-f2c88db9",
+      "grader": "results/benchmark_grade/20261129T230423-c336eafe",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [],
+      "requests": 7,
+      "completion_tokens": 375,
+      "windowed_requests": 0,
+      "functions": {
+        "str_replace_editor": 6
+      },
+      "editor_commands": {
+        "create": 1,
+        "str_replace": 5
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 4,
+          "raw": "<function=str_replace_editor>\n<parameter=command>str_replace</parameter>\n<parameter=path>/workspace/scaling.py</parameter>\n<parameter=old_str>print(\"Wavelet Variability Model implemented\")</parameter>\n<parameter=new_str>print(\"Wavelet Variability Model implemented\")</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T230137-b099ad74",
+      "grader": "results/benchmark_grade/20261129T230441-09c00bc6",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [],
+      "requests": 30,
+      "completion_tokens": 1702,
+      "windowed_requests": 28,
+      "functions": {
+        "str_replace_editor": 29,
+        "execute_bash": 1
+      },
+      "editor_commands": {
+        "view": 29
+      },
+      "repeated_identical_responses": []
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T234059-a7be3529",
+      "grader": "results/benchmark_grade/20261129T234455-2e8e34f9",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [
+        {
+          "event": 2,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicom__1.4. File already exists at: /workspace/pydicom__pydicom__1.4. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 3,
+          "observation": "error",
+          "content": "Missing required parameters for function 'str_replace_editor': {'path'}"
+        },
+        {
+          "event": 5,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicom__1.4. File already exists at: /workspace/pydicom__pydicom__1.4. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 7,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicom__1.4. File already exists at: /workspace/pydicom__pydicom__1.4. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 9,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicom__1.4. File already exists at: /workspace/pydicom__pydicom__1.4. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 11,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicom__1.4. File already exists at: /workspace/pydicom__pydicom__1.4. Cannot overwrite files using command `create`."
+        }
+      ],
+      "requests": 6,
+      "completion_tokens": 543,
+      "windowed_requests": 0,
+      "functions": {
+        "str_replace_editor": 6
+      },
+      "editor_commands": {
+        "create": 5,
+        "undo_edit": 1
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 5,
+          "raw": "<function=str_replace_editor>\n<parameter=command>create</parameter>\n<parameter=path>/workspace/pydicom__pydicom__1.4</parameter>\n<parameter=file_text>\nimport os\nfrom pathlib import Path\nfrom pydicom.filereader import dcmread\n\ndef dcmread(path):\n    if isinstance(path, (str, Path)):\n        return dcmread(path)\n    else:\n        raise ValueError(\"Path must be either a string or a Path object\")\n</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T234218-b1a25af9",
+      "grader": "results/benchmark_grade/20261129T234515-ec67aaaa",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [
+        {
+          "event": 16,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 18,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 20,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 22,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 24,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 26,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 28,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 30,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 32,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 34,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 36,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 38,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 40,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 42,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 44,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 46,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 48,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 50,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 52,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 54,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 56,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 58,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 60,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path."
+        }
+      ],
+      "requests": 30,
+      "completion_tokens": 1779,
+      "windowed_requests": 28,
+      "functions": {
+        "str_replace_editor": 29,
+        "execute_bash": 1
+      },
+      "editor_commands": {
+        "view": 29
+      },
+      "repeated_identical_responses": []
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "patch_characters": 388243,
+      "agent_run": "results/benchmark_agent/20261129T234550-e099b8b7",
+      "grader": "results/benchmark_grade/20261129T234927-f020bdaa",
+      "image_baseline_permission_changes": 2532,
+      "prediction_mode_change_count": 2532,
+      "files_with_content_hunks": [
+        "diff --git a/temp.sql b/temp.sql"
+      ],
+      "tool_observation_errors": [
+        {
+          "event": 2,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. The path /workspace/sqlfluff__sqlfluff__0.10/temp.sql does not exist. Please provide a valid path."
+        },
+        {
+          "event": 12,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. File already exists at: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 22,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. File already exists at: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 32,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. File already exists at: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 42,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. File already exists at: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. Cannot overwrite files using command `create`."
+        },
+        {
+          "event": 52,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. File already exists at: /workspace/sqlfluff__sqlfluff__0.10/temp.sql. Cannot overwrite files using command `create`."
+        }
+      ],
+      "requests": 30,
+      "completion_tokens": 1586,
+      "windowed_requests": 14,
+      "functions": {
+        "str_replace_editor": 18,
+        "execute_bash": 12
+      },
+      "editor_commands": {
+        "str_replace": 7,
+        "create": 11
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 11,
+          "raw": "<function=str_replace_editor>\n<parameter=command>create</parameter>\n<parameter=path>/workspace/sqlfluff__sqlfluff__0.10/temp.sql</parameter>\n<parameter=file_text>\n{% if True %}\n    {% set some_var %}1{% endset %}\n    SELECT {{some_var}}\n{% endif %}\n</parameter>\n</function"
+        },
+        {
+          "count": 7,
+          "raw": "<function=str_replace_editor>\n<parameter=command>str_replace</parameter>\n<parameter=path>/workspace/sqlfluff__sqlfluff__0.10/temp.sql</parameter>\n<parameter=old_str>{{some_var}}</parameter>\n<parameter=new_str>{{some_var|default('Not defined')}}</parameter>\n</function"
+        },
+        {
+          "count": 6,
+          "raw": "<function=execute_bash>\n<parameter=command>python3 temp.sql</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 387978,
+      "agent_run": "results/benchmark_agent/20261129T234818-6d4c7823",
+      "grader": "results/benchmark_grade/20261129T235007-8b8a21f6",
+      "image_baseline_permission_changes": 2532,
+      "prediction_mode_change_count": 2532,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [
+        {
+          "event": 2,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `view_range` parameter: [0, 20]. The `view_range` parameter is not allowed when `path` points to a directory."
+        },
+        {
+          "event": 6,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 8,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 10,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 12,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 14,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+        }
+      ],
+      "requests": 7,
+      "completion_tokens": 315,
+      "windowed_requests": 0,
+      "functions": {
+        "str_replace_editor": 7
+      },
+      "editor_commands": {
+        "view": 7
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 4,
+          "raw": "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T235049-8f907e45",
+      "grader": "results/benchmark_grade/20261129T235305-197b6346",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [
+        {
+          "event": 2,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `view_range` parameter: [1, 1]. The `view_range` parameter is not allowed when `path` points to a directory."
+        },
+        {
+          "event": 6,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `view_range` parameter: [1, 1]. The `view_range` parameter is not allowed when `path` points to a directory."
+        },
+        {
+          "event": 10,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `view_range` parameter: [1, 1]. The `view_range` parameter is not allowed when `path` points to a directory."
+        }
+      ],
+      "requests": 6,
+      "completion_tokens": 252,
+      "windowed_requests": 4,
+      "functions": {
+        "str_replace_editor": 6
+      },
+      "editor_commands": {
+        "view": 6
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 3,
+          "raw": "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pylint-dev__astroid__2.15</parameter>\n<parameter=view_range>[1, 1]</parameter>\n</function"
+        },
+        {
+          "count": 3,
+          "raw": "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pylint-dev__astroid__2.15</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T235146-bd4ea734",
+      "grader": "results/benchmark_grade/20261129T235323-b639e6bc",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [
+        {
+          "event": 6,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pylint-dev__astroid__2.15/astroid/brains. The path /workspace/pylint-dev__astroid__2.15/astroid/brains does not exist. Please provide a valid path."
+        },
+        {
+          "event": 14,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py. The path /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 18,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py. The path /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py does not exist. Please provide a valid path."
+        },
+        {
+          "event": 20,
+          "observation": "run_ipython",
+          "content": "ERROR:\nInvalid `path` parameter: /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py. The path /workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py does not exist. Please provide a valid path."
+        }
+      ],
+      "requests": 10,
+      "completion_tokens": 428,
+      "windowed_requests": 8,
+      "functions": {
+        "str_replace_editor": 10
+      },
+      "editor_commands": {
+        "view": 10
+      },
+      "repeated_identical_responses": [
+        {
+          "count": 3,
+          "raw": "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pylint-dev__astroid__2.15/astroid/brain/brain_utils.py</parameter>\n</function"
+        },
+        {
+          "count": 2,
+          "raw": "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pylint-dev__astroid__2.15/astroid/brain/brain_http.py</parameter>\n</function"
+        }
+      ]
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "base",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": null,
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T235347-2f16665f",
+      "grader": "results/benchmark_grade/20261129T235729-3de2bc50",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [],
+      "requests": 2,
+      "completion_tokens": 632,
+      "windowed_requests": 0,
+      "functions": {
+        "str_replace_editor": 1,
+        "finish": 1
+      },
+      "editor_commands": {
+        "create": 1
+      },
+      "repeated_identical_responses": []
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "status": "graded",
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "patch_characters": 0,
+      "agent_run": "results/benchmark_agent/20261129T235451-caf95f5e",
+      "grader": "results/benchmark_grade/20261129T235750-1ed7eb9b",
+      "image_baseline_permission_changes": 0,
+      "prediction_mode_change_count": 0,
+      "files_with_content_hunks": [],
+      "tool_observation_errors": [],
+      "requests": 30,
+      "completion_tokens": 1718,
+      "windowed_requests": 28,
+      "functions": {
+        "str_replace_editor": 29,
+        "execute_bash": 1
+      },
+      "editor_commands": {
+        "view": 29
+      },
+      "repeated_identical_responses": []
+    }
+  ],
+  "request_count": 158,
+  "requests": [
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "b88d9dbbe350451f98a3d76e316b79bf",
+      "input_tokens": 3694,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "8ccac15f21bf4e3b98f957b99ac0724e",
+      "input_tokens": 3786,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "c81146931e3a4dbea24d40d4d2801537",
+      "input_tokens": 3846,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "6ed1425fac8947be832a4fc3fe4b4141",
+      "input_tokens": 4021,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "39c49fadf050466eab1a6f9ae25fe6b6",
+      "input_tokens": 4204,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "c8408d62f35a4b02bdaebbe4daf278af",
+      "input_tokens": 4387,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "request_id": "96e71a8a7ea745f390ce08552225e182",
+      "input_tokens": 4570,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "cc172e1e2d1446c0a7c1749ffd4c3222",
+      "input_tokens": 3694,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "ca1e153f3f0448af932b5dfa159a814f",
+      "input_tokens": 4868,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "8bc753a270be43fc8c1e4f366b621b5b",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "c7989782a6ff4202915314fa7d08e970",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "c25c67fcaf87490993c465effbe8d2f5",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "9d0f8b7c668843d98297a3361458e3c0",
+      "input_tokens": 6143,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "ddbcc0b33e9946dc81b402c470922d74",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "a435aad008e14ea794cf64759d1bd89b",
+      "input_tokens": 5079,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "11b9eb7a3b8d40129af6a4abc9efeea3",
+      "input_tokens": 5418,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "72eece35e44249e5af1009768a51d9d1",
+      "input_tokens": 5747,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "b63c0851fd0f436caa3110a1542af882",
+      "input_tokens": 6053,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "88de2d7a6cd5487c92a05be2e09e0c12",
+      "input_tokens": 5944,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "7feb40ae1de34c1084e1a1a581af6b6a",
+      "input_tokens": 6003,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "76f772b3438c49c191ed849765b8eee9",
+      "input_tokens": 5960,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "d69d63725c9e46398657ec338e44f107",
+      "input_tokens": 5819,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "0bf6bd6a5edb4fb8878ee0bc00e3f27c",
+      "input_tokens": 6045,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "d47ef4133eb0498bb76d88edde4d4de2",
+      "input_tokens": 5918,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "9beb33d825534aedbc3966cbc4aa3e5e",
+      "input_tokens": 5833,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "50cfdf96bfd9489e8beadae3773830ab",
+      "input_tokens": 6112,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "6095692ab4164988a446ff2cd154953d",
+      "input_tokens": 6072,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "bb9861e6e329453c88395948955a6e7e",
+      "input_tokens": 6004,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "02e342e2e1f348998fba712c6a0212c5",
+      "input_tokens": 5904,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "5e3befbf72594f4bba185d122d9a9dc3",
+      "input_tokens": 5923,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "75d9ba5c139c4c859b345cf141dfd818",
+      "input_tokens": 5959,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "f9ee38f625da4398807f192170e35971",
+      "input_tokens": 6022,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "0dc58d046c334e4890d85fd79ff30dd5",
+      "input_tokens": 6046,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "acf0a9487f77419ebabde63991afd59e",
+      "input_tokens": 6055,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "b5039b5badc548929820edf2387033e3",
+      "input_tokens": 5983,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "7b23a5e240934357ac4eb8c3ebe3e890",
+      "input_tokens": 6036,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "request_id": "23f6a6271b9d4097b8bc1f8d1a7a8708",
+      "input_tokens": 6042,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "270237a303ec490e9abc237e16299153",
+      "input_tokens": 3584,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "9599023784474b0d8d5909f5a9d69681",
+      "input_tokens": 3758,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "42ff2b2abef346dfb6dd5a769afe2b55",
+      "input_tokens": 3784,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "52d28ceaba584020bbaf0940b632fc2a",
+      "input_tokens": 3958,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 3,
+      "compact_recent_results_preserved": 3
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "335133db0c15412daad0fc029332508d",
+      "input_tokens": 4132,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "request_id": "2748ca3faf704317a7ef893cf5e5fd54",
+      "input_tokens": 4306,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "2c56241167cc43898e7dc260b22d0596",
+      "input_tokens": 3584,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "12cac3b5288d443ebffd558bdac9685b",
+      "input_tokens": 5250,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "87ad8958a34948afbb1afe4995661e83",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "fdbe36f83ef04f3fbcbd020c8bda55e7",
+      "input_tokens": 6142,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "56bc66281d66434a9bad5be8546f9b46",
+      "input_tokens": 6142,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "b7426ab3709c4b4ebce4b6ee5e9e59dc",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "568a14ac06ce4a88a87580900fc3a78b",
+      "input_tokens": 5105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "64255f021d624a9ea5f5b69b0a95df51",
+      "input_tokens": 5483,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "21c2438a976e4bb28379d8237a740d70",
+      "input_tokens": 5626,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "1d794f9f78194671b0c5c50377bbedcd",
+      "input_tokens": 5769,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "89fb5c2807a64ccf91e1b65cfbc24718",
+      "input_tokens": 5912,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "d2dc9841655f42d8aad19fc5c41c40b4",
+      "input_tokens": 6055,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "51f344f484b54e73b251be5b80bf2183",
+      "input_tokens": 6032,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "7c2de342e44d4247aa7a6fe3caf06987",
+      "input_tokens": 5730,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "924c9a8fc5684ab6a54d5569e2aa7554",
+      "input_tokens": 5873,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "361516147fd24c2a97f5e883bd6bf2c5",
+      "input_tokens": 6016,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "4f7c35f0e6e1410bbcc4dd138467435b",
+      "input_tokens": 5654,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "53e6ee0263f142cbaa0f06be9fe238e7",
+      "input_tokens": 5799,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "bfae74dc8ef840b2bfb7af2cbf780d50",
+      "input_tokens": 5944,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "153d41303c594e2eaf0a6c23dfb71f8c",
+      "input_tokens": 6089,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "2f320efafe12429ab77d3cb4d5173a31",
+      "input_tokens": 5852,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "b3420532cf7d467da258413cddd2ce02",
+      "input_tokens": 5997,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "738a8c671138403e9e2e8bf48a82ff43",
+      "input_tokens": 6142,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "3576dd41688548449a06502ffea9c76d",
+      "input_tokens": 5909,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "55fcf84ba09b4a6a8f15f527b1015173",
+      "input_tokens": 6054,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "a6d443a80e3d4f13a3dd22c3a99e0b09",
+      "input_tokens": 6056,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "4e9c7f98b4dd44f3b34a145b76a06c82",
+      "input_tokens": 6058,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "4e594b66abee4c4386e3c9f86df2fb8c",
+      "input_tokens": 6060,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "c897cad45bc1493ab23444377106f88d",
+      "input_tokens": 6062,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "request_id": "7a4c1b438140475a80362833b462be3d",
+      "input_tokens": 6064,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "ac5642afbab04e16828b25e66be2f986",
+      "input_tokens": 3980,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "64c53556f87b4e4eac5c8bbdcc380fe6",
+      "input_tokens": 4119,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "0f917f8906e4499caa318adceb9e6674",
+      "input_tokens": 4265,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "6943c126a01f4fc0943f672aca099e78",
+      "input_tokens": 4378,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "f7ac03ef043e4a25b7b98f3ad7bb3b73",
+      "input_tokens": 4580,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "b54f1aca5b4b4cda8d12e279b5578bdf",
+      "input_tokens": 4700,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "6c4d79d48d7e4442864b97b965d34c32",
+      "input_tokens": 4847,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "6a19157acdf64307ba47f7a2dfffabf6",
+      "input_tokens": 4966,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "b94b166b22234571bf26bd4345801926",
+      "input_tokens": 5079,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "2d9b60f88ad7439885db1d6f73f038cd",
+      "input_tokens": 5281,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "219a1959470a44618d321f7688324d6c",
+      "input_tokens": 5401,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "a8c987eb61bd4ebfaa0e65618c997b0c",
+      "input_tokens": 5548,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "59fe45d0d33447839ad182efd85381d2",
+      "input_tokens": 5667,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "44bd48175ef54cbfbd614c73ba2e05b7",
+      "input_tokens": 5780,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "304f5d014f0b4ecbacd26e2dfb9cd28c",
+      "input_tokens": 5982,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "94763f2021d342dcb7e3bb33578ecf1f",
+      "input_tokens": 6102,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "95f030ca5cb847398fa795a1ca0986d9",
+      "input_tokens": 6132,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "22a3a617e29543fa8ffc48a2abd1992d",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "0fb7f5e21ac5452ea958912ed4221e54",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "e865122f46714adda679860337cdec38",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "3199006ab6144dc2907220dcaf59d56b",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "eb89073a6c4046d5a6342f1f0ca2a87d",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "d0fef75b9a3f455a9ea90431fe2cb606",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "dc521472e5e04d2fb0ab1146d5716d5b",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "7bca9b8d95684693adafeca0f46e322b",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "18da3293e01844d4bd83b427fbaad6ff",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "de0401b4b3244dc4a67e429f4f50381c",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "e191f7dbc4de46d1a9a883b0c8a51eb4",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "785daa2e79664de3be1f690616d82fd8",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "request_id": "827bca76be0643bab15a456e294d3a13",
+      "input_tokens": 6105,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "247f0cc0b42b40f39c52da26355c8531",
+      "input_tokens": 3980,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "e912f5cc75604c88a9b87b574edc4c04",
+      "input_tokens": 4084,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "c2e9f4cbc5904d6496c04c48acd5d141",
+      "input_tokens": 5206,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "f7fb1461791e42139c4648a310f60aee",
+      "input_tokens": 5343,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "4d30e5e765844b9a9610d218e18aa8bb",
+      "input_tokens": 5467,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "df9aebd66c694472a65d8f9e516196e5",
+      "input_tokens": 5591,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "request_id": "1434d812a45448daa5d8e7b610900ec6",
+      "input_tokens": 5715,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "50d54e8e0188474aa450d8cd3753f59c",
+      "input_tokens": 3650,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "a18a5e2866b04198b2aecde3d4d48ea2",
+      "input_tokens": 3751,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "d6bbccf7218b47bda34372afdb9797e1",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "475f0b9238964c5a9a6af93b0632a932",
+      "input_tokens": 6143,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "0beefee10d944f70924f572a499eb38c",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "request_id": "f38218d312af43619d72ddba72df8b3f",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "9dd33b5ae3bf468f84c143543394ad0a",
+      "input_tokens": 3650,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "a7cebfc9b7eb48ffa3636d2abdd090fe",
+      "input_tokens": 6075,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "2db64e6221d041e19d0e418c0ecbf995",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "2552d68932fb42e48d7f62e281949da5",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "1461b0d1a8db4ecfb91f661f30501fc9",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "36d15a6eaace48aa8e95c227b74a8942",
+      "input_tokens": 6143,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "9d987203adf54e9cabf80a520506ff92",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "d5191b4cd9574f3c93fc1120f8bfa03e",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "1410e819ca7043b081dd025f4dd94de4",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "request_id": "6a81574263004b8981507083c31ff32a",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "base",
+      "request_id": "f879c2868b6d46b9a468d51909e4db49",
+      "input_tokens": 3287,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "base",
+      "request_id": "e2ed987107484ea482f43615d0225ceb",
+      "input_tokens": 3942,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "a6e213503ce045ba8fc452cca5d56823",
+      "input_tokens": 3287,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "ca5ca6af2a8e4467bd1aec09c3fc57a7",
+      "input_tokens": 4627,
+      "input_limit": 6144,
+      "changed": false,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "e4e4712973d945fc864723c5e6f2aa7f",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "f8817af68a994dd0b36b5994779b2820",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "f7b332c8fb5c4ed7a5a88b2d983753be",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "ff2d9dd4ecca4a9dbb60e7f149dfd35d",
+      "input_tokens": 6143,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 0,
+      "compact_recent_results_preserved": 0
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "3cdb2fa0464743828306f024b998808e",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "51ea0d563d934af98132ed8293cf85f6",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "997c40f5fe8346f99949ae3da7c3de29",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "09f85a4b35dd4fc6aac18c18f3922be2",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "5c9b4bbc243447269d5915f14b4646cc",
+      "input_tokens": 5177,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "4c9a1cb23f334e19b17416cf80188aca",
+      "input_tokens": 5473,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "799e12978c374adb8e11c856de979ae0",
+      "input_tokens": 5720,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "9e67c9fd0ae840b38c208255cecddbc2",
+      "input_tokens": 6054,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "748530bd119746f88e95338812dc24ae",
+      "input_tokens": 5696,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "a93e7fe2da0d47ca89a282f51488a8e2",
+      "input_tokens": 5997,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "be6e4db9ee3843efa2c27bf8dbdba59c",
+      "input_tokens": 5986,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "94de84d651e1407382732fe344689e2c",
+      "input_tokens": 6015,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "e298e18c7e1a43a1a05ffbc6c042307f",
+      "input_tokens": 6094,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "292997db305540a1bcb9c8163975907e",
+      "input_tokens": 6070,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "fe47668473c9478a862f3a0fb0e08979",
+      "input_tokens": 6125,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "b7ff0316d59d4158a03ab05eab33f6b2",
+      "input_tokens": 6080,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "b80489968c1b492a9fa7e3f089ac9a78",
+      "input_tokens": 6085,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "4d807d7b109a442083d61985cf3a056d",
+      "input_tokens": 6037,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "ac0d5a3655044f7e94f3454462125c70",
+      "input_tokens": 6091,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "e823086864ce4cbd9845e50c655fea51",
+      "input_tokens": 6038,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 1,
+      "compact_recent_results_preserved": 1
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "33defab595c343ac9452584b67d55ca9",
+      "input_tokens": 6035,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "f15206fd85c94e1795187948de7229cf",
+      "input_tokens": 6040,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "a968dd16444b4f5a96fa0e3f5c673f7e",
+      "input_tokens": 5996,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "request_id": "b1feb3e3460348eaae7caafa31720842",
+      "input_tokens": 6076,
+      "input_limit": 6144,
+      "changed": true,
+      "compact_recent_results": 2,
+      "compact_recent_results_preserved": 2
+    }
+  ],
+  "reported_api_errors": [],
+  "adapter_sha256": "bb291c3a3fbbabaeba7e8f862f58a5865937738b1b97324a9a82c49225acdf2f",
+  "context_checks_passed": true,
+  "limitations": "Gold controls and transport checks do not exclude all integration or training defects. Five zero scores alone do not identify a cause."
+}

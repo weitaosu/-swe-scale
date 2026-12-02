@@ -1,0 +1,2432 @@
+[
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-0c69c215686d45fa9d0df3616fb192eb",
+    "trajectory": "results/benchmark_agent/20261201T194038-b9cdd7cf/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 11,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-d8425b5401224b0f8b78bf567d10ad94",
+    "trajectory": "results/benchmark_agent/20261201T194038-b9cdd7cf/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 19,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-c54359255c96427d8c3705bc577e3e1c",
+    "trajectory": "results/benchmark_agent/20261201T194038-b9cdd7cf/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 23,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-019b7f0d16d54b15a7ee35afbd80b765",
+    "trajectory": "results/benchmark_agent/20261201T194854-611a1da9/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 152,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-b0ce1f8e40b64a608399a34fcbce6c64",
+    "trajectory": "results/benchmark_agent/20261201T194854-611a1da9/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 160,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-5827dfa728f14fcdb519fbbd64755dab",
+    "trajectory": "results/benchmark_agent/20261201T194854-611a1da9/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 164,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-3bd6a91a01864d0990eb79b4dca61f00",
+    "trajectory": "results/benchmark_agent/20261201T195200-e8c37679/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 3,
+    "observation_id": 4,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 205,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "response_id": "chatcmpl-20f7dbd1a43746fc80dd8faab1acd2b3",
+    "trajectory": "results/benchmark_agent/20261201T195712-b0e2d4f2/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 310,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-0268d8478a87413591b9bf2650f85d38",
+    "trajectory": "results/benchmark_agent/20261201T200756-d1f8c788/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 504,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-77c8424920a041b09a67804210edac51",
+    "trajectory": "results/benchmark_agent/20261201T200756-d1f8c788/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 516,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-8b91651025484093b114df22629b854e",
+    "trajectory": "results/benchmark_agent/20261201T200756-d1f8c788/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 524,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-d377d72babce48d2999d557320efa57d",
+    "trajectory": "results/benchmark_agent/20261201T200756-d1f8c788/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 19,
+    "observation_id": 20,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 532,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-7e8222bb247c41abae2de0477b1385a2",
+    "trajectory": "results/benchmark_agent/20261201T201311-db3478dd/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 597,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-d363da93ab904d61bd6fb699db663960",
+    "trajectory": "results/benchmark_agent/20261201T201821-c87592b1/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 746,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-dda24f612d8d471686dc5110fc65e2fb",
+    "trajectory": "results/benchmark_agent/20261201T201821-c87592b1/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 754,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-198fcc7c49654111a1ccaa417f477759",
+    "trajectory": "results/benchmark_agent/20261201T201821-c87592b1/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 758,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-f451d7772ed340b68cfbfaee69ed9458",
+    "trajectory": "results/benchmark_agent/20261201T202636-27a5673b/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 952,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-75c5863e498f4a6181248c1754d63ff9",
+    "trajectory": "results/benchmark_agent/20261201T202636-27a5673b/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 964,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-de431259e40f469b96dbf0cebe1fb9e9",
+    "trajectory": "results/benchmark_agent/20261201T202636-27a5673b/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 972,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-97dffc02dc1a48178e52cdc29c444a9d",
+    "trajectory": "results/benchmark_agent/20261201T202636-27a5673b/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 19,
+    "observation_id": 20,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 980,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-0f8c460c004c4425b6e25a905d13bc02",
+    "trajectory": "results/benchmark_agent/20261201T203027-c2c23abf/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-1.5B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T193904-5d7a3103/events.jsonl",
+    "line": 1041,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-5e0ff6dfe9b749629ef716522600661c",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 11,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-20cb4eaec493461fb6f8911aa7f7a4a6",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 15,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-8e9e5fbc6c7842ef89feb75cb845a738",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 19,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-62b8163d023e4f068d5a3b02dac09e69",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 23,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-fbba35a0ece24943906ab1022c79bb9a",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 27,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-7dd2ea921b474501b27999c39d662d51",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 31,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "response_id": "chatcmpl-21fd1ff158214f218794ad4fbd1b4327",
+    "trajectory": "results/benchmark_agent/20261201T234247-7a5a0d62/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 35,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-38f9d58e9d3a4c71b33893e99663da13",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 148,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-ac2431155d64445db5faab8775906ff2",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 152,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-9d83582ea9bb4f60a699ab6ae1f54759",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 156,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-3f9907144d054ce4b3db1b6dcd10d526",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 160,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-288660c1aaa346c3a8ced91f48981e76",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 164,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-52ef674c9ee84637a09c5bf89c72ace5",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 168,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "response_id": "chatcmpl-9c94bc590dc84838941dc949d1f346a2",
+    "trajectory": "results/benchmark_agent/20261201T235027-e3e82372/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 172,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-46b45903c7a2422e88ea2466ad9ef709",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 261,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-ffe43c0f28bc4603a5f02d1daea85f28",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 8,
+    "observation_id": 9,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 269,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-958cda673425414c881233629dbc6295",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 273,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-b1a088393d26476eb026ee2c07bb3a9e",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 277,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-bc07d982e5cc48a6a22bd2d69788f1a7",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 281,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-fbb18aec88c74d3fa8670491c4cf4416",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 285,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-4ef94fdf7e3e48a09f143d5643be35a5",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 289,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-6f851e27d1e448b5a3ead9575fe7c49a",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 20,
+    "observation_id": 21,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 293,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-db5c09c892c74ffd824c8f3f3e6e0aff",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 22,
+    "observation_id": 23,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 297,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "response_id": "chatcmpl-258c75e452624ce98905fb2104dafa11",
+    "trajectory": "results/benchmark_agent/20261201T235553-c5889f99/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 24,
+    "observation_id": 25,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 301,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "response_id": "chatcmpl-914c8e9038a94e56ac371f734ee11d86",
+    "trajectory": "results/benchmark_agent/20261202T000438-cd3352d8/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 8,
+    "observation_id": 9,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 430,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "response_id": "chatcmpl-c78ad67266914abd8dbe69be591a7d3d",
+    "trajectory": "results/benchmark_agent/20261202T000438-cd3352d8/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 434,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "response_id": "chatcmpl-31013cf4b4844194b6d7ad5768461ce2",
+    "trajectory": "results/benchmark_agent/20261202T000438-cd3352d8/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 438,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "response_id": "chatcmpl-74ed1cebb4644d8780b1854f9ca25da9",
+    "trajectory": "results/benchmark_agent/20261202T001607-d78cf81d/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 644,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "response_id": "chatcmpl-8ee5c7cd5dc04efa9da5983ef2ae2e90",
+    "trajectory": "results/benchmark_agent/20261202T001607-d78cf81d/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 648,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-0b146478d1994ca7a5e49cd53d2853a2",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 829,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-6feb871176664de0a48fc9ae369adb10",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 833,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-e12a166498ae4f3b9a79a2b786beea4f",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 841,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-794f3157de864ca8aef954a679efb793",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 849,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-6279faa1834d4655b5d8785bb5200e70",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 857,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-efb7c50a0d8b4fd881720fd4329ac13f",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 22,
+    "observation_id": 23,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 865,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "response_id": "chatcmpl-f7a9206e0cdd40d681427a30b66395b7",
+    "trajectory": "results/benchmark_agent/20261202T002254-d76ee453/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 26,
+    "observation_id": 27,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 873,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-656ee71287df4706b2e59d28755db126",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 922,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-06577ec8e3a94ceaa29220aa14e5bb04",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 926,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-1b4dcbb4d85449749d676bf8a0bf85a9",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 930,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-84d35c49d44e403f95b1e67f2049a2bd",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 934,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-e75cd520b0e84c868dc2e3772b70bcc1",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 938,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-429909de723e45a8a18cabbbeb36a68b",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 942,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "response_id": "chatcmpl-f844ed543e2c47478d7afc5120280d1f",
+    "trajectory": "results/benchmark_agent/20261202T002752-e02ceeca/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 946,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-7890045227984c7195f951a2f3972431",
+    "trajectory": "results/benchmark_agent/20261202T003506-cf73a140/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1055,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "response_id": "chatcmpl-cb59450f11cb4368adf1ab59826ad1be",
+    "trajectory": "results/benchmark_agent/20261202T003506-cf73a140/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1059,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-5549238c5b7441678b221e4765bec5f1",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1140,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-74931771e96e46e899b451ce99c082e6",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1144,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-4d578a9a3b9c47acaeb5c572efebcd96",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1152,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-5180fc6f715b49819b5fa0f012a328ec",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1156,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-86ad77887fda46bb92648aa00ac50e23",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1160,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "response_id": "chatcmpl-e027a364776b4fc588da7e501402d793",
+    "trajectory": "results/benchmark_agent/20261202T004036-ebe3c9a7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1164,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-b737bf4cc4e348a3ac57a4b67196cdf1",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1213,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-e175ac2070284d15a89a6d2733e50407",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 8,
+    "observation_id": 9,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1221,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-304b113896084c39b581e3990bdf8a68",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1225,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-22d4d06dd1a84926ad307f563ae253c6",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1229,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-cd2154f75cbb4fb1a139111adc59e615",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1233,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-84b730d95c0745bc9e6aa14cfeb241e1",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1237,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "response_id": "chatcmpl-94580b41c490473f814f2b5ebb48dab9",
+    "trajectory": "results/benchmark_agent/20261202T004505-25fb7075/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1241,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-cc4f4a5f34f54acd9ddc59346fa468e3",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 6,
+    "observation_id": 7,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1290,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-fa411ded4a0841498d9dbad0c110087d",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1298,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-01056e56bd8042538ffb62d2174bd269",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1302,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-13258f1ef6914d22a4cdbef3d1a0485c",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1306,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-d80af8180c2742f4b0ea33765d4ac5f6",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1310,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "response_id": "chatcmpl-50d2b955f807410888bcacb40f8d5d40",
+    "trajectory": "results/benchmark_agent/20261202T004915-ee6081d7/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1314,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-2e613266277242a08ba739f10e32b811",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1383,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-b125fb2e65e04030804687ed83129cdc",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1387,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-7b01efd397884daab0b576f9edb81245",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1391,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-1a5035f232ec4eff93dc55e91e0b65ca",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1395,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-c53d1a73c53546b1bc0f3216ab3e430b",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1399,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-596d43b014d44914982d463a51239d1c",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1403,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "response_id": "chatcmpl-dbaa0c793ca2492c87b4b509fa28558a",
+    "trajectory": "results/benchmark_agent/20261202T005444-4cfff2fa/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1407,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-c8d8744dd8f74c0ca9d3a3f9eabf54d8",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1484,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-efc08223a9d24ddfb6e06bfdfad4e542",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1488,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-335a11cbd56949fca5126816502f6aed",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1492,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-15cdb6d078a54887804ee864a971215b",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1496,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-8c9f42dc14604fa68c8322a3d48f985b",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1500,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-c79ea7a9c5234e39bad5ab7ab7c4c7e3",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1504,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "response_id": "chatcmpl-ae65e04ea3f540ecabf990eec318c291",
+    "trajectory": "results/benchmark_agent/20261202T010006-71cef543/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1508,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-e77d91360c1d433f90c1b3b13eb0383b",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 6,
+    "observation_id": 7,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1641,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-124eaea7a6c949a29971b14bd0e0d2c8",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 8,
+    "observation_id": 9,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1645,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-358ac1b4c15d46aa807a84dc9e0486fa",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1649,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-6adde118fa6148e59be272a7dff07c11",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1653,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-6430e2d8896a499e9973c6aede8d5ca0",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1657,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-c710262033d44845ad886ffa61a4d65f",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1661,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "response_id": "chatcmpl-db514325c035495bb77233ef8aeeb4f2",
+    "trajectory": "results/benchmark_agent/20261202T010709-50499da0/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1665,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-bb876d2f926e440ba88f9a5449c570cf",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1758,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-8aaae92c8f0e43259152193972ca5faf",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1762,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-d0b0d857c00549ea841c34151c21758f",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1770,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-bd750fd1d2ce402ba803b76968db7d9d",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1774,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-9dbd7df9350044668b8e1015daccba1f",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1778,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-ac88099356cd484e807c1303852563e1",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1782,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-50abc2a5bcef43c7bd662a9b9da06f40",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1786,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "response_id": "chatcmpl-1621e689c570417db18b72c2efe5e6bf",
+    "trajectory": "results/benchmark_agent/20261202T011448-0cd1f427/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 20,
+    "observation_id": 21,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1790,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-ae092fdf935a4255a377e7f56553cabf",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1879,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-8e6c4735fafb4ba4bc632fceb0bc4341",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1883,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-6de47d3420164f22a6370680b3d77456",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1887,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-8b3afec9deae4655b000b58eac56d4da",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1891,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-7f9fb66fc8c24df28243c3d9f46200cb",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1895,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-fcfd7ae2580746c38ed1fb15d027897d",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1899,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "response_id": "chatcmpl-1fbd3475f51f4f7581b7d138eaa115f6",
+    "trajectory": "results/benchmark_agent/20261202T012032-f0c2107a/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 1903,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-a890052a8eec4d958dffe6cd0f38deed",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2032,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-0a877ad4f02642a5bab205a95e1d83b1",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 8,
+    "observation_id": 9,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2040,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-6a4736e5504e47f291bb1a6255e2f7ff",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 10,
+    "observation_id": 11,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2044,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-4bab0338d2df415787d0687f54cd4172",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 12,
+    "observation_id": 13,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2048,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-4bef0bef59544c6d99d5b3ee985bbe34",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 14,
+    "observation_id": 15,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2052,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-2d562d83ee714dfebed3c8e594bfd09b",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 16,
+    "observation_id": 17,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2056,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "response_id": "chatcmpl-6a52e5085f3c4434b3c3c6d6848970b4",
+    "trajectory": "results/benchmark_agent/20261202T012955-92e34544/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 18,
+    "observation_id": 19,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2060,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-6b422372b20a495aafb16e42f8dc6376",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 5,
+    "observation_id": 6,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2189,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-21276f260c0a487b98e5eb4741cd02c6",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 7,
+    "observation_id": 8,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2193,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-09fbb65b5389447082c2dc4ab5b3f07b",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 9,
+    "observation_id": 10,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2197,
+    "mentions_file_text": true,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-c5015f77fb6b42a6ad7b4c3ea009f7e7",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 11,
+    "observation_id": 12,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2201,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-28a5b1e7b41f4f218554c7620463879a",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 13,
+    "observation_id": 14,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2205,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-a0e86c769a6c44f695b489b30a9d0aab",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 15,
+    "observation_id": 16,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2209,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "response_id": "chatcmpl-dc7734e6e7194681b6ffa8be7c5a4492",
+    "trajectory": "results/benchmark_agent/20261202T013706-b2057f37/openhands/cs6158-local-development-dev/CodeActAgent/cs6158-Qwen2.5-Coder-7B-Instruct-base_maxiter_30_N_cs6158-local/output.jsonl",
+    "action_id": 17,
+    "observation_id": 18,
+    "decoded_keys": [
+      "command",
+      "path"
+    ],
+    "server_log": "results/development20_server/20261201T233602-0b995a40/events.jsonl",
+    "line": 2213,
+    "mentions_file_text": false,
+    "named_xml_tag": false,
+    "named_json_key": false
+  }
+]

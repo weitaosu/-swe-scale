@@ -4,7 +4,6 @@ import argparse
 import asyncio
 import json
 from pathlib import Path
-import re
 import shlex
 import sys
 
@@ -12,6 +11,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
 sys.path.insert(0,str(ROOT/'vendor/SWE-Gym-OpenHands'))
 from swe_study.audit import Run
 from swe_study.common import read_json,setup_environment,write_json
+from swe_study.task_checkout import checkout_command, prepare_episode_checkout
 
 
 def control_action(run,runtime,action):
@@ -23,60 +23,6 @@ def control_action(run,runtime,action):
             'exit_code':getattr(observation,'exit_code',None)}
     run.event('runtime_control_action',**record)
     return observation,record
-
-
-CHECKOUT_PROBE = r"""
-import hashlib
-import json
-import subprocess
-import sys
-
-repository, base = sys.argv[1:]
-git = ['git', '-c', 'safe.directory=' + repository,
-       '-c', 'core.fileMode=false', '-C', repository]
-
-def output(*args):
-    return subprocess.check_output(git + list(args))
-
-head = output('rev-parse', 'HEAD').decode().strip()
-output('cat-file', '-e', base + '^{commit}')
-report = {'head': head, 'expected_base_commit': base,
-          'permission_only_differences': {}, 'permission_diff_sha256': {}}
-for label, selector in [('HEAD', [base, 'HEAD']), ('index', ['--cached', base])]:
-    raw = output('diff', '--raw', '--no-abbrev', '-z', '--no-renames',
-                 '--no-ext-diff', '--no-textconv', '--ignore-submodules=none',
-                 *selector, '--')
-    fields = raw.split(b'\0')
-    if fields[-1] != b'' or (len(fields) - 1) % 2:
-        raise SystemExit('Malformed Git checkout diff')
-    count = 0
-    for index in range(0, len(fields) - 1, 2):
-        header, path = fields[index:index + 2]
-        modes = header.split()
-        if (len(modes) != 5 or modes[0] not in (b':100644', b':100755')
-                or modes[1] not in (b'100644', b'100755')
-                or modes[0][1:] == modes[1] or modes[2] != modes[3]
-                or modes[4] != b'M'):
-            raise SystemExit(label + ' differs in tracked contents, paths or file types: '
-                             + repr(path))
-        count += 1
-    report['permission_only_differences'][label] = count
-    report['permission_diff_sha256'][label] = hashlib.sha256(raw).hexdigest()
-# Compare the live working tree with its already-validated index. core.fileMode
-# affects filesystem permission changes; committed/index modes were checked above.
-subprocess.run(git + ['diff', '--exit-code', '--no-ext-diff', '--no-textconv',
-                     '--ignore-submodules=none', '--'], check=True)
-print(json.dumps(report, sort_keys=True))
-print('SWE_STUDY_CHECKOUT_OK')
-"""
-
-
-def checkout_command(base_commit,repository='/testbed'):
-    if not re.fullmatch('[0-9a-f]{40}',base_commit): raise ValueError('Expected the frozen full Git base commit')
-    # Historical task Dockerfiles chmod tracked files before their setup commit.
-    # Permit only regular-file executable-bit changes with identical blob IDs.
-    return ('python3 -c '+shlex.quote(CHECKOUT_PROBE)+' '+
-            shlex.quote(str(repository))+' '+shlex.quote(base_commit))
 
 
 def main():
@@ -91,6 +37,9 @@ def main():
         from swe_study.docker_storage import require_storage
         from swe_study.storage import StorageGuard
         configure_runtime(run.path);configure_task_images(rows,run.path,run.id)
+        from owned_runtime_entry import restrict_cleanup
+        from openhands.runtime.impl.eventstream import eventstream_runtime
+        restrict_cleanup(eventstream_runtime,run.id)
         require_storage();StorageGuard().check(8*10**9)
         import yaml
         from openhands.core.config import AppConfig,SandboxConfig
@@ -115,13 +64,7 @@ def main():
                 raise ValueError('Runtime unexpectedly exposes a host mount or privilege')
             for bindings in details['HostConfig'].get('PortBindings',{}).values():
                 if any(b.get('HostIp')!='127.0.0.1' for b in bindings): raise ValueError('Runtime port is not loopback-only')
-            # This executes the agent's command tool, independently of model quality.
-            action=CmdRunAction(command=checkout_command(rows[0]['base_commit']),blocking=True,keep_prompt=False)
-            observation,checkout=control_action(run,runtime,action)
-            write_json(run.path/'checkout.json',{**checkout,'expected_base_commit':rows[0]['base_commit']})
-            if getattr(observation,'exit_code',None)!=0 or 'SWE_STUDY_CHECKOUT_OK' not in observation.content:
-                print(json.dumps(checkout,indent=2))
-                raise ValueError('Runtime task checkout/command execution failed; inspect '+str(run.path/'checkout.json'))
+            prepare_episode_checkout(runtime, rows[0]['base_commit'], run.path/'checkout.json')
             # The agent-facing workspace is a symlink. A file-only probe under
             # /testbed cannot catch an editor that reports that directory empty.
             listing_alias='/tmp/swe_study_directory_'+run.id
@@ -143,19 +86,22 @@ def main():
                      IPythonRunCellAction(code='print(file_editor(command="view", path='+repr(marker)+'))'),
                      IPythonRunCellAction(code='print(file_editor(command="str_replace", path='+repr(marker)+', old_str="before", new_str="after"))'),
                      CmdRunAction(command='python -c '+json.dumps('from pathlib import Path; assert Path('+repr(marker)+').read_text()=="after\\n"')),
-                     CmdRunAction(command='git -C /testbed add -- '+marker),
-                     CmdRunAction(command='git -C /testbed diff --cached -- '+marker)]
+                     CmdRunAction(command='git -C /testbed add -A'),
+                     CmdRunAction(command='git -C /testbed diff --no-color --cached '+rows[0]['base_commit'],keep_prompt=False)]
             for action in actions:
                 observation,record=control_action(run,runtime,action)
                 if getattr(observation,'exit_code',None) not in (None,0) or 'Error' in type(observation).__name__:
                     print(json.dumps(record,indent=2))
                     raise ValueError('Runtime view/edit/test control failed')
-            if '+after' not in observation.content: raise ValueError('Runtime patch export failed')
+            diff_lines=observation.content.splitlines()
+            expected_header=f'diff --git a/{Path(marker).name} b/{Path(marker).name}'
+            if [line for line in diff_lines if line.startswith('diff --git ')]!=[expected_header] or '+after' not in diff_lines:
+                raise ValueError('Full runtime patch must contain only the control edit')
             write_json(run.path/'runtime.json',{'passed':True,'instance_id':rows[0]['instance_id'],
                          'base_image':image,'runtime_image':details['Config']['Image'],
                          'runtime_image_id':details['Image'],'tool_execution':'view/edit/test/patch passed',
                          'workspace_directory_view':'starting-symlink listing passed',
-                         'checkout_validation':'Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json'})
+                          'checkout_validation':'Initial export tree equals frozen tree; full diff contains only the control edit'})
         finally:
             if runtime.container is not None:
                 try:

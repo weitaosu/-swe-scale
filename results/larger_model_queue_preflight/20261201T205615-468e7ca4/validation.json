@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checkpoints": [
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1",
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1"
+  ],
+  "paired_contrasts": [
+    "1.5B adapter minus 1.5B base",
+    "3B adapter minus 3B base",
+    "7B adapter minus 7B base",
+    "3B base minus 1.5B base",
+    "3B adapter minus 1.5B adapter",
+    "7B base minus 1.5B base",
+    "7B adapter minus 1.5B adapter",
+    "7B base minus 3B base",
+    "7B adapter minus 3B adapter"
+  ]
+}

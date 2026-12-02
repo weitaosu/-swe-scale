@@ -1,0 +1,34 @@
+[
+  {
+    "base_commit": "344454c8ee25d41a4ce12980bc85ba604b7835dd",
+    "created_at": "2022-12-15T02:58:17Z",
+    "environment_setup_commit": "fe058bff95745371df5796286d33677c21137847",
+    "eval_type": "pass_and_fail",
+    "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest",
+    "instance_id": "pylint-dev__astroid-1903",
+    "log_parser": "parse_log_astroid",
+    "repo": "pylint-dev/astroid",
+    "version": "2.13",
+    "patch": "diff --git a/astroid/brain/brain_builtin_inference.py b/astroid/brain/brain_builtin_inference.py\n--- a/astroid/brain/brain_builtin_inference.py\n+++ b/astroid/brain/brain_builtin_inference.py\n@@ -952,7 +952,8 @@ def _infer_str_format_call(\n \n     try:\n         formatted_string = format_template.format(*pos_values, **keyword_values)\n-    except (IndexError, KeyError, TypeError, ValueError):\n+    except (AttributeError, IndexError, KeyError, TypeError, ValueError):\n+        # AttributeError: processing a replacement field using the arguments failed\n         # IndexError: there are too few arguments to interpolate\n         # TypeError: Unsupported format string\n         # ValueError: Unknown format code\n",
+    "test_patch": "diff --git a/tests/unittest_brain_builtin.py b/tests/unittest_brain_builtin.py\n--- a/tests/unittest_brain_builtin.py\n+++ b/tests/unittest_brain_builtin.py\n@@ -109,6 +109,10 @@ def test_string_format(self, format_string: str) -> None:\n             \"\"\"\n             \"My hex format is {:4x}\".format('1')\n             \"\"\",\n+            \"\"\"\n+            daniel_age = 12\n+            \"My name is {0.name}\".format(daniel_age)\n+            \"\"\",\n         ],\n     )\n     def test_string_format_uninferable(self, format_string: str) -> None:\n",
+    "eval_script": "#!/bin/bash\nset -uxo pipefail\nsource /opt/miniconda3/bin/activate\nconda activate testbed\ncd /testbed\ngit config --global --add safe.directory /testbed\ncd /testbed\ngit status\ngit show\ngit -c core.fileMode=false diff 344454c8ee25d41a4ce12980bc85ba604b7835dd\nsource /opt/miniconda3/bin/activate\nconda activate testbed\npython -m pip install -e .\ngit checkout 344454c8ee25d41a4ce12980bc85ba604b7835dd tests/unittest_brain_builtin.py\ngit apply -v - <<'EOF_114329324912'\ndiff --git a/tests/unittest_brain_builtin.py b/tests/unittest_brain_builtin.py\n--- a/tests/unittest_brain_builtin.py\n+++ b/tests/unittest_brain_builtin.py\n@@ -109,6 +109,10 @@ def test_string_format(self, format_string: str) -> None:\n             \"\"\"\n             \"My hex format is {:4x}\".format('1')\n             \"\"\",\n+            \"\"\"\n+            daniel_age = 12\n+            \"My name is {0.name}\".format(daniel_age)\n+            \"\"\",\n         ],\n     )\n     def test_string_format_uninferable(self, format_string: str) -> None:\n\nEOF_114329324912\n: '>>>>> Start Test Output'\npytest -rA tests/unittest_brain_builtin.py\n: '>>>>> End Test Output'\ngit checkout 344454c8ee25d41a4ce12980bc85ba604b7835dd tests/unittest_brain_builtin.py\n",
+    "problem_statement": "Unhandled AttributeError during str.format template evaluation\n### Steps to reproduce\r\n\r\n1. Use `astroid` to parse code that provides arguments to a `str.format` template that attempts to access non-existent attributes\r\n\r\n```py\r\ndaniel_age = 12\r\n\"My name is {0.name}\".format(daniel_age)  # int literal has no 'name' attribute\r\n```\r\n\r\n### Current behavior\r\n\r\n1. unhandled `AttributeError` when it attempts to [evaluate the templated string](https://github.com/PyCQA/astroid/blob/8bdec591f228e7db6a0be66b6ca814227ff50001/astroid/brain/brain_builtin_inference.py#L956)\r\n\r\n### Expected behavior\r\n\r\n1. could raise an `AstroidTypeError` to indicate that the template formatting is invalid\r\n\r\n### `python -c \"from astroid import __pkginfo__; print(__pkginfo__.version)\"` output\r\n\r\n`2.13.0-dev0`\r\n\r\nRelates to pycqa/pylint#7939.\nUnhandled AttributeError during str.format template evaluation\n### Steps to reproduce\r\n\r\n1. Use `astroid` to parse code that provides arguments to a `str.format` template that attempts to access non-existent attributes\r\n\r\n```py\r\ndaniel_age = 12\r\n\"My name is {0.name}\".format(daniel_age)  # int literal has no 'name' attribute\r\n```\r\n\r\n### Current behavior\r\n\r\n1. unhandled `AttributeError` when it attempts to [evaluate the templated string](https://github.com/PyCQA/astroid/blob/8bdec591f228e7db6a0be66b6ca814227ff50001/astroid/brain/brain_builtin_inference.py#L956)\r\n\r\n### Expected behavior\r\n\r\n1. could raise an `AstroidTypeError` to indicate that the template formatting is invalid\r\n\r\n### `python -c \"from astroid import __pkginfo__; print(__pkginfo__.version)\"` output\r\n\r\n`2.13.0-dev0`\r\n\r\nRelates to pycqa/pylint#7939.\n",
+    "hints_text": "\n",
+    "FAIL_TO_PASS": [
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format_uninferable[\\n"
+    ],
+    "PASS_TO_PASS": [
+      "tests/unittest_brain_builtin.py::BuiltinsTest::test_infer_property",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[empty-indexes]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[numbered-indexes]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[named-indexes]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[numbered-indexes-from-positional]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[named-indexes-from-keyword]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[mixed-indexes-from-mixed]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format[empty-indexes-on-variable]",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format_uninferable[\"I",
+      "tests/unittest_brain_builtin.py::TestStringNodes::test_string_format_with_specs"
+    ],
+    "difficulty": ""
+  }
+]

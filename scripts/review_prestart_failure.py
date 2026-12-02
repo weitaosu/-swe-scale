@@ -33,13 +33,17 @@ def review(state,agent_run,instance_id,client):
         source=archive.read('scripts/openhands_entry.py').decode()
         old_runtime=archive.read('src/swe_study/runtime.py')
     lines=source.splitlines();line=int(match.group(1))
+    calls=[source.find(marker) for marker in ('runpy.run_path(', 'shared.run_evaluation(instances,')]
     if ('configure_task_images(' not in lines[line-1] or
-            source.index('configure_task_images(rows,')>source.index('runpy.run_path(')):
+            not any(index>source.index('configure_task_images(rows,') for index in calls)):
         raise ValueError('Cannot establish that startup failed before evaluator invocation')
     protocol=read_json(state/'protocol.json')
     if hashlib.sha256(old_runtime).hexdigest()!=protocol['runtime_overlay_sha256']:
         raise ValueError('Failed-run source does not match its frozen runtime protocol')
-    if source!=(ROOT/'scripts/openhands_entry.py').read_text():
+    entry_hash=protocol.get('agent_entry_sha256')
+    if entry_hash and hashlib.sha256(source.encode()).hexdigest()!=entry_hash:
+        raise ValueError('Failed-run entry does not match its frozen protocol')
+    if not entry_hash and source!=(ROOT/'scripts/openhands_entry.py').read_text():
         raise ValueError('Agent entry changed; requires a separate review')
     if list(agent_run.rglob('output.jsonl')) or list(agent_run.rglob('llm_completions')):
         raise ValueError('Agent output exists; do not treat this as an unused episode')

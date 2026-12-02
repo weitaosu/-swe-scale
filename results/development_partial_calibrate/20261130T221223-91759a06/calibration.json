@@ -1,0 +1,19 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "instance_id": "pvlib__pvlib-python-1048",
+  "image": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa",
+  "targets": {
+    "pvlib/tests/ivtools/test_utils.py::test__numdiff": "COLLECTION_ERROR",
+    "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": "COLLECTION_ERROR",
+    "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]": "COLLECTION_ERROR",
+    "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]": "COLLECTION_ERROR",
+    "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]": "COLLECTION_ERROR"
+  },
+  "maintained": [],
+  "baseline": "results/partial_control/20261130T220446-e5a1aaa6/observed.json",
+  "gold_log": "results/benchmark_gold_control/20261130T184123-9aecb9c9/logs/evaluation/20261130T184123-9aecb9c9/gold-control/pvlib__pvlib-python-1048/test_output.txt",
+  "gold_control": "results/benchmark_gold_control/20261130T184123-9aecb9c9",
+  "declared_targets": 5,
+  "declared_regression_checks": 0
+}

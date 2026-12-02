@@ -1,0 +1,119 @@
+{
+  "functional_grade": 50.0,
+  "target_count": 8,
+  "target_passed": 4,
+  "family_pass_fractions": {
+    "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested": 1,
+    "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested": 1,
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested": 0,
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested": 0
+  },
+  "targets": {
+    "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+      "before": "FAILED",
+      "after": "PASSED"
+    },
+    "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+      "before": "FAILED",
+      "after": "PASSED"
+    },
+    "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+      "before": "FAILED",
+      "after": "PASSED"
+    },
+    "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+      "before": "FAILED",
+      "after": "PASSED"
+    },
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+      "before": "FAILED",
+      "after": "FAILED"
+    },
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+      "before": "FAILED",
+      "after": "FAILED"
+    },
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+      "before": "FAILED",
+      "after": "FAILED"
+    },
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+      "before": "FAILED",
+      "after": "FAILED"
+    }
+  },
+  "regression_counts": {
+    "PASSED": 61
+  },
+  "regression_cases": {
+    "tests/test_fields.py::test_field_aliases[Integer-Integer]": "PASSED",
+    "tests/test_fields.py::test_field_aliases[String-String]": "PASSED",
+    "tests/test_fields.py::test_field_aliases[Boolean-Boolean]": "PASSED",
+    "tests/test_fields.py::test_field_aliases[Url-Url]": "PASSED",
+    "tests/test_fields.py::TestField::test_repr": "PASSED",
+    "tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed": "PASSED",
+    "tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field": "PASSED",
+    "tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj": "PASSED",
+    "tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set": "PASSED",
+    "tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set": "PASSED",
+    "tests/test_fields.py::TestField::test_number_fields_prohbits_boolean": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_simple_field_root": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_list_field_inner_root": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_list_root_inheritance": "PASSED",
+    "tests/test_fields.py::TestParentAndName::test_dict_root_inheritance": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[LocalDateTime]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]": "PASSED",
+    "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]": "PASSED",
+    "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg": "PASSED",
+    "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages": "PASSED",
+    "tests/test_fields.py::TestErrorMessages::test_fail": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]": "PASSED",
+    "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]": "PASSED",
+    "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+    "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+    "tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested": "PASSED",
+    "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+    "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+    "tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested": "PASSED",
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+    "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+    "tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested": "PASSED"
+  },
+  "regression_pass_fraction": 1.0,
+  "official": {
+    "passed": true,
+    "control": null,
+    "total_instances": 1,
+    "resolved_instances": 0,
+    "resolved_ids": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/repair_task_environment.py",
+    "--instance-id",
+    "pyvista__pyvista-4406",
+    "--evidence",
+    "results/benchmark_gold_control/20261130T224018-957ca0c2",
+    "--vtk-version",
+    "9.2.6"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_remaining_setup/20261130T230727-d8c3ed07/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_remaining_setup/20261130T230727-d8c3ed07/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 80.45457449600144
+}

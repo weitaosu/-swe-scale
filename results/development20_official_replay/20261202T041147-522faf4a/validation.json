@@ -1,0 +1,12 @@
+{
+  "episodes": 120,
+  "source_report": "results/development_partial_report/20261202T041123-e14dd7f2",
+  "patches_executed": 29,
+  "raw_case_logs_checked": {
+    "untouched": 20,
+    "gold": 20,
+    "prediction": 29
+  },
+  "changed_episodes": 0,
+  "real_predictions_only": true
+}

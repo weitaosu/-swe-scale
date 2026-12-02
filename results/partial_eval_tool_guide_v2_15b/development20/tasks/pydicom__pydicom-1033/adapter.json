@@ -1,0 +1,40 @@
+{
+  "instance_id": "pydicom__pydicom-1033",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pydicom__pydicom-1033",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-lora",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261201T201920-39c435f0/predictions.jsonl",
+  "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+  "agent_run": "results/benchmark_agent/20261201T201920-39c435f0",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pydicom__pydicom-1033",
+    "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_tof3wkpfffnxtl9h_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2bd220826d9fe6b0cbd55c8d9d9b0192f72cb819abf6261e1aac3c01b2f8cfb9",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:b000975ab9af7efa9ea6315c6c68e53f9a83cf87f42261529a398b0aaa66c9a9",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033@sha256:6a3fb18be35636a1d1db264aada14e79b48e734f51afe8182c9e5e96710e90c2"
+    ],
+    "gold_control": "results/benchmark_gold_control/20261130T221838-039c3096",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T221924-6e251415",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T221957-18d1c736",
+    "reused_preparation": {
+      "source": "results/partial_v1_15b/development20/tasks/pydicom__pydicom-1033/prepared.json",
+      "source_sha256": "76fb269c61de2a65ae997303c25fe30d1d965a729a77d95cd4e3730f58e158ad",
+      "review_run": "results/benchmark_preparation_reuse/20261201T193835-60303bab",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261201T202251-e9eaf9d8"
+}

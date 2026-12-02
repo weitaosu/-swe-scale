@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pvlib__pvlib-python-807",
+  "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json"
+}

@@ -1,0 +1,323 @@
+{
+  "pvlib__pvlib-python-807": {
+    "base_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-807:latest",
+    "base_digest": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-807@sha256:28abd49543ca62244c1f0b261f36892cd4024a042f3533b887ca351b24a032d3",
+    "image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+    "reason": "Published image NumPy 2 removes np.Inf used by historical pvlib; gold control failed during collection. Only dependency pinned to 1.26.4.",
+    "status": "gold_and_blank_controls_passed",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/docker_dependency_repair/20261019T181446-9c876ce8",
+    "controls": {
+      "gold": "results/grade/20261019T181521-a8031f30/grade_validation.json",
+      "blank": "results/grade/20261019T181622-8eff9329/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this is denominator/empty handling, not an executed test-negative control."
+    },
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "runtime_registration": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cached_runtime_registration/20261019T221539-44342ea3"
+  },
+  "pvlib__pvlib-python-1048": {
+    "base_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1048:latest",
+    "base_image_id": "sha256:d9300f78d85eb13fd513e3b57d7415617676d88115102f6c47d0c5334b799e4f",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1048@sha256:2d04416896918cc14b720c787f364f8a9f59aba9bc2b0744bad56384d45ef3a0"
+    ],
+    "parent_image": "cs6158/runtime:oh_v0.13.1_jcoza2ihuc7turjp_y766p9z6jyxsud5c",
+    "parent_image_id": "sha256:d5da77db54d69150ff2945108c98d09106099e10a2996764de165f4ddab7c84f",
+    "image": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+    "image_id": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa",
+    "reason": "Historical task cannot collect under NumPy 2; only testbed NumPy is pinned to 1.26.4",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/grade/20261019T220416-957bc845",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261019T221216-425c93ad",
+    "runtime_image": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261019T221223-4c466ee4/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261019T221305-ed69c803/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    },
+    "runtime_image_id": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa"
+  },
+  "pydicom__pydicom-1048": {
+    "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1048:latest",
+    "base_image_id": "sha256:7cae775ef985244758b05f49ef491cedd3be5e1febe0a90053c0856850bd3920",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1048@sha256:927f68ae738299106c329fb7d41f4dfae89f65093a890f467f871319b75cc61f"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1048:latest",
+    "parent_image_id": "sha256:7cae775ef985244758b05f49ef491cedd3be5e1febe0a90053c0856850bd3920",
+    "image": "cs6158/pydicom__pydicom-1048-pytest-7.4.4",
+    "image_id": "sha256:11bd32e87d634d94419f888c1b5111204843073377576a627f074b9445cdd764",
+    "dependency_pins": {
+      "pytest": "7.4.4"
+    },
+    "versions_before": {
+      "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+      "packages": {
+        "pytest": "8.3.5",
+        "numpy": "1.24.3"
+      }
+    },
+    "versions_after": {
+      "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+      "packages": {
+        "pytest": "7.4.4",
+        "numpy": "1.24.3"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: pytest==7.4.4",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261129T231519-4fb6fd68",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261129T231624-7466b04d",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261129T231630-373a31da/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261129T231712-159e2117/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pvlib__pvlib-python-1782": {
+    "base_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1782:latest",
+    "base_image_id": "sha256:718b47e6da5e202bcea195ee51bec02aee90e91332e1e8ea3c8642123b11669f",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1782@sha256:e9e7cead60268eb8f4674096182754411fb0c22c2b03a710b6be5ce43ebb47c0"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1782:latest",
+    "parent_image_id": "sha256:718b47e6da5e202bcea195ee51bec02aee90e91332e1e8ea3c8642123b11669f",
+    "image": "cs6158/pvlib__pvlib-python-1782-numpy-1.26.4",
+    "image_id": "sha256:0a672c16fd041815e8ea68efce8143195307e7ec42d448cd54782389af1c89ac",
+    "dependency_pins": {
+      "numpy": "1.26.4"
+    },
+    "versions_before": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "8.3.5",
+        "numpy": "2.0.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "8.3.5",
+        "numpy": "1.26.4"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: numpy==1.26.4",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T221535-d8d2e007",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224304-266eade1",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T224312-d1530663/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T224405-2e203f64/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pvlib__pvlib-python-1739": {
+    "base_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739:latest",
+    "base_image_id": "sha256:f8ed1fddc332726418d1e202be4f51d82e4173a2a143c3e660fa932aa3f8ab8f",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739@sha256:029f2b53eb193117647b1de84c3b2bc91c7c1df5c29f97912f028cf27e24ef85"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739:latest",
+    "parent_image_id": "sha256:f8ed1fddc332726418d1e202be4f51d82e4173a2a143c3e660fa932aa3f8ab8f",
+    "image": "cs6158/pvlib__pvlib-python-1739-numpy-1.26.4",
+    "image_id": "sha256:8e933d8f46458fc73414820325acd5a2c2f4261af3b3593b88ce7274a7a662ea",
+    "dependency_pins": {
+      "numpy": "1.26.4"
+    },
+    "versions_before": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "8.3.5",
+        "numpy": "2.0.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "8.3.5",
+        "numpy": "1.26.4"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: numpy==1.26.4",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T221637-d4b709a1",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224912-0be4aba5",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T224921-4dfbb961/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225010-7a090dc2/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pydicom__pydicom-811": {
+    "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest",
+    "base_image_id": "sha256:23a46688c67c7d17b3d7a92baa45ff07e17e38faa9514a53f0d02133ee37ca6a",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811@sha256:10e97bac77aaacc9a24cd094d9cd59315396e207f11b6a599152ef878c2ca37d"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest",
+    "parent_image_id": "sha256:23a46688c67c7d17b3d7a92baa45ff07e17e38faa9514a53f0d02133ee37ca6a",
+    "image": "cs6158/pydicom__pydicom-811-utf8",
+    "image_id": "sha256:54ab7416d9b52b2f348ac15b735b42a6f40d7b2437a35d5852dc766f8df1a684",
+    "dependency_pins": {},
+    "versions_before": {
+      "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+      "filesystem_encoding": "ascii",
+      "packages": {
+        "pytest": "7.0.1",
+        "numpy": "1.19.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.0.1",
+        "numpy": "1.19.2"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: ",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T221741-228340f1",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225559-0fb2a466/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225653-426a62bd/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pyvista__pyvista-4417": {
+    "base_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+    "base_image_id": "sha256:1d78eff1b8b9bf3e909fbe36005826d8ae5f62f273a27e41da546acc5a78c423",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417@sha256:4dffd322cbc377cea8da3b7bb13d377fa1353dea6d636a4e27bbbd9904623e36"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+    "parent_image_id": "sha256:1d78eff1b8b9bf3e909fbe36005826d8ae5f62f273a27e41da546acc5a78c423",
+    "image": "cs6158/pyvista__pyvista-4417-vtk-9.2.6",
+    "image_id": "sha256:15164e319c9b0e2fcf36aab2edb24be98d7b49a2c4eb1567faa553edc5e93daa",
+    "dependency_pins": {
+      "vtk": "9.2.6"
+    },
+    "versions_before": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.4.4",
+        "numpy": "1.25.2",
+        "vtk": "9.4.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.4.4",
+        "numpy": "1.25.2",
+        "vtk": "9.2.6"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: vtk==9.2.6",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T223912-6e0b5bb6",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T230728-2914d28b",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230738-0e610942/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pyvista__pyvista-4406": {
+    "base_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406:latest",
+    "base_image_id": "sha256:49b508bbb22ae3374b783bf3848b9216ff0dbcdfd337de521217ad283db70654",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406@sha256:addf2d3b8d3a8561b7f5fc157ed84be9b064bf0e7a1e53e3f3688fbe77e3ca3f"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406:latest",
+    "parent_image_id": "sha256:49b508bbb22ae3374b783bf3848b9216ff0dbcdfd337de521217ad283db70654",
+    "image": "cs6158/pyvista__pyvista-4406-vtk-9.2.6",
+    "image_id": "sha256:e8baad17ae7e7fbac8298a22e6fa0f1c7481660fa929da1d2c6dc05760f8c74d",
+    "dependency_pins": {
+      "vtk": "9.2.6"
+    },
+    "versions_before": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.4.4",
+        "numpy": "1.25.2",
+        "vtk": "9.4.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.4.4",
+        "numpy": "1.25.2",
+        "vtk": "9.2.6"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: vtk==9.2.6",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T224018-957ca0c2",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T231409-97d2c76b",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T231419-1fe7800f/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T231504-bcd56b01/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  },
+  "pyvista__pyvista-4329": {
+    "base_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4329:latest",
+    "base_image_id": "sha256:349efa79feff1c70a33bad5babc3c7163749ddd2aef9688567b0d3e944f35ea3",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4329@sha256:424ecdb4949d49836f004ccccfaf59c2207d0bdd87d8151ecfa92ba3eaf91eb3"
+    ],
+    "parent_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4329:latest",
+    "parent_image_id": "sha256:349efa79feff1c70a33bad5babc3c7163749ddd2aef9688567b0d3e944f35ea3",
+    "image": "cs6158/pyvista__pyvista-4329-vtk-9.2.6",
+    "image_id": "sha256:40f3eaa2530a8c46deeee1a2e901a71b3116d791b569b47a669f833c27b152a4",
+    "dependency_pins": {
+      "vtk": "9.2.6"
+    },
+    "versions_before": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.3.2",
+        "numpy": "1.24.4",
+        "vtk": "9.4.2"
+      }
+    },
+    "versions_after": {
+      "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+      "filesystem_encoding": "utf-8",
+      "packages": {
+        "pytest": "7.3.2",
+        "numpy": "1.24.4",
+        "vtk": "9.2.6"
+      }
+    },
+    "reason": "Historical task dependency compatibility; testbed pins: vtk==9.2.6",
+    "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+    "status": "gold_and_blank_controls_passed",
+    "failed_control": "results/benchmark_gold_control/20261130T224146-575f6d03",
+    "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T232001-8113563a",
+    "controls": {
+      "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T232011-ca79ffb5/grade_validation.json",
+      "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T232108-b6635098/grade_validation.json",
+      "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "run_id": "20261130T220446-be738e21",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T22:04:46.095445+00:00",
+  "status": "passed",
+  "config": {
+    "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-807/prepared.json",
+    "extra": null,
+    "episode": null
+  },
+  "config_sha256": "c7191a735202e04c32fcc66314076bb2a38705218ae547badd918754e8f350df",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/partial_control.py",
+    "--prepared",
+    "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-807/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 109469,
+  "parent_pid": 109462,
+  "condition_id": null,
+  "source_snapshot_sha256": "ebcd05ef250c04e58f98409646c58763a5dc2e319d317e3ba5fe63ebe36a8e17",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:05:08.093994+00:00",
+  "elapsed_seconds": 20.671672317999764
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "20261130T223828-8c3d1d3f",
+  "stage": "cloud_benchmark_prepare",
+  "started_at": "2026-11-30T22:38:28.184709+00:00",
+  "status": "failed",
+  "config": {
+    "command": "prepare",
+    "suite": "development20",
+    "state": "results/partial_v1_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "pyvista__pyvista-4417",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "1bd1e4b27449d18aa991d5423b19f0368d28bb9356bf48c8c403d004bd5cc609",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pyvista__pyvista-4417"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 158373,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "fd7fc3a19549762f6418a983951fdd6eceab3c70c0e9ffecb0e46994f0cc4ce1",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:39:51.706753+00:00",
+  "elapsed_seconds": 82.55997710500014,
+  "error": {
+    "type": "ValueError",
+    "message": "Gold reference control did not resolve the selected task; inspect /mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_gold_control/20261130T223912-6e0b5bb6/grader_failure.json"
+  }
+}

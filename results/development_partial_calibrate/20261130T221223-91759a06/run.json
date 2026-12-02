@@ -1,0 +1,31 @@
+{
+  "run_id": "20261130T221223-91759a06",
+  "stage": "development_partial_calibrate",
+  "started_at": "2026-11-30T22:12:23.882251+00:00",
+  "status": "passed",
+  "config": {
+    "command": "calibrate",
+    "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json",
+    "baseline": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  "config_sha256": "733bdd04bc48a5faf478404ce12a0a28c5c0f0af36a9aa05d056e5e70a9634f9",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/partial_report.py",
+    "calibrate",
+    "--prepared",
+    "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json",
+    "--baseline",
+    "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 118769,
+  "parent_pid": 118462,
+  "condition_id": null,
+  "source_snapshot_sha256": "2f8ed81596d8b5fc7edff3c8e91e250fd2de37ebdcb96d1dcbf39ff8310e7061",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:12:25.529014+00:00",
+  "elapsed_seconds": 0.1756874560014694
+}

@@ -1,0 +1,32 @@
+{
+  "run_id": "20261130T220316-854c6abf",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T22:03:16.410472+00:00",
+  "status": "failed",
+  "config": {
+    "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json",
+    "extra": null,
+    "episode": null
+  },
+  "config_sha256": "321906a25b2e690b726345149e2d4fc73610076cd4c8b79fe61663b3ad6d52cf",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/partial_control.py",
+    "--prepared",
+    "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 108730,
+  "parent_pid": 108724,
+  "condition_id": null,
+  "source_snapshot_sha256": "93bc4023b984541644d01a67d103ed5314c7b1b174fa80748d6904b7d785c8b8",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:03:18.364320+00:00",
+  "elapsed_seconds": 0.013145588996849256,
+  "error": {
+    "type": "TypeError",
+    "message": "'DockerClient' object does not support the context manager protocol"
+  }
+}

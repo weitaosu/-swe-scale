@@ -1,0 +1,50 @@
+{
+  "instance_id": "pylint-dev__astroid-1741",
+  "image": "sha256:f468bd3ab5e29d52c604f7becd51f6e598346e4bc49714a59d052ea9090e07ee",
+  "kind": "untouched",
+  "statuses": {
+    "tests/unittest_protocols.py": "ERROR"
+  },
+  "log": "results/partial_control/20261130T220516-388fc89c/logs/evaluation/20261130T220516-388fc89c/untouched/pylint-dev__astroid-1741/test_output.txt",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call",
+          "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes",
+          "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference",
+          "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node",
+          "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents",
+          "tests/unittest_protocols.py::test_named_expr_inference"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pylint-dev__astroid-1741/prepared.json"
+}

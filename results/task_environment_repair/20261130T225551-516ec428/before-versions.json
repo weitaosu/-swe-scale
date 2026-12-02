@@ -1,0 +1,8 @@
+{
+  "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+  "filesystem_encoding": "ascii",
+  "packages": {
+    "pytest": "7.0.1",
+    "numpy": "1.19.2"
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "source": "results/development20_run_analysis/20261202T051103-d6fd1aa5",
+  "verified_sha256": {
+    "episodes.csv": "1f9f2df9b3311c44fd37fa3a06e2ecfd62c6f26271a89129cdfa2abd344b6b68",
+    "analysis.md": "3c9827923bd2169117440220989155115c5767aca316705d55a979f3f631d048",
+    "summary.json": "d85256ee0a66a2c73c96eab678fd6f3882f2711c1f5fd13c8aa5eaa1282ef1b9",
+    "rejected_creates.json": "6bc6e43d8c814de7e9992b91c283a97d339b78d390e1b1bb2b6bfc286c9aad90"
+  },
+  "agent_config": {
+    "scaffold": "SWE-Gym/OpenHands",
+    "agent": "CodeActAgent",
+    "max_steps": 30,
+    "max_context_tokens": 8192,
+    "context_policy": "history-window-v2",
+    "api_attempts": 1,
+    "max_new_tokens": 2048,
+    "max_generated_tokens_per_task": 32768,
+    "task_timeout_seconds": 1800,
+    "temperature": 0,
+    "workers": 1,
+    "use_hint_text": false,
+    "nonfncall_mode_add_in_context_learning_example": false,
+    "use_microagents": false,
+    "base_url": "http://127.0.0.1:8615/v1",
+    "smoke_max_steps": 5,
+    "smoke_task_timeout_seconds": 300
+  },
+  "conditions": {
+    "1.5B base": {
+      "episodes": 20,
+      "patches": 0,
+      "source_edits": 0,
+      "reference_overlap": 0,
+      "resolved": 0,
+      "tasks": 20,
+      "tasks_with_source_edits": 0,
+      "stages": {
+        "empty": 20
+      },
+      "stages_by_stop": {
+        "loop": {
+          "empty": 20
+        }
+      },
+      "root_viewed": 19,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 1,
+      "checks_before": 0,
+      "checks_after": 0,
+      "checks_both_sides": 0,
+      "same_command_both_sides": 0,
+      "same_command_nonzero_to_zero": 0,
+      "zero_after": 0,
+      "model_calls": 121,
+      "seconds": 1634.5921436070023,
+      "tokens": 16274,
+      "median_tokens": 318.5,
+      "max_tokens": 2395,
+      "tokens_without_submitted_source": 16274,
+      "verified_task_budget_stops": 0
+    },
+    "1.5B adapter": {
+      "episodes": 20,
+      "patches": 6,
+      "source_edits": 5,
+      "reference_overlap": 3,
+      "resolved": 0,
+      "tasks": 20,
+      "tasks_with_source_edits": 5,
+      "stages": {
+        "source; unresolved": 5,
+        "empty": 14,
+        "other files only": 1
+      },
+      "stages_by_stop": {
+        "turn limit": {
+          "source; unresolved": 1,
+          "empty": 4,
+          "other files only": 1
+        },
+        "loop": {
+          "empty": 10,
+          "source; unresolved": 3
+        },
+        "no agent error": {
+          "source; unresolved": 1
+        }
+      },
+      "root_viewed": 19,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 6,
+      "checks_before": 3,
+      "checks_after": 5,
+      "checks_both_sides": 3,
+      "same_command_both_sides": 2,
+      "same_command_nonzero_to_zero": 0,
+      "zero_after": 2,
+      "model_calls": 420,
+      "seconds": 3680.3663381270017,
+      "tokens": 43438,
+      "median_tokens": 2069.5,
+      "max_tokens": 4815,
+      "tokens_without_submitted_source": 29876,
+      "verified_task_budget_stops": 0
+    },
+    "3B base": {
+      "episodes": 20,
+      "patches": 0,
+      "source_edits": 0,
+      "reference_overlap": 0,
+      "resolved": 0,
+      "tasks": 20,
+      "tasks_with_source_edits": 0,
+      "stages": {
+        "empty": 20
+      },
+      "stages_by_stop": {
+        "loop": {
+          "empty": 19
+        },
+        "turn limit": {
+          "empty": 1
+        }
+      },
+      "root_viewed": 20,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 1,
+      "checks_before": 0,
+      "checks_after": 0,
+      "checks_both_sides": 0,
+      "same_command_both_sides": 0,
+      "same_command_nonzero_to_zero": 0,
+      "zero_after": 0,
+      "model_calls": 149,
+      "seconds": 2871.8928763429976,
+      "tokens": 47565,
+      "median_tokens": 1008.0,
+      "max_tokens": 14706,
+      "tokens_without_submitted_source": 47565,
+      "verified_task_budget_stops": 0
+    },
+    "3B adapter": {
+      "episodes": 20,
+      "patches": 10,
+      "source_edits": 5,
+      "reference_overlap": 3,
+      "resolved": 1,
+      "tasks": 20,
+      "tasks_with_source_edits": 5,
+      "stages": {
+        "source; unresolved": 4,
+        "empty": 10,
+        "other files only": 5,
+        "source; resolved": 1
+      },
+      "stages_by_stop": {
+        "no agent error": {
+          "source; unresolved": 1,
+          "source; resolved": 1
+        },
+        "loop": {
+          "empty": 8,
+          "source; unresolved": 3,
+          "other files only": 2
+        },
+        "turn limit": {
+          "other files only": 3,
+          "empty": 2
+        }
+      },
+      "root_viewed": 20,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 8,
+      "checks_before": 2,
+      "checks_after": 3,
+      "checks_both_sides": 1,
+      "same_command_both_sides": 1,
+      "same_command_nonzero_to_zero": 0,
+      "zero_after": 2,
+      "model_calls": 354,
+      "seconds": 4527.448092683997,
+      "tokens": 50294,
+      "median_tokens": 2119.0,
+      "max_tokens": 5322,
+      "tokens_without_submitted_source": 35734,
+      "verified_task_budget_stops": 0
+    },
+    "7B base": {
+      "episodes": 20,
+      "patches": 0,
+      "source_edits": 0,
+      "reference_overlap": 0,
+      "resolved": 0,
+      "tasks": 20,
+      "tasks_with_source_edits": 0,
+      "stages": {
+        "empty": 20
+      },
+      "stages_by_stop": {
+        "loop": {
+          "empty": 19
+        },
+        "turn limit": {
+          "empty": 1
+        }
+      },
+      "root_viewed": 20,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 1,
+      "checks_before": 0,
+      "checks_after": 0,
+      "checks_both_sides": 0,
+      "same_command_both_sides": 0,
+      "same_command_nonzero_to_zero": 0,
+      "zero_after": 0,
+      "model_calls": 206,
+      "seconds": 2112.6659002450106,
+      "tokens": 29391,
+      "median_tokens": 1319.5,
+      "max_tokens": 2711,
+      "tokens_without_submitted_source": 29391,
+      "verified_task_budget_stops": 0
+    },
+    "7B adapter": {
+      "episodes": 20,
+      "patches": 13,
+      "source_edits": 11,
+      "reference_overlap": 8,
+      "resolved": 1,
+      "tasks": 20,
+      "tasks_with_source_edits": 11,
+      "stages": {
+        "source; unresolved": 10,
+        "empty": 7,
+        "other files only": 2,
+        "source; resolved": 1
+      },
+      "stages_by_stop": {
+        "loop": {
+          "source; unresolved": 7,
+          "empty": 5,
+          "other files only": 2,
+          "source; resolved": 1
+        },
+        "no agent error": {
+          "source; unresolved": 2
+        },
+        "turn limit": {
+          "source; unresolved": 1,
+          "empty": 2
+        }
+      },
+      "root_viewed": 20,
+      "eligible_for_ref_view": 19,
+      "ref_view_before_same_file_edit": 11,
+      "checks_before": 4,
+      "checks_after": 7,
+      "checks_both_sides": 1,
+      "same_command_both_sides": 1,
+      "same_command_nonzero_to_zero": 1,
+      "zero_after": 4,
+      "model_calls": 386,
+      "seconds": 4217.733314818004,
+      "tokens": 52398,
+      "median_tokens": 2417.5,
+      "max_tokens": 5650,
+      "tokens_without_submitted_source": 21901,
+      "verified_task_budget_stops": 0
+    }
+  },
+  "all": {
+    "episodes": 120,
+    "patches": 29,
+    "source_edits": 21,
+    "reference_overlap": 14,
+    "resolved": 2,
+    "tasks": 20,
+    "tasks_with_source_edits": 13,
+    "stages": {
+      "empty": 91,
+      "source; unresolved": 19,
+      "other files only": 8,
+      "source; resolved": 2
+    },
+    "stages_by_stop": {
+      "loop": {
+        "empty": 81,
+        "source; unresolved": 13,
+        "other files only": 4,
+        "source; resolved": 1
+      },
+      "turn limit": {
+        "source; unresolved": 2,
+        "empty": 10,
+        "other files only": 4
+      },
+      "no agent error": {
+        "source; unresolved": 4,
+        "source; resolved": 1
+      }
+    },
+    "root_viewed": 118,
+    "eligible_for_ref_view": 114,
+    "ref_view_before_same_file_edit": 28,
+    "checks_before": 9,
+    "checks_after": 15,
+    "checks_both_sides": 5,
+    "same_command_both_sides": 4,
+    "same_command_nonzero_to_zero": 1,
+    "zero_after": 8,
+    "model_calls": 1636,
+    "seconds": 19044.698665824013,
+    "tokens": 239360,
+    "median_tokens": 1744.5,
+    "max_tokens": 14706,
+    "tokens_without_submitted_source": 180741,
+    "verified_task_budget_stops": 0
+  },
+  "all_adapters": {
+    "episodes": 60,
+    "patches": 29,
+    "source_edits": 21,
+    "reference_overlap": 14,
+    "resolved": 2,
+    "tasks": 20,
+    "tasks_with_source_edits": 13,
+    "stages": {
+      "source; unresolved": 19,
+      "empty": 31,
+      "other files only": 8,
+      "source; resolved": 2
+    },
+    "stages_by_stop": {
+      "turn limit": {
+        "source; unresolved": 2,
+        "empty": 8,
+        "other files only": 4
+      },
+      "loop": {
+        "empty": 23,
+        "source; unresolved": 13,
+        "other files only": 4,
+        "source; resolved": 1
+      },
+      "no agent error": {
+        "source; unresolved": 4,
+        "source; resolved": 1
+      }
+    },
+    "root_viewed": 59,
+    "eligible_for_ref_view": 57,
+    "ref_view_before_same_file_edit": 25,
+    "checks_before": 9,
+    "checks_after": 15,
+    "checks_both_sides": 5,
+    "same_command_both_sides": 4,
+    "same_command_nonzero_to_zero": 1,
+    "zero_after": 8,
+    "model_calls": 1160,
+    "seconds": 12425.547745629003,
+    "tokens": 146130,
+    "median_tokens": 2119.0,
+    "max_tokens": 5650,
+    "tokens_without_submitted_source": 87511,
+    "verified_task_budget_stops": 0
+  },
+  "distinct_issues_across_adapters": {
+    "nonempty": [
+      "marshmallow-code__marshmallow-1359",
+      "pvlib__pvlib-python-1048",
+      "pvlib__pvlib-python-1739",
+      "pvlib__pvlib-python-1782",
+      "pvlib__pvlib-python-807",
+      "pydicom__pydicom-1033",
+      "pydicom__pydicom-1048",
+      "pydicom__pydicom-811",
+      "pydicom__pydicom-938",
+      "pylint-dev__astroid-1741",
+      "pylint-dev__astroid-1903",
+      "pylint-dev__astroid-983",
+      "pyvista__pyvista-4329",
+      "pyvista__pyvista-4406",
+      "pyvista__pyvista-4417",
+      "sqlfluff__sqlfluff-2625",
+      "sqlfluff__sqlfluff-2907",
+      "sqlfluff__sqlfluff-4151"
+    ],
+    "source": [
+      "marshmallow-code__marshmallow-1359",
+      "pvlib__pvlib-python-1048",
+      "pvlib__pvlib-python-1739",
+      "pvlib__pvlib-python-1782",
+      "pvlib__pvlib-python-807",
+      "pydicom__pydicom-1048",
+      "pydicom__pydicom-811",
+      "pylint-dev__astroid-1741",
+      "pylint-dev__astroid-1903",
+      "pylint-dev__astroid-983",
+      "pyvista__pyvista-4406",
+      "pyvista__pyvista-4417",
+      "sqlfluff__sqlfluff-2907"
+    ],
+    "reference_overlap": [
+      "marshmallow-code__marshmallow-1359",
+      "pvlib__pvlib-python-1739",
+      "pvlib__pvlib-python-1782",
+      "pvlib__pvlib-python-807",
+      "pydicom__pydicom-1048",
+      "pydicom__pydicom-811",
+      "pylint-dev__astroid-1741",
+      "pylint-dev__astroid-1903",
+      "sqlfluff__sqlfluff-2907"
+    ],
+    "resolved": [
+      "pydicom__pydicom-811",
+      "pylint-dev__astroid-1903"
+    ]
+  },
+  "paired_3B_7B_adapters": {
+    "nonempty": {
+      "3B_only": [
+        "pydicom__pydicom-1033",
+        "pyvista__pyvista-4406",
+        "sqlfluff__sqlfluff-4151"
+      ],
+      "7B_only": [
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pydicom__pydicom-1048",
+        "pylint-dev__astroid-1903",
+        "pyvista__pyvista-4417"
+      ],
+      "both": [
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-811",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-983",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-2907"
+      ],
+      "neither": [
+        "marshmallow-code__marshmallow-1229",
+        "pvlib__pvlib-python-1048",
+        "pyvista__pyvista-4329",
+        "sqlfluff__sqlfluff-4997"
+      ]
+    },
+    "source": {
+      "3B_only": [
+        "pyvista__pyvista-4406"
+      ],
+      "7B_only": [
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pydicom__pydicom-1048",
+        "pylint-dev__astroid-1903",
+        "pyvista__pyvista-4417",
+        "sqlfluff__sqlfluff-2907"
+      ],
+      "both": [
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-811",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-983"
+      ],
+      "neither": [
+        "marshmallow-code__marshmallow-1229",
+        "pvlib__pvlib-python-1048",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-938",
+        "pyvista__pyvista-4329",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-4151",
+        "sqlfluff__sqlfluff-4997"
+      ]
+    },
+    "reference_overlap": {
+      "3B_only": [
+        "pvlib__pvlib-python-807"
+      ],
+      "7B_only": [
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pydicom__pydicom-1048",
+        "pylint-dev__astroid-1903",
+        "sqlfluff__sqlfluff-2907"
+      ],
+      "both": [
+        "pydicom__pydicom-811",
+        "pylint-dev__astroid-1741"
+      ],
+      "neither": [
+        "marshmallow-code__marshmallow-1229",
+        "pvlib__pvlib-python-1048",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-983",
+        "pyvista__pyvista-4329",
+        "pyvista__pyvista-4406",
+        "pyvista__pyvista-4417",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-4151",
+        "sqlfluff__sqlfluff-4997"
+      ]
+    },
+    "resolved": {
+      "3B_only": [
+        "pydicom__pydicom-811"
+      ],
+      "7B_only": [
+        "pylint-dev__astroid-1903"
+      ],
+      "both": [],
+      "neither": [
+        "marshmallow-code__marshmallow-1229",
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1048",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-1048",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-983",
+        "pyvista__pyvista-4329",
+        "pyvista__pyvista-4406",
+        "pyvista__pyvista-4417",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-2907",
+        "sqlfluff__sqlfluff-4151",
+        "sqlfluff__sqlfluff-4997"
+      ]
+    }
+  },
+  "adapters_by_repo": {
+    "marshmallow-code/marshmallow": {
+      "episodes": 6,
+      "patches": 1,
+      "source_edits": 1,
+      "reference_overlap": 1,
+      "resolved": 0,
+      "tasks": 2,
+      "tasks_with_source_edits": 1
+    },
+    "pvlib/pvlib-python": {
+      "episodes": 12,
+      "patches": 8,
+      "source_edits": 8,
+      "reference_overlap": 5,
+      "resolved": 0,
+      "tasks": 4,
+      "tasks_with_source_edits": 4
+    },
+    "pydicom/pydicom": {
+      "episodes": 12,
+      "patches": 6,
+      "source_edits": 3,
+      "reference_overlap": 3,
+      "resolved": 1,
+      "tasks": 4,
+      "tasks_with_source_edits": 2
+    },
+    "pylint-dev/astroid": {
+      "episodes": 9,
+      "patches": 6,
+      "source_edits": 6,
+      "reference_overlap": 4,
+      "resolved": 1,
+      "tasks": 3,
+      "tasks_with_source_edits": 3
+    },
+    "pyvista/pyvista": {
+      "episodes": 9,
+      "patches": 3,
+      "source_edits": 2,
+      "reference_overlap": 0,
+      "resolved": 0,
+      "tasks": 3,
+      "tasks_with_source_edits": 2
+    },
+    "sqlfluff/sqlfluff": {
+      "episodes": 12,
+      "patches": 5,
+      "source_edits": 1,
+      "reference_overlap": 1,
+      "resolved": 0,
+      "tasks": 4,
+      "tasks_with_source_edits": 1
+    }
+  },
+  "by_target_families": {
+    "one": {
+      "episodes": 42,
+      "patches": 10,
+      "source_edits": 8,
+      "reference_overlap": 6,
+      "resolved": 2,
+      "tasks": 7,
+      "tasks_with_source_edits": 6
+    },
+    "multiple": {
+      "episodes": 78,
+      "patches": 19,
+      "source_edits": 13,
+      "reference_overlap": 8,
+      "resolved": 0,
+      "tasks": 13,
+      "tasks_with_source_edits": 7
+    }
+  }
+}

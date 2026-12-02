@@ -1,0 +1,47 @@
+diff --git a/pyvista/plotting/plotting.py b/pyvista/plotting/plotting.py
+index 509ae5cf..193074b5 100644
+--- a/pyvista/plotting/plotting.py
++++ b/pyvista/plotting/plotting.py
+@@ -3223,21 +3223,28 @@ class BasePlotter(PickingHelper, WidgetHelper):
+             else:
+                 mesh = mesh.cast_to_polydata(deep=False)
+         elif isinstance(mesh, pyvista.MultiBlock):
+-            if algo is not None:
+-                raise TypeError(
+-                    'Algorithms with `MultiBlock` output type are not supported by `add_mesh` at this time.'
++            actors = []
++            for block in mesh:
++                if algo is not None:
++                    algo = pointset_to_polydata_algorithm(algo)
++                    mesh_block, algo = algorithm_to_mesh_handler(algo)
++                else:
++                    mesh_block = block.cast_to_polydata(deep=False)
++
++                actor, _ = self.add_mesh(
++                    mesh_block,
++                    color=color,
++                    style=style,
++                    scalars=scalars,
++                    clim=clim,
++                    show_edges=show_edges,
++                    edge_color=edge_color,
++                    point_size=point_size,
++                    line_width=line_width,
++                    opacity=opacity,
+                 )
+-            actor, _ = self.add_composite(
+-                mesh,
+-                color=color,
+-                style=style,
+-                scalars=scalars,
+-                clim=clim,
+-                show_edges=show_edges,
+-                edge_color=edge_color,
+-                point_size=point_size,
+-                line_width=line_width,
+-                opacity=opacity,
++                actors.append(actor)
++            return actors
+                 flip_scalars=flip_scalars,
+                 lighting=lighting,
+                 n_colors=n_colors,

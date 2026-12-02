@@ -1,0 +1,29 @@
+{
+  "run_id": "20261130T235807-e8108af8",
+  "stage": "development_partial_calibrate",
+  "started_at": "2026-11-30T23:58:07.095598+00:00",
+  "status": "passed",
+  "config": {
+    "command": "calibrate",
+    "prepared": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-2625/prepared.json",
+    "baseline": null
+  },
+  "config_sha256": "67ad7bc4e4ad7a8888c00fa0dd0d7e734fc53fb8b814d38a34df7004f42a6c5d",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py",
+    "calibrate",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-2625/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 263457,
+  "parent_pid": 259395,
+  "condition_id": null,
+  "source_snapshot_sha256": "625dbef038f1d75dd0a67cb6aa24845c7df320e7cb0df73ae3418d13bc122e32",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:58:41.821744+00:00",
+  "elapsed_seconds": 33.68576425900028
+}

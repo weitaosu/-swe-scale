@@ -1,0 +1,2 @@
+{"time": "2026-12-01T19:33:52.331641+00:00", "event": "run_started", "config": {"scope": "two incident tasks; saved guided 1.5B pairs"}}
+{"time": "2026-12-01T19:33:52.657588+00:00", "event": "run_finished", "status": "passed", "error": null}

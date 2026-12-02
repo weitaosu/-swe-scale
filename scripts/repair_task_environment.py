@@ -29,22 +29,24 @@ def ensure_parent_image(run,client,original,previous,guard):
         require_image_identity(image.id,previous['base_image_id'],
                                'Original task image changed; repair preserved')
     return image
-def dependency_pins(numpy_version=None,pytest_version=None):
+def dependency_pins(numpy_version=None,pytest_version=None,vtk_version=None):
     pins={}
-    for name,version in [('numpy',numpy_version),('pytest',pytest_version)]:
+    for name,version in [('numpy',numpy_version),('pytest',pytest_version),('vtk',vtk_version)]:
         if version is not None:
             if not re.fullmatch(r'[0-9]+(?:[.][0-9]+)+',version):
                 raise ValueError('Expected exact '+name+' version')
             pins[name]=version
-    if not pins: raise ValueError('Select --numpy-version or --pytest-version')
+    if not pins: raise ValueError('Select --numpy-version, --pytest-version or --vtk-version')
     return pins
 
 
-def probe_versions(client,image_id,run,label):
+def probe_versions(client,image_id,run,label,packages=('pytest','numpy')):
     """Use the working Docker API, without networking or host mounts."""
-    code=("import sys,json,importlib.metadata as m; "
-          "print(json.dumps({'python':sys.version,'packages':"
-          "{name:m.version(name) for name in ['pytest','numpy']}}))")
+    code=("import sys,json\ntry:\n from importlib.metadata import version\n"
+          "except ImportError:\n from pkg_resources import get_distribution\n"
+          " def version(name):return get_distribution(name).version\n"
+          "print(json.dumps({'python':sys.version,'filesystem_encoding':sys.getfilesystemencoding(),'packages':"
+          "{name:version(name) for name in "+repr(list(packages))+"}}))")
     container=client.containers.create(
         image_id,entrypoint=['/opt/miniconda3/envs/testbed/bin/python'],
         command=['-c',code],network_mode='none',user='0:0',
@@ -111,13 +113,21 @@ def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--instance-id',required=True)
     p.add_argument('--numpy-version');p.add_argument('--pytest-version')
+    p.add_argument('--vtk-version')
+    p.add_argument('--python-version',choices=['3.8'],help='Rebuild the pydicom-938 testbed for its reported Python 3.8 issue')
+    p.add_argument('--utf8-locale',action='store_true',help='Use C.UTF-8 for a proven filesystem encoding failure')
     p.add_argument('--runtime-parent');p.add_argument('--evidence',required=True)
     p.add_argument('--resume-repair',help='Reuse an image/control from the recorded duplicate-run-path failure')
-    a=p.parse_args(argv);pins=dependency_pins(a.numpy_version,a.pytest_version)
+    a=p.parse_args(argv)
+    versions=(a.numpy_version,a.pytest_version,a.vtk_version)
+    pins={} if (a.utf8_locale or a.python_version) and not any(versions) else dependency_pins(*versions)
+    if a.python_version and (a.instance_id!='pydicom__pydicom-938' or a.runtime_parent or a.resume_repair):
+        p.error('Python 3.8 repair applies only to the pydicom-938 instance image')
+    probe_packages=('pytest','numpy','vtk') if a.vtk_version else ('pytest','numpy')
     setup_environment()
     with Run('task_environment_repair',vars(a)) as run:
         import docker,yaml
-        if a.instance_id not in read_json('manifests/dev_tasks.json')['instance_ids']:
+        if a.instance_id not in read_json('manifests/development20_v1.json')['instance_ids']:
             raise ValueError('Task outside frozen development set')
         evidence=local_path(a.evidence)
         if not evidence.is_dir() or not list(evidence.rglob('test_output.txt')):
@@ -140,7 +150,7 @@ def main(argv=None):
                 raise ValueError('Repaired image identity changed; pending repair preserved')
             client=docker.from_env(timeout=120)
             try:
-                after=probe_versions(client,current['Id'],run,'resumed')
+                after=probe_versions(client,current['Id'],run,'resumed',probe_packages)
                 if any(after['packages'].get(name)!=version for name,version in pins.items()):
                     raise ValueError('Pending repair no longer has the requested dependency versions')
                 persist_images(run,client,[current['Id']],guard)
@@ -162,20 +172,31 @@ def main(argv=None):
             layers=source['RootFS']['Layers']
             if parent_info['RootFS']['Layers'][:len(layers)]!=layers:
                 raise ValueError('Runtime parent does not descend from the exact original task image')
-        suffix=''.join('-'+name+'-'+version for name,version in pins.items())
+        suffix=''.join('-'+name+'-'+version for name,version in pins.items())+('-utf8' if a.utf8_locale else '')
+        if a.python_version:suffix+='-python-'+a.python_version
         tag=('cs6158/runtime:repair-' if a.runtime_parent else 'cs6158/')+a.instance_id.lower()+suffix
         folder=run.path/'build';folder.mkdir()
         requirements=' '.join(name+'=='+version for name,version in pins.items())
         # Pin the inspected parent ID so a tag change cannot change the build input.
-        (folder/'Dockerfile').write_text('FROM '+parent_info['Id']+'\nRUN /opt/miniconda3/envs/testbed/bin/python -m pip install --no-cache-dir '+requirements+'\n')
+        layers=['FROM '+parent_info['Id']]
+        if a.python_version:
+            layers.extend(['RUN /opt/miniconda3/bin/conda install -n testbed -y python=3.8 numpy pip',
+                           'RUN cd /testbed && /opt/miniconda3/envs/testbed/bin/python -m pip install -e .'])
+        if a.utf8_locale:layers.append('ENV LANG=C.UTF-8 LC_ALL=C.UTF-8')
+        if pins:layers.append('RUN /opt/miniconda3/envs/testbed/bin/python -m pip install --no-cache-dir '+requirements)
+        (folder/'Dockerfile').write_text('\n'.join(layers)+'\n')
         client=docker.from_env(timeout=120)
         try:
-            before=probe_versions(client,parent_info['Id'],run,'before')
+            before=probe_versions(client,parent_info['Id'],run,'before',probe_packages)
             os.environ['DOCKER_BUILDKIT']='0'
             run.command(['docker','build','--tag',tag,str(folder)],guard=guard,timeout=600)
             record=run.command(['docker','image','inspect',tag],timeout=20)
             info=json.loads(Path(record['stdout_path']).read_text())[0]
-            after=probe_versions(client,info['Id'],run,'after')
+            after=probe_versions(client,info['Id'],run,'after',probe_packages)
+            if a.python_version and not after['python'].startswith(a.python_version+'.'):
+                raise ValueError('Repaired image did not retain the issue-specific interpreter')
+            if a.utf8_locale and after['filesystem_encoding'].lower()!='utf-8':
+                raise ValueError('Repaired image still cannot encode Unicode filenames')
             if any(after['packages'].get(name)!=version for name,version in pins.items()):
                 raise ValueError('Repaired task image did not retain the requested dependency versions')
             persist_images(run,client,[info['Id']],guard)

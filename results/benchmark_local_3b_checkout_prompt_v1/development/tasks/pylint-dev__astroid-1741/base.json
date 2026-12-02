@@ -1,0 +1,40 @@
+{
+  "instance_id": "pylint-dev__astroid-1741",
+  "condition": "base",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pylint-dev__astroid-1741",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-3B-Instruct-base",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261130T201345-def81160/predictions.jsonl",
+  "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+  "agent_run": "results/benchmark_agent/20261130T201345-def81160",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pylint-dev__astroid-1741",
+    "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_4hpktddk86yfqigp_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:f468bd3ab5e29d52c604f7becd51f6e598346e4bc49714a59d052ea9090e07ee",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741@sha256:e01dace5e8c41ea24b52ea06808bdababd773a2dbf8752e66aad60ec2e7c78b5"
+    ],
+    "gold_control": "results/benchmark_gold_control/20261130T183939-d271b918",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T184021-ca4a6811",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T184042-fd13834f",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/pylint-dev__astroid-1741/prepared.json",
+      "source_sha256": "647c6b726b9fb75b86f0c7ecf541fe9b24120b84f2201f564e48d87d0dafce63",
+      "review_run": "results/benchmark_preparation_reuse/20261130T194455-c6be422c",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T203044-265cc3c4"
+}

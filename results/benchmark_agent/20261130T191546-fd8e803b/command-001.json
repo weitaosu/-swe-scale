@@ -1,0 +1,23 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/openhands_entry.py",
+    "--tasks",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_agent/20261130T191546-fd8e803b/agent_tasks.jsonl",
+    "--output",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_agent/20261130T191546-fd8e803b/openhands",
+    "--run-id",
+    "20261130T191546-fd8e803b",
+    "--llm-config-file",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_agent/20261130T191546-fd8e803b/config.toml",
+    "--max-steps",
+    "30",
+    "--timeout",
+    "1800"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/vendor/SWE-Gym-OpenHands",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_agent/20261130T191546-fd8e803b/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_agent/20261130T191546-fd8e803b/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 1000.2932116899992
+}

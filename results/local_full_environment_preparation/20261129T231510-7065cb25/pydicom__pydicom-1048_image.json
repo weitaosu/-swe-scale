@@ -1,0 +1,7 @@
+{
+  "id": "sha256:7cae775ef985244758b05f49ef491cedd3be5e1febe0a90053c0856850bd3920",
+  "digests": [
+    "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1048@sha256:927f68ae738299106c329fb7d41f4dfae89f65093a890f467f871319b75cc61f"
+  ],
+  "dockerfile_sha256": "ee3d6e28d6dd7a09dbc415812cbd46fba7822d88626163d934d4c38c663ef7b3"
+}

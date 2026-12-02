@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_report.py",
+    "report",
+    "--tool-guide-v2"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T191439-a8b7ab48/command-007.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T191439-a8b7ab48/command-007.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 7.886723861000064
+}

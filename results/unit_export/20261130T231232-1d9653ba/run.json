@@ -1,0 +1,28 @@
+{
+  "run_id": "20261130T231232-1d9653ba",
+  "stage": "unit_export",
+  "started_at": "2026-11-30T23:12:32.721374+00:00",
+  "status": "passed",
+  "config": {},
+  "config_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/lib/python3.12/site-packages/pytest/__main__.py",
+    "-q",
+    "--capture=sys",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/pytest-20261130T230950-f0677c80"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 198903,
+  "parent_pid": 198844,
+  "condition_id": null,
+  "source_snapshot_sha256": "30afe499341d4f7cc2b5c81c2979d2c5ef3b4660e7a9a5a04f66526b42b5da19",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:12:34.202184+00:00",
+  "elapsed_seconds": 0.040799562997563044
+}

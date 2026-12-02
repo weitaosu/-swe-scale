@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pylint-dev__astroid-1741",
+  "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_4hpktddk86yfqigp_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json"
+}

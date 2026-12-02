@@ -1,0 +1,25 @@
+diff --git a/pvlib/singlediode.py b/pvlib/singlediode.py
+index a4a760f..5321737 100644
+--- a/pvlib/singlediode.py
++++ b/pvlib/singlediode.py
+@@ -647,6 +647,7 @@ def _prepare_newton_inputs(i_or_v_tup, args, v0, method_kwargs):
+ 
+ def _lambertw_v_from_i(current, photocurrent, saturation_current,
+                        resistance_series, resistance_shunt, nNsVth):
++\n    # Set negative v_oc to NaN\n    v_oc[v_oc < 0] = np.nan
+     # Record if inputs were all scalar
+     output_is_scalar = all(map(np.isscalar,
+                                (current, photocurrent, saturation_current,
+diff --git a/pvlib/tools.py b/pvlib/tools.py
+index fe1b79a..181824c 100644
+--- a/pvlib/tools.py
++++ b/pvlib/tools.py
+@@ -341,7 +341,7 @@ def _golden_sect_DataFrame(params, lower, upper, func, atol=1e-8):
+     --------
+     pvlib.singlediode._pwr_optfcn
+     """
+-    if np.any(upper - lower < 0.):
++    if np.any(upper - lower < 1e-10):
+         raise ValueError('upper >= lower is required')
+ 
+     phim1 = (np.sqrt(5) - 1) / 2

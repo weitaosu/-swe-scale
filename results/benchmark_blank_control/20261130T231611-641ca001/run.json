@@ -1,0 +1,34 @@
+{
+  "run_id": "20261130T231611-641ca001",
+  "stage": "benchmark_blank_control",
+  "started_at": "2026-11-30T23:16:11.796480+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pyvista__pyvista-4406",
+    "suite": "development20"
+  },
+  "config_sha256": "d625d367addcd5fa4c2a0c14ade39b4bf90bc2d071ea82a6a793396cc90b520d",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pyvista__pyvista-4406"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 207564,
+  "parent_pid": 195464,
+  "condition_id": null,
+  "source_snapshot_sha256": "001c17adfa90bdfc42f8429f3a665226fa3ea661f82eb98837c1580045ba2011",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:16:30.912710+00:00",
+  "elapsed_seconds": 17.957048820000637
+}

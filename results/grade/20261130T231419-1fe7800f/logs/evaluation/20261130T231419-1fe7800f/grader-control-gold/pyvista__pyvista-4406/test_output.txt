@@ -1,0 +1,453 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pyvista/core/filters/rectilinear_grid.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit ec9ff4315ea1047bef30fe18b7822f4393ab2f3f
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:38:03 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 461bb5ed5be8c9dda6e9ed765fab3224149d9c62
+diff --git a/pyvista/core/filters/rectilinear_grid.py b/pyvista/core/filters/rectilinear_grid.py
+index 97800de2..b4f3f468 100644
+--- a/pyvista/core/filters/rectilinear_grid.py
++++ b/pyvista/core/filters/rectilinear_grid.py
+@@ -2,24 +2,29 @@
+ 
+ import collections
+ from typing import Sequence, Union
++import warnings
+ 
+ import numpy as np
+ 
+ from pyvista import _vtk, abstract_class
+ from pyvista.core.filters import _get_output, _update_alg
++from pyvista.utilities import assert_empty_kwargs
++from pyvista.utilities.misc import PyVistaDeprecationWarning
+ 
+ 
+ @abstract_class
+ class RectilinearGridFilters:
+     """An internal class to manage filters/algorithms for rectilinear grid datasets."""
+ 
++    # Note remove kwargs when removing deprecation for pass_cell_data
+     def to_tetrahedra(
+         self,
+         tetra_per_cell: int = 5,
+         mixed: Union[Sequence[int], bool] = False,
+         pass_cell_ids: bool = True,
+-        pass_cell_data: bool = True,
++        pass_data: bool = True,
+         progress_bar: bool = False,
++        **kwargs,
+     ):
+         """Create a tetrahedral mesh structured grid.
+ 
+@@ -46,7 +51,7 @@ class RectilinearGridFilters:
+             :class:`pyvista.RectilinearGrid`. The name of this array is
+             ``'vtkOriginalCellIds'`` within the ``cell_data``.
+ 
+-        pass_cell_data : bool, default: True
++        pass_data : bool, default: True
+             Set to ``True`` to make the tetrahedra mesh have the cell data from
+             the original :class:`pyvista.RectilinearGrid`.  This uses
+             ``pass_cell_ids=True`` internally. If ``True``, ``pass_cell_ids``
+@@ -55,6 +60,9 @@ class RectilinearGridFilters:
+         progress_bar : bool, default: False
+             Display a progress bar to indicate progress.
+ 
++        **kwargs : dict, optional
++            Deprecated keyword argument ``pass_cell_data``.
++
+         Returns
+         -------
+         pyvista.UnstructuredGrid
+@@ -87,8 +95,17 @@ class RectilinearGridFilters:
+         >>> tet_grid.explode(factor=0.5).plot(show_edges=True)
+ 
+         """
++        # Note remove this section when deprecation is done
++        pass_cell_data = kwargs.pop("pass_cell_data", None)
++        assert_empty_kwargs(**kwargs)
++        if pass_cell_data is not None:
++            warnings.warn(
++                "pass_cell_data is a deprecated option, use pass_data", PyVistaDeprecationWarning
++            )
++            pass_data = pass_cell_data
++
+         alg = _vtk.vtkRectilinearGridToTetrahedra()
+-        alg.SetRememberVoxelId(pass_cell_ids or pass_cell_data)
++        alg.SetRememberVoxelId(pass_cell_ids or pass_data)
+         if mixed is not False:
+             if isinstance(mixed, str):
+                 self.cell_data.active_scalars_name = mixed
+@@ -116,16 +133,27 @@ class RectilinearGridFilters:
+         alg.SetInputData(self)
+         _update_alg(alg, progress_bar, 'Converting to tetrahedra')
+         out = _get_output(alg)
+-        if pass_cell_data:
++
++        if pass_data:
+             # algorithm stores original cell ids in active scalars
++            # this does not preserve active scalars, but we need to
++            # keep active scalars until they are renamed
+             for name in self.cell_data:  # type: ignore
+                 if name != out.cell_data.active_scalars_name:
+                     out[name] = self.cell_data[name][out.cell_data.active_scalars]  # type: ignore
+ 
++            for name in self.point_data:  # type: ignore
++                out[name] = self.point_data[name]  # type: ignore
++
+         if alg.GetRememberVoxelId():
+             # original cell_ids are not named and are the active scalars
+             out.cell_data.set_array(
+                 out.cell_data.pop(out.cell_data.active_scalars_name), 'vtkOriginalCellIds'
+             )
+ 
++        if pass_data:
++            # Now reset active scalars in cast the original mesh had data with active scalars
++            association, name = self.active_scalars_info  # type: ignore
++            out.set_active_scalars(name, preference=association)
++
+         return out
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: matplotlib>=3.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (3.7.1)
+Requirement already satisfied: numpy in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (1.25.2)
+Requirement already satisfied: pillow in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (9.5.0)
+Requirement already satisfied: pooch in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (1.7.0)
+Requirement already satisfied: scooby>=0.5.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (0.7.4)
+Requirement already satisfied: vtk in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (9.2.6)
+Requirement already satisfied: contourpy>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (1.3.0)
+Requirement already satisfied: cycler>=0.10 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (1.4.7)
+Requirement already satisfied: packaging>=20.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (25.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (3.2.3)
+Requirement already satisfied: python-dateutil>=2.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (2.9.0.post0)
+Requirement already satisfied: importlib-resources>=3.2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (6.5.2)
+Requirement already satisfied: zipp>=3.1.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from importlib-resources>=3.2.0->matplotlib>=3.0.1->pyvista==0.40.dev0) (3.21.0)
+Requirement already satisfied: six>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from python-dateutil>=2.7->matplotlib>=3.0.1->pyvista==0.40.dev0) (1.17.0)
+Requirement already satisfied: platformdirs>=2.5.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.40.dev0) (4.3.7)
+Requirement already satisfied: requests>=2.19.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.40.dev0) (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (3.4.2)
+Requirement already satisfied: idna<4,>=2.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (2.4.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (2025.4.26)
+Building wheels for collected packages: pyvista
+  Building editable for pyvista (pyproject.toml): started
+  Building editable for pyvista (pyproject.toml): finished with status 'done'
+  Created wheel for pyvista: filename=pyvista-0.40.dev0-0.editable-py3-none-any.whl size=8684 sha256=3d279ff4c0b6e2ffd389511c2d25afc75a2a1748fcd461f68abb3639413dbd20
+  Stored in directory: /tmp/pip-ephem-wheel-cache-n24i4odw/wheels/7d/66/67/70d1ee2124ccf21d601c352e25cdca10f611f7c8b3f9ffb9e4
+Successfully built pyvista
+Installing collected packages: pyvista
+  Attempting uninstall: pyvista
+    Found existing installation: pyvista 0.40.dev0
+    Uninstalling pyvista-0.40.dev0:
+      Successfully uninstalled pyvista-0.40.dev0
+Successfully installed pyvista-0.40.dev0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 461bb5ed5be8c9dda6e9ed765fab3224149d9c62 tests/filters/test_rectilinear_grid.py
+Updated 0 paths from a38a07ac
++ git apply -v -
+Checking patch tests/filters/test_rectilinear_grid.py...
+Applied patch tests/filters/test_rectilinear_grid.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA tests/filters/test_rectilinear_grid.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-7.4.4, pluggy-1.5.0
+rootdir: /testbed
+configfile: pyproject.toml
+plugins: memprof-0.2.0, anyio-4.9.0, cov-4.1.0, pytest_pyvista-0.1.8, hypothesis-6.80.0, xdist-3.3.1
+collected 8 items
+
+tests/filters/test_rectilinear_grid.py ........                          [100%]
+
+==================================== PASSES ====================================
+========================= memory consumption estimates =========================
+tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case  - 4.2 MB
+=========================== short test summary info ============================
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[5]
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[6]
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[12]
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_raise
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_ids
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_data
+============================== 8 passed in 0.02s ===============================
+>>>>> Test Exit Code: 0
++ SWEBENCH_TEST_EXIT_CODE=0
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 0'
++ git checkout 461bb5ed5be8c9dda6e9ed765fab3224149d9c62 tests/filters/test_rectilinear_grid.py
+Updated 1 path from a38a07ac

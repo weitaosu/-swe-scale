@@ -1,0 +1,14 @@
+{
+  "args": [
+    "docker",
+    "build",
+    "--tag",
+    "cs6158/pydicom__pydicom-811-utf8",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428/build"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.3316413479988114
+}

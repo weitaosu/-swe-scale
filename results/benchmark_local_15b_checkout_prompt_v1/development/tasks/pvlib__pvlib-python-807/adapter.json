@@ -1,0 +1,32 @@
+{
+  "instance_id": "pvlib__pvlib-python-807",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pvlib__pvlib-python-807",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-lora",
+    "model_patch": "diff --git a/scaling.py b/scaling.py\nnew file mode 100644\nindex 0000000..8d0f5b5\n--- /dev/null\n+++ b/scaling.py\n@@ -0,0 +1,15 @@\n+from pvlib.scaling import wvm_spatial_smoothing\n+\n+def wvm_spatial_smoothing(irradiance):\n+    \"\"\"\n+    Calculate spatial smoothing of irradiance using the Wavelet Variability Model (WVM).\n+\n+    Parameters:\n+        irradiance (DataFrame): DataFrame containing irradiance data with columns 'ghi', 'poa_clearsky',\n+                              and possibly other relevant variables.\n+\n+    Returns:\n+        DataFrame: DataFrame with smoothed irradiance data.\n+    \"\"\"\n+    # Placeholder for actual WVM logic\n+    pass\ndiff --git a/test_wvm.py b/test_wvm.py\nnew file mode 100644\nindex 0000000..be02b30\n--- /dev/null\n+++ b/test_wvm.py\n@@ -0,0 +1,15 @@\n+import pandas as pd\n+from pvlib import scaling\n+\n+# Sample irradiance data\n+data = {\n+    'ghi': [1000, 1200, 1400, 1600],\n+    'poa_clearsky': [500, 600, 700, 800]\n+}\n+df = pd.DataFrame(data)\n+\n+# Call the WVM function\n+result = wvm_spatial_smoothing(df)\n+\n+print(\"Original Data:\\n\", df)\n+print(\"\\nSmoothed Data:\\n\", result)\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261130T184634-abe90f6b/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261130T184634-abe90f6b",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pvlib__pvlib-python-807",
+    "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183604-55bdecdf",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183645-e8606ca1",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183714-39b6d455"
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T193522-30b30300"
+}

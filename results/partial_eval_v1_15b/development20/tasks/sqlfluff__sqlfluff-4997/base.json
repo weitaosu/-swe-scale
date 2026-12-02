@@ -1,0 +1,38 @@
+{
+  "instance_id": "sqlfluff__sqlfluff-4997",
+  "condition": "base",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-base",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261201T005516-859e2e70/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261201T005516-859e2e70",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_fe8mar3edoetvot5_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:dd9011176d9ddfab7a61da2e1b9920c1db1663fd120e3540e0350cab71b6341a",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:988ed1a2d2d58d52c9dfe51770712f23fcb5ab5b9cabf48f8ffa770be3b8407a",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T234315-8a562c0a",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T234352-cf79355c",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T234417-b332ce66",
+    "reused_preparation": {
+      "source": "results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-4997/prepared.json",
+      "source_sha256": "4d2bd84950d37a54a77273f54c2aa144f5a150ae5bedb017aa7716cb1e39c99c",
+      "review_run": "results/benchmark_preparation_reuse/20261130T235931-58983f9d",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261201T010515-cdc6ce15"
+}

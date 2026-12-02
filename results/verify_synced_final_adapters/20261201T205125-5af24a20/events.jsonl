@@ -1,0 +1,2 @@
+{"time": "2026-12-01T20:51:26.087518+00:00", "event": "run_started", "config": {"github_commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125", "manifest": "https://raw.githubusercontent.com/weitaosu/-swe-scale/696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125/artifacts/nersc/nersc-20261129T014403Z/FILES.sha256"}}
+{"time": "2026-12-01T20:51:26.971206+00:00", "event": "run_finished", "status": "passed", "error": null}

@@ -1,0 +1,39 @@
+{
+  "instance_id": "marshmallow-code__marshmallow-1359",
+  "image": "sha256:06f3189be5a07bae6bbf6ae0f40c3bc755fd4a295eec4792529837d9fef6805d",
+  "kind": "prediction",
+  "statuses": {
+    "test_study_container_datetime.py::test_list": "PASSED",
+    "test_study_container_datetime.py::test_tuple": "PASSED"
+  },
+  "log": "results/partial_control/20261130T230927-d55febdd/logs/evaluation/20261130T230927-d55febdd/prediction/marshmallow-code__marshmallow-1359/test_output.txt",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": true,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [
+          "test_study_container_datetime.py::test_list",
+          "test_study_container_datetime.py::test_tuple"
+        ],
+        "failure": []
+      },
+      "PASS_TO_PASS": {
+        "success": [],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "prepared": "results/partial_eval_v1_3b/development20/tasks/marshmallow-code__marshmallow-1359/prepared.json"
+}

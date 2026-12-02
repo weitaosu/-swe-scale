@@ -1,0 +1,6 @@
+{
+  "policy": "starting-symlink-directory-view-v1",
+  "bootstrap_sha256": "1059a1861fbfa48fd8e5950eb1f4b5e29173215c035a45f6da735645e0fab144",
+  "bootstrap_observation": "SWE_STUDY_DIRECTORY_VIEW_READY",
+  "scope": "Directory view follows its starting symlink only; task files unchanged"
+}

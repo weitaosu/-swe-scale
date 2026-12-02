@@ -1,0 +1,28 @@
+{
+  "rows": 120,
+  "coverage": {
+    "1.5B base": 20,
+    "1.5B adapter": 20,
+    "3B base": 20,
+    "3B adapter": 20,
+    "7B base": 20,
+    "7B adapter": 20
+  },
+  "scores": {
+    "0": 118,
+    "100": 2
+  },
+  "documentation_links_checked": 40,
+  "raw_source_joins": 135,
+  "raw_editor_rejections_by_condition": {
+    "1.5B base": 21,
+    "7B base": 114
+  },
+  "server_completions": 1636,
+  "sha256": {
+    "episodes.csv": "1f9f2df9b3311c44fd37fa3a06e2ecfd62c6f26271a89129cdfa2abd344b6b68",
+    "analysis.md": "3c9827923bd2169117440220989155115c5767aca316705d55a979f3f631d048",
+    "summary.json": "d85256ee0a66a2c73c96eab678fd6f3882f2711c1f5fd13c8aa5eaa1282ef1b9",
+    "rejected_creates.json": "6bc6e43d8c814de7e9992b91c283a97d339b78d390e1b1bb2b6bfc286c9aad90"
+  }
+}

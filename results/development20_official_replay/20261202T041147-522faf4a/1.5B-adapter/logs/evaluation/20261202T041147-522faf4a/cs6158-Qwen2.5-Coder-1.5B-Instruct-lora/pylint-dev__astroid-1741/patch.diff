@@ -1,0 +1,24 @@
+diff --git a/astroid/inference.py b/astroid/inference.py
+index dd0a4872..ad3628ef 100644
+--- a/astroid/inference.py
++++ b/astroid/inference.py
+@@ -357,6 +357,8 @@ def infer_attribute(
+     """Infer an Attribute node by using getattr on the associated object."""
+     for owner in self.expr.infer(context):
+         if owner is util.Uninferable:
++            yield _Uninferable()
++            continue
+             yield owner
+             continue
+ 
+diff --git a/astroid/inference_private.py b/astroid/inference_private.py
+new file mode 100644
+index 00000000..bf2b1869
+--- /dev/null
++++ b/astroid/inference_private.py
+@@ -0,0 +1,5 @@
++from astroid import nodes
++
++class _Uninferable(nodes.Node):
++    def __init__(self):
++        super().__init__()

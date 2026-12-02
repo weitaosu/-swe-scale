@@ -1,0 +1,14 @@
+{
+  "args": [
+    "docker",
+    "build",
+    "--tag",
+    "cs6158/pyvista__pyvista-4406-vtk-9.2.6",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T231409-97d2c76b/build"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T231409-97d2c76b/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T231409-97d2c76b/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 6.335823043998971
+}

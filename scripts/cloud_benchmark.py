@@ -13,7 +13,8 @@ import urllib.request
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src'))
 from swe_study.audit import Run
 from swe_study.common import local_path,read_json,read_jsonl,setup_environment,write_json,write_jsonl
-from swe_study.benchmark import initialize_study,record_path,study_summary,grade_one
+from swe_study.benchmark import initialize_study,record_path,study_summary,grade_one,verify_worker_mapping
+from swe_study.agent_protocol import agent_config_toml
 from swe_study.evaluation import public_instance,merge_grading_metadata,export_predictions,load_grading_task
 from swe_study.storage import StorageGuard
 from swe_study.container_options import pull_reference
@@ -56,7 +57,9 @@ def prepare(run,row,state,suite):
     try:
         key=row['instance_id'];path=record_path(state,suite,key)
         previous=read_json(path) if path.exists() else None
-        if previous:
+        mapping=read_json('manifests/image_overrides.json')['overrides'].get(key) if previous else None
+        if previous and (not mapping or (previous['base_image_id']==mapping['image_id'] and
+                                         mapping.get('status')=='gold_and_blank_controls_passed')):
             try:
                 for image_id in [previous['base_image_id'],previous['runtime_image_id']]: client.images.get(image_id)
                 persist_images(run,client,[previous['base_image_id'],previous['runtime_image_id']],guard)
@@ -97,6 +100,8 @@ def prepare(run,row,state,suite):
         # before any predictions and never silently substituted mid-condition.
         cache.pop(key,None);write_json(cache_path,cache)
         public=run.path/'public_task.json';write_json(public,[public_instance(row)])
+        # Preparation creates its own inner run ID. Its close is explicitly
+        # scoped in prepare_task_runtime.py; no global exit hook is needed.
         result=run.command([ROOT/'.envs/agent/bin/python',ROOT/'scripts/prepare_task_runtime.py',
                             '--task-file',public],guard=guard,timeout=3600)
         runtime_run=child_path(result,'benchmark_runtime_prepare')
@@ -114,14 +119,38 @@ def prepare(run,row,state,suite):
     finally: client.close()
 
 
+def verify_prepared_images(client,entry,key,*,runtime):
+    from swe_study.runtime import require_image_identity
+    if entry['instance_id']!=key or not entry.get('passed') or not entry.get('gold_passed'):
+        raise ValueError('Expected a passing preparation for '+key)
+    repair=read_json('manifests/image_overrides.json')['overrides'].get(key,{})
+    base=repair.get('image') or load_grading_task(key)['image']
+    if base!=entry['base_image']:
+        raise ValueError('Active base image mapping differs from the prepared task: '+key)
+    require_image_identity(client.images.get(base).id,entry['base_image_id'],'Prepared base image tag changed')
+    if not runtime:
+        return
+    cache=read_json('manifests/runtime_cache.json').get(key,{})
+    runtime_name=repair.get('runtime_image') or cache.get('runtime_image')
+    if runtime_name!=entry['runtime_image'] or (not repair.get('runtime_image') and cache.get('base_image')!=base):
+        raise ValueError('Active runtime mapping differs from the prepared task: '+key)
+    require_image_identity(client.images.get(runtime_name).id,entry['runtime_image_id'],'Prepared runtime image tag changed')
+
+
 def predict(run,row,state,suite,identity,base_url):
     key=row['instance_id'];prepared=record_path(state,suite,key)
     if not prepared.exists(): raise ValueError('Prepare this task on CPU before requesting GPU inference: '+key)
+    if suite=='development20':
+        from partial_report import matching_calibration
+        calibration=matching_calibration(read_json(prepared))
+        if calibration is None:
+            raise ValueError('Run partial_report.py calibrate on this exact preparation before predicting')
+        run.event('development20_calibration',instance_id=key,calibration=str(calibration.relative_to(ROOT)))
     import docker
     client=docker.from_env(timeout=60)
     try:
         entry=read_json(prepared)
-        for field in ('base_image_id','runtime_image_id'): client.images.get(entry[field])
+        verify_prepared_images(client,entry,key,runtime=True)
     finally: client.close()
     with urllib.request.urlopen(base_url.removesuffix('/v1')+'/health',timeout=30) as response:
         health=json.load(response)
@@ -130,7 +159,8 @@ def predict(run,row,state,suite,identity,base_url):
     from swe_study.common import canonical_hash
     tasks={entry['instance_id']:re.sub(r'\s+',' ',entry['problem_statement']).strip()
            for _,entry in read_jsonl(local_path(state)/suite/'task_budgets.jsonl')}
-    if (not health.get('paired') or health.get('adapter_weights_sha256')!=identity['adapter_weights_sha256']
+    expected_model='cs6158-'+Path(identity['model']).name
+    if (health.get('model')!=expected_model or not health.get('paired') or health.get('adapter_weights_sha256')!=identity['adapter_weights_sha256']
             or health.get('quantization')!='nf4' or health.get('task_set_sha256')!=canonical_hash(tasks)
             or health['max_context']!=cfg['max_context_tokens']
             or health.get('task_token_budget')!=cfg['max_generated_tokens_per_task']
@@ -142,21 +172,23 @@ def predict(run,row,state,suite,identity,base_url):
     remaining_conditions=sum(not record_path(state,suite,key,condition).exists() for condition in ('base','adapter'))
     if deadline and deadline-time.time()<remaining_conditions*cfg['task_timeout_seconds']+300:
         raise ValueError('GPU allocation has insufficient time for the remaining complete task episodes; obtain a new allocation')
+    unavailable=[]
     for condition,suffix in [('base','-base'),('adapter','-lora')]:
         path=record_path(state,suite,key,condition)
         if path.exists():
             saved=read_json(path)
             if saved['status'] in ('predicted','graded'): continue
-            raise ValueError('An interrupted attempt is preserved for review; no automatic resampling: '+str(path))
+            if saved['status'] in ('started','interrupted'):
+                unavailable.append(condition)
+                continue
+            raise ValueError('Unrecognized attempt state; preserving record: '+str(path))
         model=health['model']+suffix
         write_json(path,{'instance_id':key,'condition':condition,'status':'started','run':str(run.path.relative_to(ROOT))})
         with Run('benchmark_agent',{'instance_id':key,'condition':condition,'suite':suite}) as agent_run:
             os.environ['CS6158_CONDITION_ID']=agent_run.id
             public=agent_run.path/'agent_tasks.jsonl';write_jsonl(public,[public_instance(row)])
             config=agent_run.path/'config.toml'
-            text='[llm.cs6158]\nmodel = '+json.dumps('openai/'+model)+'\nbase_url = '+json.dumps(base_url)+'\napi_key = "local-only"\ntemperature = 0.0\nlog_completions = true\nmax_input_tokens = '+str(cfg['max_context_tokens']-cfg['max_new_tokens'])+'\nmax_output_tokens = '+str(cfg['max_new_tokens'])+'\n'
-            config.write_text(text)
-            with config.open('a') as stream:stream.write('num_retries = '+str(cfg.get('api_attempts',1))+'\n')
+            config.write_text(agent_config_toml(cfg,model,base_url),encoding='utf-8')
             try:
                 agent_run.command([ROOT/'.envs/agent/bin/python',ROOT/'scripts/openhands_entry.py',
                                    '--tasks',public,'--output',agent_run.path/'openhands','--run-id',agent_run.id,
@@ -165,10 +197,19 @@ def predict(run,row,state,suite,identity,base_url):
                                    guard=StorageGuard(),timeout=cfg['task_timeout_seconds']+300)
                 outputs=list((agent_run.path/'openhands').rglob('output.jsonl'))
                 if len(outputs)!=1: raise ValueError('Expected one OpenHands output artifact')
-                predictions=agent_run.path/'predictions.jsonl'
-                exported=export_predictions(agent_run,outputs[0],predictions,model,{key})
                 rows=list(read_jsonl(outputs[0]))
                 if len(rows)!=1 or rows[0][1]['instance_id']!=key: raise ValueError('Agent task coverage mismatch')
+                output=rows[0][1]
+                if not isinstance(output.get('history'),list) or not output['history']:
+                    reason=output.get('error') or 'Agent produced no trajectory'
+                    write_json(path,{'instance_id':key,'condition':condition,'status':'interrupted',
+                                     'error':reason,'agent_run':str(agent_run.path.relative_to(ROOT))})
+                    agent_run.event('trajectory_unavailable',reason=reason)
+                    unavailable.append(condition)
+                    continue
+                verify_worker_mapping(agent_run.path,entry)
+                predictions=agent_run.path/'predictions.jsonl'
+                exported=export_predictions(agent_run,outputs[0],predictions,model,{key})
                 write_json(path,{'instance_id':key,'condition':condition,'status':'predicted',
                                  'prediction':exported[0],'predictions_file':str(predictions.relative_to(ROOT)),
                                  'agent_error':rows[0][1].get('error'),'agent_run':str(agent_run.path.relative_to(ROOT)),
@@ -177,27 +218,44 @@ def predict(run,row,state,suite,identity,base_url):
                 write_json(path,{'instance_id':key,'condition':condition,'status':'interrupted',
                                  'error':str(exc),'agent_run':str(agent_run.path.relative_to(ROOT))})
                 raise
-            finally: containers_for_run(agent_run.id)
-        os.environ.pop('CS6158_CONDITION_ID',None)
+            finally:
+                os.environ.pop('CS6158_CONDITION_ID',None)
+                containers_for_run(agent_run.id)
+    if unavailable:
+        raise RuntimeError(f'{key}: incomplete attempts for {unavailable}; see preserved episode logs')
 
 
 def grade(run,row,state,suite):
     key=row['instance_id']
     import docker
     client=docker.from_env(timeout=60)
-    try: client.images.get(read_json(record_path(state,suite,key))['base_image_id'])
+    try: verify_prepared_images(client,read_json(record_path(state,suite,key)),key,runtime=False)
     finally: client.close()
+    failures=[]
     for condition in ('base','adapter'):
         path=record_path(state,suite,key,condition)
+        if suite=='development20' and (not path.exists() or read_json(path)['status'] in ('started','interrupted')):
+            continue
         if not path.exists(): raise ValueError('No saved prediction for '+key+' / '+condition)
         item=read_json(path)
         if item['status']=='graded': continue
         if item['status']!='predicted': raise ValueError('Incomplete agent episode requires review')
-        with Run('benchmark_grade',{'instance_id':key,'condition':condition,'suite':suite}) as grade_run:
-            try: summary=grade_one(grade_run,row,item['prediction'])
-            finally: containers_for_run(grade_run.id)
-            item.update(status='graded',resolved=key in summary['resolved_ids'],grader=str(grade_run.path.relative_to(ROOT)))
+        grade_run=None
+        try:
+            with Run('benchmark_grade',{'instance_id':key,'condition':condition,'suite':suite}) as grade_run:
+                try: summary=grade_one(grade_run,row,item['prediction'])
+                finally: containers_for_run(grade_run.id)
+        except (ValueError,RuntimeError) as exc:
+            if suite!='development20' or grade_run is None: raise
+            item['grading_failure']={'run':str(grade_run.path.relative_to(ROOT)), 'error':str(exc)}
             write_json(path,item)
+            failures.append(condition)
+            continue
+        item.pop('grading_failure',None)
+        item.update(status='graded',resolved=key in summary['resolved_ids'],grader=str(grade_run.path.relative_to(ROOT)))
+        write_json(path,item)
+    if failures:
+        raise RuntimeError(f'{key}: grading failed for {failures}; see condition records')
 
 
 def cleanup(run,row,state,suite):
@@ -227,7 +285,7 @@ def cleanup(run,row,state,suite):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command',choices=['plan','prepare','predict','grade','summary','cleanup'])
-    parser.add_argument('--suite',choices=['development','final'],default='development')
+    parser.add_argument('--suite',choices=['development','development20','final'],default='development')
     parser.add_argument('--state',default='results/benchmark_3b')
     parser.add_argument('--adapter',default='checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1')
     parser.add_argument('--instance-id')
@@ -241,7 +299,7 @@ def main():
             rows=[row for row in rows if row['instance_id']==args.instance_id]
             if not rows: raise ValueError('Requested task is outside the frozen suite')
         if args.command in ('plan','summary'):
-            ids=identity['frozen_development_ids' if args.suite=='development' else 'frozen_final_ids']
+            ids=identity[f'frozen_{args.suite}_ids']
             summary=study_summary(args.state,args.suite,ids)
             write_json(local_path(args.state)/args.suite/'summary.json',summary)
             print(json.dumps(summary,indent=2));print('Task budgets:',budgets)
@@ -258,7 +316,9 @@ def main():
                 # prepare() also checks whether the cached image IDs still exist.
                 pass
             if args.command=='predict' and all(status in ('predicted','graded') for status in statuses): continue
-            if args.command=='grade' and not all(status in ('predicted','graded') for status in statuses): continue
+            if args.command=='grade':
+                if args.suite=='development20' and 'predicted' not in statuses: continue
+                if args.suite!='development20' and not all(status in ('predicted','graded') for status in statuses): continue
             if args.command=='cleanup' and statuses!=['graded','graded']: continue
             globals()[args.command](run,row,args.state,args.suite,*([identity,args.base_url] if args.command=='predict' else []))
             done+=1

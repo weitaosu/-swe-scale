@@ -1,0 +1,13 @@
+{
+  "args": [
+    "docker",
+    "image",
+    "inspect",
+    "cs6158/pydicom__pydicom-1048-pytest-7.4.4"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261129T231624-7466b04d/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261129T231624-7466b04d/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.26077632600208744
+}

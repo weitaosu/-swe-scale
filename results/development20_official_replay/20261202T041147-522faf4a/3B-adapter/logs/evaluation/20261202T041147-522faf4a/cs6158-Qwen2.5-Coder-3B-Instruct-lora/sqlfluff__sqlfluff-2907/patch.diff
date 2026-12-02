@@ -1,0 +1,34 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..49a9d0c3
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,27 @@
++import os
++from sqlfluff import Linter as Linter
++
++# Create a temporary SQL file with the problematic content
++with open('temp.sql', 'w') as f:
++    f.write(
++        """
++        {% if True %}
++            {% set some_var %}1{% endset %}
++            SELECT {{some_var}}
++        {% endif %}
++        """
++    )
++
++# Initialize the linter
++linter = Linter(dialect='snowflake', templater='jinja')
++
++# Run the linting
++results = linter.lint_path('temp.sql')
++
++# Print the results
++print("Linting Results:")
++for result in results:
++    print(f"L: {result.line_number} | P: {result.column_number} | {result.rule_code} | {result.message}")
++
++# Clean up
++os.remove('temp.sql')
+\ No newline at end of file

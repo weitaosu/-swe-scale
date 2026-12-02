@@ -1,0 +1,2 @@
+{"time": "2026-12-01T23:54:43.532962+00:00", "event": "run_started", "config": {"command": "grade", "suite": "development20", "state": "results/partial_eval_tool_guide_v2_7b", "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1", "instance_id": "pydicom__pydicom-1048", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T23:55:45.795952+00:00", "event": "run_finished", "status": "passed", "error": null}

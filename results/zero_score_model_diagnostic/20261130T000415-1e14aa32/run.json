@@ -1,0 +1,25 @@
+{
+  "run_id": "20261130T000415-1e14aa32",
+  "stage": "zero_score_model_diagnostic",
+  "started_at": "2026-11-30T00:04:15.410156+00:00",
+  "status": "passed",
+  "config": {
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "scope": "Controlled diagnostic generations and teacher-forced losses; no benchmark score or ledger changes"
+  },
+  "config_sha256": "c5331334a275ef616ac886273a204af9df019e204a6309ff61cb22a35b08af5f",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    ".cache/tmp/diagnose_zero_model.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 53703,
+  "parent_pid": 53698,
+  "condition_id": null,
+  "source_snapshot_sha256": "ed2f3f9de82047c6b70fbf219e474f9c05f492044d880c05865858782bf39f61",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T00:10:18.777642+00:00",
+  "elapsed_seconds": 360.9656187519977
+}

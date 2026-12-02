@@ -1,0 +1,39 @@
+{
+  "run_id": "20261130T193828-56c9c57e",
+  "stage": "cloud_benchmark_summary",
+  "started_at": "2026-11-30T19:38:28.500966+00:00",
+  "status": "passed",
+  "config": {
+    "command": "summary",
+    "suite": "development",
+    "state": "results/benchmark_local_15b_checkout_prompt_v1",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": null,
+    "max_tasks": 5,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "3961a1eedb1fc11a1af7a746ff1af281166651098f426c7b53a4a68eb69f92a5",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "summary",
+    "--suite",
+    "development",
+    "--state",
+    "results/benchmark_local_15b_checkout_prompt_v1",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--max-tasks",
+    "5"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 63670,
+  "parent_pid": 36049,
+  "condition_id": null,
+  "source_snapshot_sha256": "e826aec15a60b337939dc29ebdaca5c954689c95f9e292ee1e60e3cfbbc24236",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T19:38:31.272534+00:00",
+  "elapsed_seconds": 1.8484089509984187
+}

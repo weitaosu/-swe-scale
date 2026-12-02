@@ -1,0 +1,19 @@
+{
+  "args": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--entrypoint",
+    "/bin/sh",
+    "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "-c",
+    "set -eu\ncd /testbed\ngit config --global --add safe.directory /testbed\nprintf \"untracked before: \"\ngit ls-files --others --exclude-standard | wc -l\nprintf \"setup diff paths: \"\ngit diff --cached --name-only e326fa53038f616d949e4f981dab6187d2ca9470 | wc -l\ngit checkout --quiet --detach e326fa53038f616d949e4f981dab6187d2ca9470\ngit add -A\ngit diff --cached --exit-code --stat e326fa53038f616d949e4f981dab6187d2ca9470"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_export_diagnostic/20261130T174647-69bb08bf/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/checkout_export_diagnostic/20261130T174647-69bb08bf/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.5379041390001476
+}

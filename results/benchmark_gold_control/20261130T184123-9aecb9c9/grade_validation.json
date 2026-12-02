@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "control": "gold",
+  "total_instances": 1,
+  "resolved_instances": 1,
+  "resolved_ids": [
+    "pvlib__pvlib-python-1048"
+  ]
+}

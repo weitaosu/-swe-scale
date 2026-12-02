@@ -1,0 +1,19 @@
+{
+  "policy": "history-window-v2",
+  "input_limit": 6144,
+  "original_prompt_tokens": 6955,
+  "prompt_tokens": 6144,
+  "dropped_message_indices": [],
+  "clipped_messages": [
+    {
+      "message_index": 7,
+      "original_tokens": 2002,
+      "retained_content_tokens": 1169,
+      "original_content_sha256": "ff96f2c76d027a620b84dc14d865078978314ed5feb26d9a8323c70d6dbbe0c2"
+    }
+  ],
+  "changed": true,
+  "recent_exchange_target": 2,
+  "observation_content_cap": 1147,
+  "retained_exchange_count": 4
+}

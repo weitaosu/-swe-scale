@@ -1,0 +1,26 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "instance_id": "pvlib__pvlib-python-807",
+  "image": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+  "targets": {
+    "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_latlon_to_xy_single": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_latlon_to_xy_array": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_latlon_to_xy_list": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_compute_wavelet_series": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_compute_wavelet_array": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_wvm_series": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_wvm_array": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": "COLLECTION_ERROR",
+    "pvlib/test/test_scaling.py::test_wvm_invalid": "COLLECTION_ERROR"
+  },
+  "maintained": [],
+  "baseline": "results/partial_control/20261130T220446-be738e21/observed.json",
+  "gold_log": "results/benchmark_gold_control/20261130T183604-55bdecdf/logs/evaluation/20261130T183604-55bdecdf/gold-control/pvlib__pvlib-python-807/test_output.txt",
+  "gold_control": "results/benchmark_gold_control/20261130T183604-55bdecdf",
+  "declared_targets": 12,
+  "declared_regression_checks": 0
+}

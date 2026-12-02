@@ -1,0 +1,3 @@
+{"time": "2026-12-01T22:47:52.450056+00:00", "event": "run_started", "config": {"command": "predict", "suite": "development20", "state": "results/partial_eval_tool_guide_v2_3b", "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1", "instance_id": "pylint-dev__astroid-983", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T22:47:59.026812+00:00", "event": "development20_calibration", "instance_id": "pylint-dev__astroid-983", "calibration": "results/development_partial_calibrate/20261130T224918-99e891f2/calibration.json"}
+{"time": "2026-12-01T22:52:38.717658+00:00", "event": "run_finished", "status": "passed", "error": null}

@@ -86,6 +86,98 @@ def test_summary_keeps_missing_tasks_in_the_denominator(tmp_path,monkeypatch):
     assert 'adapter_minus_base_percentage_points' not in result
 
 
+@pytest.mark.parametrize('base_failure',['interrupted','grading_failure'])
+def test_incomplete_condition_does_not_hide_other_saved_prediction(tmp_path,monkeypatch,base_failure):
+    import importlib.util
+    import sys
+    from swe_study.common import ROOT
+    spec=importlib.util.spec_from_file_location('grade_surviving_condition',ROOT/'scripts/cloud_benchmark.py')
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    def record(state,suite,key,condition=None):
+        return tmp_path/((condition or 'prepared')+'.json')
+    monkeypatch.setattr(module,'record_path',record)
+    monkeypatch.setattr(module,'ROOT',tmp_path)
+    monkeypatch.setattr(module,'verify_prepared_images',lambda *_,**kw:None)
+    module.write_json(tmp_path/'prepared.json',{'base_image_id':'image'})
+    interrupted={'status':'interrupted','error':'Missing trajectory'}
+    module.write_json(tmp_path/'base.json',interrupted)
+    module.write_json(tmp_path/'adapter.json',{'status':'predicted','prediction':{'model_patch':'patch'}})
+    client=SimpleNamespace(images=SimpleNamespace(get=lambda _:None),close=lambda:None)
+    monkeypatch.setitem(sys.modules,'docker',SimpleNamespace(from_env=lambda **_:client))
+    monkeypatch.setattr(module,'Run',lambda *_:nullcontext(SimpleNamespace(path=tmp_path/'grade',id='grade')))
+    monkeypatch.setattr(module,'containers_for_run',lambda _:None)
+    graded=[]
+    def grade_one(run,row,prediction):
+        if prediction['model_patch']=='ungradable':
+            raise RuntimeError('simulated grader failure')
+        graded.append(prediction)
+        return {'resolved_ids':[]}
+    monkeypatch.setattr(module,'grade_one',grade_one)
+    if base_failure=='grading_failure':
+        module.write_json(tmp_path/'base.json',{'status':'predicted','prediction':{'model_patch':'ungradable'}})
+        with pytest.raises(RuntimeError,match='grading failed'):
+            module.grade(None,{'instance_id':'issue'},'state','development20')
+        assert module.read_json(tmp_path/'base.json')['grading_failure']['error']=='simulated grader failure'
+    else:
+        module.grade(None,{'instance_id':'issue'},'state','development20')
+        assert module.read_json(tmp_path/'base.json')==interrupted
+    assert graded==[{'model_patch':'patch'}]
+    assert module.read_json(tmp_path/'adapter.json')['status']=='graded'
+
+
+def test_worker_receipt_rejects_runtime_override_that_disagrees_with_preparation(tmp_path):
+    from swe_study.benchmark import verify_worker_mapping
+    prepared={'instance_id':'example__repo-7','base_image':'base','runtime_image':'prepared'}
+    name='docker.io/xingyaoww/sweb.eval.x86_64.example_s_repo-7'
+    folder=tmp_path/'openhands'
+    folder.mkdir()
+    path=folder/'task_image_mapping.json'
+    for image in ('override','prepared'):
+        path.write_text(json.dumps({'mapping':{name:'base'},'runtime_images':{name:image}}))
+        if image=='override':
+            with pytest.raises(ValueError,match='different from the preparation'):
+                verify_worker_mapping(tmp_path,prepared)
+        else:
+            verify_worker_mapping(tmp_path,prepared)
+
+
+def test_resume_starts_only_the_untouched_condition(tmp_path,monkeypatch):
+    import importlib.util
+    import io
+    import sys
+    from swe_study.common import ROOT,canonical_hash
+    spec=importlib.util.spec_from_file_location('resume_prediction',ROOT/'scripts/cloud_benchmark.py')
+    module=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    key='example__repo-7'
+    folder=tmp_path/'development'
+    folder.mkdir()
+    (folder/'task_budgets.jsonl').write_text(json.dumps({'instance_id':key,'problem_statement':'issue'})+'\n')
+    task=folder/'tasks'/key
+    task.mkdir(parents=True)
+    (task/'prepared.json').write_text('{}')
+    previous='{"status":"interrupted","error":"lost runtime"}'
+    (task/'base.json').write_text(previous)
+    cfg={'max_context_tokens':8192,'max_generated_tokens_per_task':32768,'max_new_tokens':2048}
+    health={'model':'cs6158-model','paired':True,'adapter_weights_sha256':'weights','quantization':'nf4',
+            'task_set_sha256':canonical_hash({key:'issue'}),'max_context':8192,'task_token_budget':32768,
+            'max_new_tokens':2048}
+    identity={'model':'models/model','agent_config':cfg,'adapter_weights_sha256':'weights'}
+    monkeypatch.setitem(sys.modules,'docker',SimpleNamespace(from_env=lambda **_:SimpleNamespace(close=lambda:None)))
+    monkeypatch.setattr(module,'verify_prepared_images',lambda *a,**kw:None)
+    monkeypatch.setattr(module.urllib.request,'urlopen',lambda *a,**kw:io.StringIO(json.dumps(health)))
+    seen=[]
+    class AgentStarted(Exception):pass
+    def launch(_,config):
+        seen.append(config['condition'])
+        raise AgentStarted()
+    monkeypatch.setattr(module,'Run',launch)
+    with pytest.raises(AgentStarted):
+        module.predict(SimpleNamespace(path=tmp_path),{'instance_id':key},tmp_path,'development',identity,'http://local/v1')
+    assert seen==['adapter'] and (task/'base.json').read_text()==previous
+
+
 @pytest.mark.parametrize('error,valid',[
     ('Agent got stuck in a loop',True),
     ('Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00',True),
@@ -140,6 +232,20 @@ def test_token_ledgers_survive_restart_and_reject_changed_task_set(tmp_path):
     tasks.write_text(json.dumps({'instance_id':'two','problem_statement':'Fix another widget'})+'\n')
     with pytest.raises(ValueError,match='different task set or limit'):
         TaskBudget(tasks,10,ledger)
+
+
+@pytest.mark.parametrize('override,expected', [([], 'history-window-v2'), (['--context-policy','reject'], 'reject')])
+def test_study_serve_uses_configured_context_policy(monkeypatch,override,expected):
+    import sys
+    from swe_study import cli, serving
+    calls=[]
+    monkeypatch.setattr(serving,'serve',lambda *args,**kwargs:calls.append(kwargs))
+    monkeypatch.setattr(sys,'argv',['study.py','serve','--model','test',*override])
+    # The CLI prints the audit path after serving exits.
+    monkeypatch.setattr(cli,'Run',lambda *args:nullcontext(SimpleNamespace(path='test')))
+    cli.main()
+    assert calls[0]['context_policy']==expected
+    assert (calls[0]['max_context'],calls[0]['max_new_tokens'],calls[0]['task_token_budget'])==(8192,2048,32768)
 
 
 def test_paired_server_switches_adapter_and_has_separate_persistent_budgets(tmp_path,monkeypatch):

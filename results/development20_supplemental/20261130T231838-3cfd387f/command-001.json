@@ -1,0 +1,17 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_v1_15b/development20/tasks/marshmallow-code__marshmallow-1359/prepared.json",
+    "--extra",
+    "prediction",
+    "--episode",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_v1_15b/development20/tasks/marshmallow-code__marshmallow-1359/adapter.json"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_supplemental/20261130T231838-3cfd387f/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_supplemental/20261130T231838-3cfd387f/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 36.351591424001526
+}

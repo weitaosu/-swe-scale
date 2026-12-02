@@ -1,0 +1,15 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/run_development20.py",
+    "--size",
+    "7b"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/full_tool_guide_v2_3b_then_7b/20261201T205534-4eff86b6/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/full_tool_guide_v2_3b_then_7b/20261201T205534-4eff86b6/command-002.stderr.log",
+  "returncode": 1,
+  "error_type": "RuntimeError",
+  "error": "Command failed (1): /mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python\nTraceback (most recent call last):\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/run_development20.py\", line 142, in main\n    raise RuntimeError(f\"{len(errors)} incomplete task/size pairs; see {run.path}/errors.json\")\nRuntimeError: 3 incomplete task/size pairs; see /mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T233456-e8f025b1/errors.json\nTraceback (most recent call last):\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/run_development20.py\", line 146, in <module>\n    main()\n  File \"/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/run_development20.py\", line 142, in main\n    raise RuntimeError(f\"{len(errors)} incomplete task/size pairs; see {run.path}/errors.json\")\nRuntimeError: 3 incomplete task/size pairs; see /mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T233456-e8f025b1/errors.json\n",
+  "elapsed_seconds": 8201.076696547003
+}

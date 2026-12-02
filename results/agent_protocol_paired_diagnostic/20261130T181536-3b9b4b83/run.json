@@ -1,0 +1,27 @@
+{
+  "run_id": "20261130T181536-3b9b4b83",
+  "stage": "agent_protocol_paired_diagnostic",
+  "started_at": "2026-11-30T18:15:36.956131+00:00",
+  "status": "passed",
+  "config": {
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "pydicom__pydicom-1048",
+    "state": "results/benchmark_local_15b_checkout_prompt_v1",
+    "scope": "One preselected paired development diagnostic, no retries"
+  },
+  "config_sha256": "95e81eb4e95635b2778d918b60fc9fe01544f9fb3b34c254ba2e40cc06e5a6b6",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "-c"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 28347,
+  "parent_pid": 28341,
+  "condition_id": null,
+  "source_snapshot_sha256": "cf3b68d35c41165fd36fc37d95ffbffc6e5753aa6fbac21a13a748fcd3865b63",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T18:23:33.926543+00:00",
+  "elapsed_seconds": 475.82999282000037
+}

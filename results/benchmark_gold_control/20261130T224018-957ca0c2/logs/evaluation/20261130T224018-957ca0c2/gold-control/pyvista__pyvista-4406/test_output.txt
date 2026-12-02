@@ -1,0 +1,777 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pyvista/core/filters/rectilinear_grid.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit ec9ff4315ea1047bef30fe18b7822f4393ab2f3f
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:38:03 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 461bb5ed5be8c9dda6e9ed765fab3224149d9c62
+diff --git a/pyvista/core/filters/rectilinear_grid.py b/pyvista/core/filters/rectilinear_grid.py
+index 97800de2..b4f3f468 100644
+--- a/pyvista/core/filters/rectilinear_grid.py
++++ b/pyvista/core/filters/rectilinear_grid.py
+@@ -2,24 +2,29 @@
+ 
+ import collections
+ from typing import Sequence, Union
++import warnings
+ 
+ import numpy as np
+ 
+ from pyvista import _vtk, abstract_class
+ from pyvista.core.filters import _get_output, _update_alg
++from pyvista.utilities import assert_empty_kwargs
++from pyvista.utilities.misc import PyVistaDeprecationWarning
+ 
+ 
+ @abstract_class
+ class RectilinearGridFilters:
+     """An internal class to manage filters/algorithms for rectilinear grid datasets."""
+ 
++    # Note remove kwargs when removing deprecation for pass_cell_data
+     def to_tetrahedra(
+         self,
+         tetra_per_cell: int = 5,
+         mixed: Union[Sequence[int], bool] = False,
+         pass_cell_ids: bool = True,
+-        pass_cell_data: bool = True,
++        pass_data: bool = True,
+         progress_bar: bool = False,
++        **kwargs,
+     ):
+         """Create a tetrahedral mesh structured grid.
+ 
+@@ -46,7 +51,7 @@ class RectilinearGridFilters:
+             :class:`pyvista.RectilinearGrid`. The name of this array is
+             ``'vtkOriginalCellIds'`` within the ``cell_data``.
+ 
+-        pass_cell_data : bool, default: True
++        pass_data : bool, default: True
+             Set to ``True`` to make the tetrahedra mesh have the cell data from
+             the original :class:`pyvista.RectilinearGrid`.  This uses
+             ``pass_cell_ids=True`` internally. If ``True``, ``pass_cell_ids``
+@@ -55,6 +60,9 @@ class RectilinearGridFilters:
+         progress_bar : bool, default: False
+             Display a progress bar to indicate progress.
+ 
++        **kwargs : dict, optional
++            Deprecated keyword argument ``pass_cell_data``.
++
+         Returns
+         -------
+         pyvista.UnstructuredGrid
+@@ -87,8 +95,17 @@ class RectilinearGridFilters:
+         >>> tet_grid.explode(factor=0.5).plot(show_edges=True)
+ 
+         """
++        # Note remove this section when deprecation is done
++        pass_cell_data = kwargs.pop("pass_cell_data", None)
++        assert_empty_kwargs(**kwargs)
++        if pass_cell_data is not None:
++            warnings.warn(
++                "pass_cell_data is a deprecated option, use pass_data", PyVistaDeprecationWarning
++            )
++            pass_data = pass_cell_data
++
+         alg = _vtk.vtkRectilinearGridToTetrahedra()
+-        alg.SetRememberVoxelId(pass_cell_ids or pass_cell_data)
++        alg.SetRememberVoxelId(pass_cell_ids or pass_data)
+         if mixed is not False:
+             if isinstance(mixed, str):
+                 self.cell_data.active_scalars_name = mixed
+@@ -116,16 +133,27 @@ class RectilinearGridFilters:
+         alg.SetInputData(self)
+         _update_alg(alg, progress_bar, 'Converting to tetrahedra')
+         out = _get_output(alg)
+-        if pass_cell_data:
++
++        if pass_data:
+             # algorithm stores original cell ids in active scalars
++            # this does not preserve active scalars, but we need to
++            # keep active scalars until they are renamed
+             for name in self.cell_data:  # type: ignore
+                 if name != out.cell_data.active_scalars_name:
+                     out[name] = self.cell_data[name][out.cell_data.active_scalars]  # type: ignore
+ 
++            for name in self.point_data:  # type: ignore
++                out[name] = self.point_data[name]  # type: ignore
++
+         if alg.GetRememberVoxelId():
+             # original cell_ids are not named and are the active scalars
+             out.cell_data.set_array(
+                 out.cell_data.pop(out.cell_data.active_scalars_name), 'vtkOriginalCellIds'
+             )
+ 
++        if pass_data:
++            # Now reset active scalars in cast the original mesh had data with active scalars
++            association, name = self.active_scalars_info  # type: ignore
++            out.set_active_scalars(name, preference=association)
++
+         return out
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: matplotlib>=3.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (3.7.1)
+Requirement already satisfied: numpy in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (1.25.2)
+Requirement already satisfied: pillow in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (9.5.0)
+Requirement already satisfied: pooch in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (1.7.0)
+Requirement already satisfied: scooby>=0.5.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (0.7.4)
+Requirement already satisfied: vtk in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pyvista==0.40.dev0) (9.4.2)
+Requirement already satisfied: contourpy>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (1.3.0)
+Requirement already satisfied: cycler>=0.10 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (1.4.7)
+Requirement already satisfied: packaging>=20.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (25.0)
+Requirement already satisfied: pyparsing>=2.3.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (3.2.3)
+Requirement already satisfied: python-dateutil>=2.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (2.9.0.post0)
+Requirement already satisfied: importlib-resources>=3.2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib>=3.0.1->pyvista==0.40.dev0) (6.5.2)
+Requirement already satisfied: zipp>=3.1.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from importlib-resources>=3.2.0->matplotlib>=3.0.1->pyvista==0.40.dev0) (3.21.0)
+Requirement already satisfied: six>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from python-dateutil>=2.7->matplotlib>=3.0.1->pyvista==0.40.dev0) (1.17.0)
+Requirement already satisfied: platformdirs>=2.5.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.40.dev0) (4.3.7)
+Requirement already satisfied: requests>=2.19.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pooch->pyvista==0.40.dev0) (2.32.3)
+Requirement already satisfied: charset-normalizer<4,>=2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (3.4.2)
+Requirement already satisfied: idna<4,>=2.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (2.4.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests>=2.19.0->pooch->pyvista==0.40.dev0) (2025.4.26)
+Building wheels for collected packages: pyvista
+  Building editable for pyvista (pyproject.toml): started
+  Building editable for pyvista (pyproject.toml): finished with status 'done'
+  Created wheel for pyvista: filename=pyvista-0.40.dev0-0.editable-py3-none-any.whl size=8684 sha256=090d62a1abbb12c15efbd99aa9b25d2a3786534f1a109970ce6194fff9a79dfc
+  Stored in directory: /tmp/pip-ephem-wheel-cache-dghm47zx/wheels/7d/66/67/70d1ee2124ccf21d601c352e25cdca10f611f7c8b3f9ffb9e4
+Successfully built pyvista
+Installing collected packages: pyvista
+  Attempting uninstall: pyvista
+    Found existing installation: pyvista 0.40.dev0
+    Uninstalling pyvista-0.40.dev0:
+      Successfully uninstalled pyvista-0.40.dev0
+Successfully installed pyvista-0.40.dev0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 461bb5ed5be8c9dda6e9ed765fab3224149d9c62 tests/filters/test_rectilinear_grid.py
+Updated 0 paths from a38a07ac
++ git apply -v -
+Checking patch tests/filters/test_rectilinear_grid.py...
+Applied patch tests/filters/test_rectilinear_grid.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA tests/filters/test_rectilinear_grid.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-7.4.4, pluggy-1.5.0
+rootdir: /testbed
+configfile: pyproject.toml
+plugins: memprof-0.2.0, anyio-4.9.0, cov-4.1.0, pytest_pyvista-0.1.8, hypothesis-6.80.0, xdist-3.3.1
+collected 8 items
+
+tests/filters/test_rectilinear_grid.py FFF.FFFF                          [100%]
+
+=================================== FAILURES ===================================
+____________________________ test_to_tetrahedral[5] ____________________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c398b80)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     0
+
+tetra_per_cell = 5
+
+    @pytest.mark.parametrize('tetra_per_cell', [5, 6, 12])
+    def test_to_tetrahedral(tiny_rectilinear, tetra_per_cell):
+>       tet_grid = tiny_rectilinear.to_tetrahedra(tetra_per_cell=tetra_per_cell)
+
+tests/filters/test_rectilinear_grid.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/filters/rectilinear_grid.py:135: in to_tetrahedra
+    out = _get_output(alg)
+pyvista/core/filters/__init__.py:46: in _get_output
+    data.copy_meta_from(ido, deep=True)
+pyvista/core/dataset.py:1404: in copy_meta_from
+    self.clear_textures()
+pyvista/core/dataset.py:540: in clear_textures
+    self._textures.clear()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UnstructuredGrid (0x7fbd8c398e80)
+  N Cells:    300
+  N Points:   120
+  X Bounds:   0.000e+00, 3.000e+00
+  Y Bounds:   0.000e+00, 3.000e+00
+  Z Bounds:   0.000e+00, 3.000e+00
+  N Arrays:   1
+
+item = '_textures'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'UnstructuredGrid' object has no attribute '_textures'
+
+pyvista/core/dataset.py:132: AttributeError
+____________________________ test_to_tetrahedral[6] ____________________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c2da340)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     0
+
+tetra_per_cell = 6
+
+    @pytest.mark.parametrize('tetra_per_cell', [5, 6, 12])
+    def test_to_tetrahedral(tiny_rectilinear, tetra_per_cell):
+>       tet_grid = tiny_rectilinear.to_tetrahedra(tetra_per_cell=tetra_per_cell)
+
+tests/filters/test_rectilinear_grid.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/filters/rectilinear_grid.py:135: in to_tetrahedra
+    out = _get_output(alg)
+pyvista/core/filters/__init__.py:46: in _get_output
+    data.copy_meta_from(ido, deep=True)
+pyvista/core/dataset.py:1404: in copy_meta_from
+    self.clear_textures()
+pyvista/core/dataset.py:540: in clear_textures
+    self._textures.clear()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UnstructuredGrid (0x7fbd8c2bff40)
+  N Cells:    360
+  N Points:   120
+  X Bounds:   0.000e+00, 3.000e+00
+  Y Bounds:   0.000e+00, 3.000e+00
+  Z Bounds:   0.000e+00, 3.000e+00
+  N Arrays:   1
+
+item = '_textures'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'UnstructuredGrid' object has no attribute '_textures'
+
+pyvista/core/dataset.py:132: AttributeError
+___________________________ test_to_tetrahedral[12] ____________________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c2fe100)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     0
+
+tetra_per_cell = 12
+
+    @pytest.mark.parametrize('tetra_per_cell', [5, 6, 12])
+    def test_to_tetrahedral(tiny_rectilinear, tetra_per_cell):
+>       tet_grid = tiny_rectilinear.to_tetrahedra(tetra_per_cell=tetra_per_cell)
+
+tests/filters/test_rectilinear_grid.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/filters/rectilinear_grid.py:135: in to_tetrahedra
+    out = _get_output(alg)
+pyvista/core/filters/__init__.py:46: in _get_output
+    data.copy_meta_from(ido, deep=True)
+pyvista/core/dataset.py:1404: in copy_meta_from
+    self.clear_textures()
+pyvista/core/dataset.py:540: in clear_textures
+    self._textures.clear()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UnstructuredGrid (0x7fbd8c2fed60)
+  N Cells:    720
+  N Points:   180
+  X Bounds:   0.000e+00, 3.000e+00
+  Y Bounds:   0.000e+00, 3.000e+00
+  Z Bounds:   0.000e+00, 3.000e+00
+  N Arrays:   1
+
+item = '_textures'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'UnstructuredGrid' object has no attribute '_textures'
+
+pyvista/core/dataset.py:132: AttributeError
+__________________________ test_to_tetrahedral_mixed ___________________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c2fee80)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     1
+
+
+    def test_to_tetrahedral_mixed(tiny_rectilinear):
+        data = np.empty(tiny_rectilinear.n_cells, dtype=int)
+        half = tiny_rectilinear.n_cells // 2
+        data[:half] = 5
+        data[half:] = 12
+        tiny_rectilinear['data'] = data
+>       tet_grid = tiny_rectilinear.to_tetrahedra(mixed=True)
+
+tests/filters/test_rectilinear_grid.py:33: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/filters/rectilinear_grid.py:135: in to_tetrahedra
+    out = _get_output(alg)
+pyvista/core/filters/__init__.py:46: in _get_output
+    data.copy_meta_from(ido, deep=True)
+pyvista/core/dataset.py:1404: in copy_meta_from
+    self.clear_textures()
+pyvista/core/dataset.py:540: in clear_textures
+    self._textures.clear()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UnstructuredGrid (0x7fbd8c2fe220)
+  N Cells:    0
+  N Points:   0
+  X Bounds:   1.000e+299, -1.000e+299
+  Y Bounds:   1.000e+299, -1.000e+299
+  Z Bounds:   1.000e+299, -1.000e+299
+  N Arrays:   0
+
+item = '_textures'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'UnstructuredGrid' object has no attribute '_textures'
+
+pyvista/core/dataset.py:132: AttributeError
+----------------------------- Captured stderr call -----------------------------
+2026-11-30 22:40:45.341 (   0.559s) [    7FBDD6393440]vtkRectilinearGridToTet:543    ERR| vtkRectilinearGridToTetrahedra (0x2fa6ff0): Scalars to input Should be set!
+------------------------------ Captured log call -------------------------------
+ERROR    root:errors.py:119 Scalars to input Should be set!
+________________________ test_to_tetrahedral_edge_case _________________________
+
+    def test_to_tetrahedral_edge_case():
+        with pytest.raises(RuntimeError, match='is 1'):
+>           pv.UniformGrid(dimensions=(1, 2, 2)).to_tetrahedra(tetra_per_cell=12)
+
+tests/filters/test_rectilinear_grid.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/grid.py:853: in to_tetrahedra
+    return self.cast_to_rectilinear_grid().to_tetrahedra(*args, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UniformGrid (0x7fbd8c2feb80)
+  N Cells:      1
+  N Points:     4
+  X Bounds:     0.000e+00, 0.000e+00
+  Y Bounds:     ...ds:     0.000e+00, 1.000e+00
+  Dimensions:   1, 2, 2
+  Spacing:      1.000e+00, 1.000e+00, 1.000e+00
+  N Arrays:     0
+
+
+    def cast_to_rectilinear_grid(self) -> 'RectilinearGrid':
+        """Cast this uniform grid to a rectilinear grid.
+    
+        Returns
+        -------
+        pyvista.RectilinearGrid
+            This uniform grid as a rectilinear grid.
+    
+        """
+    
+        def gen_coords(i):
+            coords = (
+                np.cumsum(np.insert(np.full(self.dimensions[i] - 1, self.spacing[i]), 0, 0))
+                + self.origin[i]
+            )
+            return coords
+    
+        xcoords = gen_coords(0)
+        ycoords = gen_coords(1)
+        zcoords = gen_coords(2)
+        grid = pyvista.RectilinearGrid(xcoords, ycoords, zcoords)
+>       grid.point_data.update(self.point_data)
+E       AttributeError: 'PointData' object has no attribute 'update'
+
+pyvista/core/grid.py:807: AttributeError
+______________________ test_to_tetrahedral_pass_cell_ids _______________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c1b7b80)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     0
+
+
+    def test_to_tetrahedral_pass_cell_ids(tiny_rectilinear):
+>       tet_grid = tiny_rectilinear.to_tetrahedra(pass_cell_ids=False, pass_data=False)
+
+tests/filters/test_rectilinear_grid.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/filters/rectilinear_grid.py:135: in to_tetrahedra
+    out = _get_output(alg)
+pyvista/core/filters/__init__.py:46: in _get_output
+    data.copy_meta_from(ido, deep=True)
+pyvista/core/dataset.py:1404: in copy_meta_from
+    self.clear_textures()
+pyvista/core/dataset.py:540: in clear_textures
+    self._textures.clear()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = UnstructuredGrid (0x7fbd8c1b7d60)
+  N Cells:    300
+  N Points:   120
+  X Bounds:   0.000e+00, 3.000e+00
+  Y Bounds:   0.000e+00, 3.000e+00
+  Z Bounds:   0.000e+00, 3.000e+00
+  N Arrays:   0
+
+item = '_textures'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'UnstructuredGrid' object has no attribute '_textures'
+
+pyvista/core/dataset.py:132: AttributeError
+______________________ test_to_tetrahedral_pass_cell_data ______________________
+
+tiny_rectilinear = RectilinearGrid (0x7fbd8c189e20)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     2
+
+
+    def test_to_tetrahedral_pass_cell_data(tiny_rectilinear):
+        # test that data isn't passed
+        tiny_rectilinear["cell_data"] = np.ones(tiny_rectilinear.n_cells)
+        tiny_rectilinear["point_data"] = np.arange(tiny_rectilinear.n_points)
+>       tiny_rectilinear.set_active_scalars("cell_data")
+
+tests/filters/test_rectilinear_grid.py:63: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pyvista/core/dataset.py:623: in set_active_scalars
+    self._last_active_scalars_name = self.active_scalars_info.name
+pyvista/core/dataset.py:132: in __getattr__
+    return super().__getattribute__(item)
+pyvista/core/dataset.py:166: in active_scalars_info
+    field, name = self._active_scalars_info
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = RectilinearGrid (0x7fbd8c189e20)
+  N Cells:      60
+  N Points:     120
+  X Bounds:     0.000e+00, 3.000e+00
+  Y Bounds:     0.000e+00, 3.000e+00
+  Z Bounds:     0.000e+00, 3.000e+00
+  Dimensions:   4, 5, 6
+  N Arrays:     2
+
+item = '_active_scalars_info'
+
+    def __getattr__(self, item) -> Any:
+        """Get attribute from base class if not found."""
+>       return super().__getattribute__(item)
+E       AttributeError: 'RectilinearGrid' object has no attribute '_active_scalars_info'
+
+pyvista/core/dataset.py:132: AttributeError
+==================================== PASSES ====================================
+========================= memory consumption estimates =========================
+tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed      - 4.2 MB
+tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case  - 504.0 KB
+=========================== short test summary info ============================
+PASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_raise
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[5] - Attri...
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[6] - Attri...
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[12] - Attr...
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed - At...
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_ids
+FAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_data
+========================= 7 failed, 1 passed in 0.18s ==========================
+>>>>> Test Exit Code: 1
++ SWEBENCH_TEST_EXIT_CODE=1
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 1'
++ git checkout 461bb5ed5be8c9dda6e9ed765fab3224149d9c62 tests/filters/test_rectilinear_grid.py
+Updated 1 path from a38a07ac

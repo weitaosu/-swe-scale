@@ -1,0 +1,22 @@
+{
+  "functional_grade": 50.0,
+  "target_count": 2,
+  "target_passed": 1,
+  "family_pass_fractions": {
+    "test_study_container_datetime.py::test_list": 1,
+    "test_study_container_datetime.py::test_tuple": 0
+  },
+  "targets": {
+    "test_study_container_datetime.py::test_list": {
+      "before": "FAILED",
+      "after": "PASSED"
+    },
+    "test_study_container_datetime.py::test_tuple": {
+      "before": "FAILED",
+      "after": "FAILED"
+    }
+  },
+  "regression_counts": {},
+  "regression_cases": {},
+  "regression_pass_fraction": null
+}

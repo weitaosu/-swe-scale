@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-2625/prepared.json"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development_partial_calibrate/20261130T235807-e8108af8/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development_partial_calibrate/20261130T235807-e8108af8/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 33.50319295400186
+}

@@ -1,0 +1,388 @@
+{
+  "context_retention_passed": true,
+  "api_errors": [],
+  "episodes": {
+    "base": {
+      "requests": 7,
+      "completion_tokens": 375,
+      "windowed_requests": 0,
+      "tool_functions": {
+        "str_replace_editor": 6
+      },
+      "editor_commands": {
+        "create": 1,
+        "str_replace": 5
+      },
+      "first_actions": [
+        "<function=str_replace_editor>\n<parameter=command>create</parameter>\n<parameter=path>/workspace/scaling.py</parameter>\n<parameter=file_text>\nimport numpy as np\n\ndef wvm(irradiance):\n    # Implement the Wavelet Variability Model here\n    pass\n</parameter>\n</function",
+        "",
+        "<function=str_replace_editor>\n<parameter=command>str_replace</parameter>\n<parameter=path>/workspace/scaling.py</parameter>\n<parameter=old_str>pass</parameter>\n<parameter=new_str>print(\"Wavelet Variability Model implemented\")</parameter>\n</function"
+      ],
+      "status": "graded",
+      "resolved": false,
+      "agent_error": "Agent got stuck in a loop",
+      "patch_characters": 0
+    },
+    "adapter": {
+      "requests": 30,
+      "completion_tokens": 1702,
+      "windowed_requests": 28,
+      "tool_functions": {
+        "str_replace_editor": 29,
+        "execute_bash": 1
+      },
+      "editor_commands": {
+        "view": 29
+      },
+      "first_actions": [
+        "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pvlib__pvlib-python__0.6</parameter>\n</function",
+        "<function=str_replace_editor>\n<parameter=command>view</parameter>\n<parameter=path>/workspace/pvlib__pvlib-python__0.6/pvlib/irradiance.py</parameter>\n</function",
+        "<function=execute_bash>\n<parameter=command>\ncd /workspace/pvlib__pvlib-python__0.6/pvlib\ngrep -n 'def get_extra_radiation' irradiance.py\n</parameter>\n</function"
+      ],
+      "status": "graded",
+      "resolved": false,
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "patch_characters": 0
+    }
+  },
+  "request_audits": [
+    {
+      "request_id": "b88d9dbbe350451f98a3d76e316b79bf",
+      "condition": "base",
+      "input_tokens": 3694,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": false
+    },
+    {
+      "request_id": "8ccac15f21bf4e3b98f957b99ac0724e",
+      "condition": "base",
+      "input_tokens": 3786,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": false
+    },
+    {
+      "request_id": "c81146931e3a4dbea24d40d4d2801537",
+      "condition": "base",
+      "input_tokens": 3846,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": false
+    },
+    {
+      "request_id": "6ed1425fac8947be832a4fc3fe4b4141",
+      "condition": "base",
+      "input_tokens": 4021,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": false
+    },
+    {
+      "request_id": "39c49fadf050466eab1a6f9ae25fe6b6",
+      "condition": "base",
+      "input_tokens": 4204,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": false
+    },
+    {
+      "request_id": "c8408d62f35a4b02bdaebbe4daf278af",
+      "condition": "base",
+      "input_tokens": 4387,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": false
+    },
+    {
+      "request_id": "96e71a8a7ea745f390ce08552225e182",
+      "condition": "base",
+      "input_tokens": 4570,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": false
+    },
+    {
+      "request_id": "cc172e1e2d1446c0a7c1749ffd4c3222",
+      "condition": "adapter",
+      "input_tokens": 3694,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": false
+    },
+    {
+      "request_id": "ca1e153f3f0448af932b5dfa159a814f",
+      "condition": "adapter",
+      "input_tokens": 4868,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": false
+    },
+    {
+      "request_id": "8bc753a270be43fc8c1e4f366b621b5b",
+      "condition": "adapter",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": true
+    },
+    {
+      "request_id": "c7989782a6ff4202915314fa7d08e970",
+      "condition": "adapter",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": true
+    },
+    {
+      "request_id": "c25c67fcaf87490993c465effbe8d2f5",
+      "condition": "adapter",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "9d0f8b7c668843d98297a3361458e3c0",
+      "condition": "adapter",
+      "input_tokens": 6143,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "ddbcc0b33e9946dc81b402c470922d74",
+      "condition": "adapter",
+      "input_tokens": 6144,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "a435aad008e14ea794cf64759d1bd89b",
+      "condition": "adapter",
+      "input_tokens": 5079,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": true
+    },
+    {
+      "request_id": "11b9eb7a3b8d40129af6a4abc9efeea3",
+      "condition": "adapter",
+      "input_tokens": 5418,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": true
+    },
+    {
+      "request_id": "72eece35e44249e5af1009768a51d9d1",
+      "condition": "adapter",
+      "input_tokens": 5747,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": true
+    },
+    {
+      "request_id": "b63c0851fd0f436caa3110a1542af882",
+      "condition": "adapter",
+      "input_tokens": 6053,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": true
+    },
+    {
+      "request_id": "88de2d7a6cd5487c92a05be2e09e0c12",
+      "condition": "adapter",
+      "input_tokens": 5944,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": true
+    },
+    {
+      "request_id": "7feb40ae1de34c1084e1a1a581af6b6a",
+      "condition": "adapter",
+      "input_tokens": 6003,
+      "input_limit": 6144,
+      "recent_compact_results": 0,
+      "compact_results_preserved": 0,
+      "window_changed": true
+    },
+    {
+      "request_id": "76f772b3438c49c191ed849765b8eee9",
+      "condition": "adapter",
+      "input_tokens": 5960,
+      "input_limit": 6144,
+      "recent_compact_results": 1,
+      "compact_results_preserved": 1,
+      "window_changed": true
+    },
+    {
+      "request_id": "d69d63725c9e46398657ec338e44f107",
+      "condition": "adapter",
+      "input_tokens": 5819,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "0bf6bd6a5edb4fb8878ee0bc00e3f27c",
+      "condition": "adapter",
+      "input_tokens": 6045,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "d47ef4133eb0498bb76d88edde4d4de2",
+      "condition": "adapter",
+      "input_tokens": 5918,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "9beb33d825534aedbc3966cbc4aa3e5e",
+      "condition": "adapter",
+      "input_tokens": 5833,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "50cfdf96bfd9489e8beadae3773830ab",
+      "condition": "adapter",
+      "input_tokens": 6112,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "6095692ab4164988a446ff2cd154953d",
+      "condition": "adapter",
+      "input_tokens": 6072,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "bb9861e6e329453c88395948955a6e7e",
+      "condition": "adapter",
+      "input_tokens": 6004,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "02e342e2e1f348998fba712c6a0212c5",
+      "condition": "adapter",
+      "input_tokens": 5904,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "5e3befbf72594f4bba185d122d9a9dc3",
+      "condition": "adapter",
+      "input_tokens": 5923,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "75d9ba5c139c4c859b345cf141dfd818",
+      "condition": "adapter",
+      "input_tokens": 5959,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "f9ee38f625da4398807f192170e35971",
+      "condition": "adapter",
+      "input_tokens": 6022,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "0dc58d046c334e4890d85fd79ff30dd5",
+      "condition": "adapter",
+      "input_tokens": 6046,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "acf0a9487f77419ebabde63991afd59e",
+      "condition": "adapter",
+      "input_tokens": 6055,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "b5039b5badc548929820edf2387033e3",
+      "condition": "adapter",
+      "input_tokens": 5983,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "7b23a5e240934357ac4eb8c3ebe3e890",
+      "condition": "adapter",
+      "input_tokens": 6036,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    },
+    {
+      "request_id": "23f6a6271b9d4097b8bc1f8d1a7a8708",
+      "condition": "adapter",
+      "input_tokens": 6042,
+      "input_limit": 6144,
+      "recent_compact_results": 2,
+      "compact_results_preserved": 2,
+      "window_changed": true
+    }
+  ],
+  "adapter_sha256": "bb291c3a3fbbabaeba7e8f862f58a5865937738b1b97324a9a82c49225acdf2f",
+  "base_revision": "2e1fd397ee46e1388853d2af2c993145b0f1098a",
+  "reference_gold_control": "results/benchmark_gold_control/20261129T225118-02fd0692/grade_validation.json",
+  "scope": "One real-model paired pvlib-807 diagnostic; not a complete development benchmark",
+  "limitation": "Context correctness does not imply issue-solving ability; no assertion of equivalent CUDA outputs across hosts"
+}

@@ -1,0 +1,13 @@
+{
+  "args": [
+    "docker",
+    "image",
+    "inspect",
+    "cs6158/pvlib__pvlib-python-1782-numpy-1.26.4"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224304-266eade1/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224304-266eade1/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.25605704599729506
+}

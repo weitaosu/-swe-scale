@@ -1,0 +1,40 @@
+{
+  "instance_id": "marshmallow-code__marshmallow-1229",
+  "condition": "base",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-3B-Instruct-base",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261130T224451-ce9d7375/predictions.jsonl",
+  "agent_error": "RuntimeError: Maximum error retries reached for instance marshmallow-code__marshmallow-1229",
+  "agent_run": "results/benchmark_agent/20261130T224451-ce9d7375",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "base_image": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_r6pbble2nzmsg9ro_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:145d63ea4720fcdc56a4bfbd48894e710b829abb4e40d83d2d620e9ffcd23bf1",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:f6743fb2fa916dde4e0ab14859f51774ab4dcd3af36043b7e0e61fe6265e13d1",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229@sha256:3ea6d8d3b8ad25509c6058af273c8f7e1703c5584cae8516d16c02639d5253b6"
+    ],
+    "gold_control": "results/benchmark_gold_control/20261130T221045-33f6d407",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T221124-68cdebb3",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T221145-5df4e2cc",
+    "reused_preparation": {
+      "source": "results/partial_v1_15b/development20/tasks/marshmallow-code__marshmallow-1229/prepared.json",
+      "source_sha256": "7d2a951253bd26a9b9bc61d2984883aa679497602de058f44bc8eefd0ca01789",
+      "review_run": "results/benchmark_preparation_reuse/20261130T223426-9abacbde",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T225523-de00f839"
+}

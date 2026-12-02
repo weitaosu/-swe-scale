@@ -1,32 +1,66 @@
 # NERSC 3B baseline and LoRA evaluation
 
-## Context continuity correction: start with 1.5B
+## Current agent protocol: prompt, edit transport and clean patch export
 
-The corrected policy is `history-window-v2`, still at 8K total context. It
+Use the checked installer **between runs**, on the CPU worker. Keep any active
+study on its original source snapshot through grading. New predictions require
+a new state and new token ledgers; the frozen task list and model weights stay
+the same. In the updated source checkout, run:
+
+```bash
+python3 "$HOME/swe-study-source/deliverables/nersc_evaluation_patch.py" \
+  --root "$SCRATCH/swe-study-a100"
+cd "$SCRATCH/swe-study-a100"
+source cloud/nersc/container_env.sh
+.envs/agent/bin/python scripts/validate_context_window.py
+```
+
+The CPU check exercises the actual prompt builder and XML editor conversion.
+New rollouts omit the unrelated web-app demonstration and keyword-triggered
+microagents. Only files inside the issue's repository are collected. In a
+fresh container, preparation and every agent episode check the Git tree that
+`git add -A` would export *before inference*. A clean SQLFluff starting diff is
+particularly important: older images add 2,532 inherited mode changes.
+
+For a one-task paired development diagnostic use, for example,
+`STATE=results/benchmark_15b_checkout_prompt_v1` and
+`ADAPTER=checkpoints/cloud/qwen-1.5b-32k-61871419`. On CPU:
+
+```bash
+.envs/eval/bin/python scripts/cloud_benchmark.py prepare \
+  --adapter "$ADAPTER" --state "$STATE" --instance-id pydicom__pydicom-1048
+```
+
+Use the paired server and tunnel procedure below with **`$STATE/development/task_budgets.jsonl`**
+and **`$STATE/development/token_ledgers`** on the GPU (set `STATE` and `ADAPTER`
+in that shell as well). Then on CPU, with `BASE_URL` set to that tunnel's `/v1`:
+
+```bash
+for stage in predict grade summary; do
+  .envs/eval/bin/python scripts/cloud_benchmark.py "$stage" \
+    --adapter "$ADAPTER" --state "$STATE" --instance-id pydicom__pydicom-1048 \
+    --base-url "$BASE_URL" || break
+done
+```
+
+This grades one of the five frozen tasks. Complete the other four under the
+same protocol for a new five-task score. See the [agent audit](../BENCHMARK_AGENT_AUDIT.md).
+
+## Historical context-window-v2 rollout
+
+The context policy is `history-window-v2`, still at 8K total context. It
 preserves recent small command results when a subsequent file read is large.
 Use a fresh study; old predictions and token ledgers remain historical records.
 This correction does not guarantee successful model solutions. Start with the
 saved-request replay below, which requires no GPU and changes no old results.
 
-On the current CPU node, after stopping any benchmark command that is still
-running, install the focused update:
+For a read-only comparison with the historical requests, use the full installer
+above first. The former context-only file list predates the shared prompt and
+checkout helpers. On the CPU node:
 
 ```bash
 (
   set -e
-  git -C "$HOME/swe-study-source" pull --ff-only origin main
-  python3 "$HOME/swe-study-source/deliverables/nersc_evaluation_patch.py" \
-    --root "$SCRATCH/swe-study-a100" \
-    --only src/swe_study/context_window.py \
-    --only src/swe_study/serving.py \
-    --only scripts/cloud.py \
-    --only configs/agent.yaml \
-    --only scripts/validate_context_window.py \
-    --only scripts/replay_context_window.py \
-    --only tests/test_context_window.py \
-    --only tests/test_cloud_benchmark.py \
-    --only cloud/EVALUATION_NERSC.md \
-    --only BENCHMARK_AGENT_AUDIT.md
   cd "$SCRATCH/swe-study-a100"
   source cloud/nersc/env.sh
   .envs/agent/bin/python scripts/replay_context_window.py \
@@ -449,7 +483,9 @@ executable-bit differences with identical source blobs. The check permits only
 `100644`/`100755` transitions whose blob IDs match, records their counts and raw
 diff hashes in `checkout.json`, and still rejects changed source, added/deleted
 paths, symlink/type changes and changed staged files. Setup commit IDs may differ.
-No checkout files or Git state are rewritten by this check.
+The inspection alone is read-only. Before a model turn, the export check in the
+fresh container also normalizes verified setup modes and checks the staged tree
+against the frozen tree.
 
 The first frozen task is `pvlib__pvlib-python-807`. Historical pvlib images failed
 under NumPy 2 in the workstation check. If its gold control fails with that same

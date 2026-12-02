@@ -1,0 +1,24 @@
+{
+  "run_id": "20261129T230723-be25208f",
+  "stage": "native_inventory",
+  "started_at": "2026-11-29T23:07:23.998690+00:00",
+  "status": "passed",
+  "config": {
+    "reason": "Inventory after the owned local GPU test server stopped"
+  },
+  "config_sha256": "61dc2cb8b904421f2daf775f286f59ac4dbae7e79672d0764efb54bfec23ed35",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    ".cache/tmp/inventory_after_gpu.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 3395,
+  "parent_pid": 3394,
+  "condition_id": null,
+  "source_snapshot_sha256": "b93aa86cedc79cdf819fd36768d04954fef05efac723115cdd5b1d390ed64379",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T23:07:28.658136+00:00",
+  "elapsed_seconds": 3.382444683000358
+}

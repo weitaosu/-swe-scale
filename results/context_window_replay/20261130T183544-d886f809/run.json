@@ -1,0 +1,26 @@
+{
+  "run_id": "20261130T183544-d886f809",
+  "stage": "context_window_replay",
+  "started_at": "2026-11-30T18:35:44.086751+00:00",
+  "status": "passed",
+  "config": {
+    "server_run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/context-replay-20261130T183510-a3a0268a"
+  },
+  "config_sha256": "479a15b19a7c94260ebaec4a69639f0ecc955c4a3798d7ae0f0de3eafa0424cc",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/replay_context_window.py",
+    "--server-run",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/context-replay-20261130T183510-a3a0268a"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 36016,
+  "parent_pid": 35727,
+  "condition_id": null,
+  "source_snapshot_sha256": "842135dba260c4aa3ca7d316d841f4395b107b0f14349e6f083d8f73ac7015f6",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T18:35:50.203062+00:00",
+  "elapsed_seconds": 5.309929842999736
+}

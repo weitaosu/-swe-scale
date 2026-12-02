@@ -1,0 +1,8 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.marshmallow-code_s_marshmallow-1359": "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1359:latest"
+  },
+  "runtime_images": {},
+  "container_prefix": "openhands-runtime-cs6158-20261130T220650-13dea0cf",
+  "gold_material_exposed": false
+}

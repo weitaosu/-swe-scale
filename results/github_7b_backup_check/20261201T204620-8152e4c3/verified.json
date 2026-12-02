@@ -1,0 +1,17 @@
+{
+  "commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125",
+  "remote_files": {
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1/adapter_config.json": {
+      "bytes": 1099,
+      "sha256": "25da06ceb3bf7fbc1700231c584c645785a1d6a679f005b3f644b6ec66821aa0"
+    },
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1/adapter_model.safetensors": {
+      "bytes": 161533192,
+      "sha256": "d569190773a1a634a4434caec333ff005979a11d6cb47e4e4c0a71b5c10e5394"
+    },
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1/experiment.json": {
+      "bytes": 30318,
+      "sha256": "42e3166187f1d0639304b67b1bf7b34e69b77ff898afc24eb8c3fc32c011fbd6"
+    }
+  }
+}

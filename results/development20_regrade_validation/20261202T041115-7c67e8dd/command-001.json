@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/partial_report.py",
+    "report",
+    "--tool-guide-v2"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_regrade_validation/20261202T041115-7c67e8dd/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_regrade_validation/20261202T041115-7c67e8dd/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 23.779457190001267
+}

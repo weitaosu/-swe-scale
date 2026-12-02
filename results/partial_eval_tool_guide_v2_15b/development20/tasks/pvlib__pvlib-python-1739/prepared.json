@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "instance_id": "pvlib__pvlib-python-1739",
+  "base_image": "cs6158/pvlib__pvlib-python-1739-numpy-1.26.4",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_44p3evwvu86qsdkt_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:0821d16b91e046e6c1c4e2e5dd12e6ae5a41fdad010f627b190ee7d61ba01bcd",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+  "base_image_id": "sha256:8e933d8f46458fc73414820325acd5a2c2f4261af3b3593b88ce7274a7a662ea",
+  "base_repo_digests": [],
+  "gold_control": "results/benchmark_gold_control/20261130T225050-22f91c5e",
+  "gold_passed": true,
+  "blank_control": "results/benchmark_blank_control/20261130T225137-2235938a",
+  "new_image_ids": [],
+  "runtime_run": "results/benchmark_runtime_prepare/20261130T225206-153eceae",
+  "reused_preparation": {
+    "source": "results/partial_v1_15b/development20/tasks/pvlib__pvlib-python-1739/prepared.json",
+    "source_sha256": "2cd40b44801b37b237d4c251ed566ca4bb753abd6ef0afb80c1f0fde49704d3e",
+    "review_run": "results/benchmark_preparation_reuse/20261201T193829-530f1e8e",
+    "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+  }
+}

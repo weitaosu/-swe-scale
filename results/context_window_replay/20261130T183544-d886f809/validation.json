@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "policy": "history-window-v2",
+  "server_run": ".cache/tmp/context-replay-20261130T183510-a3a0268a",
+  "events_read_sha256": "6693545851013ae1bfb4c0d7227c6e17f600ac356f2f842f9fc2acccfecfcb0a",
+  "partial_final_lines_skipped": 0,
+  "summary": {
+    "requests": 3,
+    "improved_recent_observation_retention": 3,
+    "reduced_recent_observation_retention": 0
+  },
+  "requests": [
+    {
+      "request_id": "fixture-0",
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "original_prompt_tokens": 11492,
+      "old_prompt_tokens": 6144,
+      "new_prompt_tokens": 6144,
+      "old_dropped_messages": 2,
+      "new_dropped_messages": 0,
+      "recent_compact_observations": 1,
+      "old_compact_kept": 0,
+      "new_compact_kept": 1,
+      "retained_exchanges": 2,
+      "clipped_messages": [
+        {
+          "message_index": 5,
+          "original_tokens": 9615,
+          "retained_content_tokens": 4245,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        }
+      ]
+    },
+    {
+      "request_id": "fixture-1",
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "original_prompt_tokens": 21213,
+      "old_prompt_tokens": 6144,
+      "new_prompt_tokens": 6143,
+      "old_dropped_messages": 6,
+      "new_dropped_messages": 0,
+      "recent_compact_observations": 1,
+      "old_compact_kept": 0,
+      "new_compact_kept": 1,
+      "retained_exchanges": 4,
+      "clipped_messages": [
+        {
+          "message_index": 5,
+          "original_tokens": 9615,
+          "retained_content_tokens": 2069,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        },
+        {
+          "message_index": 9,
+          "original_tokens": 9615,
+          "retained_content_tokens": 2069,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        }
+      ]
+    },
+    {
+      "request_id": "fixture-2",
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "original_prompt_tokens": 30934,
+      "old_prompt_tokens": 6144,
+      "new_prompt_tokens": 6140,
+      "old_dropped_messages": 10,
+      "new_dropped_messages": 0,
+      "recent_compact_observations": 1,
+      "old_compact_kept": 0,
+      "new_compact_kept": 1,
+      "retained_exchanges": 6,
+      "clipped_messages": [
+        {
+          "message_index": 5,
+          "original_tokens": 9615,
+          "retained_content_tokens": 1343,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        },
+        {
+          "message_index": 9,
+          "original_tokens": 9615,
+          "retained_content_tokens": 1343,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        },
+        {
+          "message_index": 13,
+          "original_tokens": 9615,
+          "retained_content_tokens": 1343,
+          "original_content_sha256": "21fd0fd9c5a18cdf4a6ee994c537fe5767f7c9fd1cc2a59698e054e3983a1b10"
+        }
+      ]
+    }
+  ],
+  "scope": "Saved requests with real local tokenizer; no inference, scores, predictions or token ledgers changed",
+  "limitation": "Offline retention check; later model actions would differ under the new policy"
+}

@@ -1,0 +1,15 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/run_development20.py",
+    "--size",
+    "15b",
+    "--instance-id",
+    "pvlib__pvlib-python-1048"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/verify_corrected_anchor_inference/20261201T192752-34f1e27a/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/verify_corrected_anchor_inference/20261201T192752-34f1e27a/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 552.9923173980001
+}

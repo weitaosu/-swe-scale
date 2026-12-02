@@ -1,0 +1,1127 @@
+[
+  {
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 6,
+      "decoded_tool_actions": 6,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": [],
+      "observed_reproduction_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 2249,
+    "episode_seconds": 137.13059335899993,
+    "agent_run": "results/benchmark_agent/20261201T191740-c824720b",
+    "grader": "results/benchmark_grade/20261201T192310-171dd2c1",
+    "calibration": "results/partial_control/20261130T221330-958e3d85/observed.json",
+    "base_image_id": "sha256:06f3189be5a07bae6bbf6ae0f40c3bc755fd4a295eec4792529837d9fef6805d",
+    "runtime_image_id": "sha256:6731df751f1733b88f014262d660cb943a9bd3b32c1ae06b8db864e93897f9d3",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/test_fields.py::TestParentAndName::test_datetime_list_inner_format": 0
+    },
+    "targets": {
+      "tests/test_fields.py::TestParentAndName::test_datetime_list_inner_format": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 76
+    },
+    "regression_cases": {
+      "tests/test_fields.py::test_field_aliases[Integer-Integer]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[String-String]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Boolean-Boolean]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Url-Url]": "PASSED",
+      "tests/test_fields.py::TestField::test_repr": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_mapping_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_dict_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[required-Missing": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[null-Field": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[custom-Custom": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[validator_failed-Invalid": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[required-Missing": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[null-Field": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[custom-Custom": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[validator_failed-Invalid": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error_key_doesnt_exist": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 1,
+    "supplemental": {
+      "functional_grade": 0,
+      "target_count": 2,
+      "target_passed": 0,
+      "family_pass_fractions": {
+        "test_study_container_datetime.py::test_list": 0,
+        "test_study_container_datetime.py::test_tuple": 0
+      },
+      "targets": {
+        "test_study_container_datetime.py::test_list": {
+          "before": "FAILED",
+          "after": "FAILED"
+        },
+        "test_study_container_datetime.py::test_tuple": {
+          "before": "FAILED",
+          "after": "FAILED"
+        }
+      },
+      "regression_counts": {},
+      "regression_cases": {},
+      "regression_pass_fraction": null,
+      "evidence": "results/partial_control/20261130T221356-ba6e89af/observed.json"
+    },
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": [],
+      "observed_reproduction_commands": [
+        {
+          "command": "python /workspace/reproduce_error.py",
+          "script": "/workspace/reproduce_error.py",
+          "action_id": 7,
+          "exit_code": 1
+        }
+      ]
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 2157,
+    "episode_seconds": 195.55667750299995,
+    "agent_run": "results/benchmark_agent/20261201T191954-11133681",
+    "grader": "results/benchmark_grade/20261201T192343-e4f41108",
+    "calibration": "results/partial_control/20261130T221330-958e3d85/observed.json",
+    "base_image_id": "sha256:06f3189be5a07bae6bbf6ae0f40c3bc755fd4a295eec4792529837d9fef6805d",
+    "runtime_image_id": "sha256:6731df751f1733b88f014262d660cb943a9bd3b32c1ae06b8db864e93897f9d3",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/test_fields.py::TestParentAndName::test_datetime_list_inner_format": 0
+    },
+    "targets": {
+      "tests/test_fields.py::TestParentAndName::test_datetime_list_inner_format": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 76
+    },
+    "regression_cases": {
+      "tests/test_fields.py::test_field_aliases[Integer-Integer]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[String-String]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Boolean-Boolean]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Url-Url]": "PASSED",
+      "tests/test_fields.py::TestField::test_repr": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_mapping_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_dict_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[required-Missing": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[null-Field": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[custom-Custom": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error[validator_failed-Invalid": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[required-Missing": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[null-Field": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[custom-Custom": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail[validator_failed-Invalid": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_make_error_key_doesnt_exist": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 1,
+    "supplemental": {
+      "functional_grade": 0,
+      "target_count": 2,
+      "target_passed": 0,
+      "family_pass_fractions": {
+        "test_study_container_datetime.py::test_list": 0,
+        "test_study_container_datetime.py::test_tuple": 0
+      },
+      "targets": {
+        "test_study_container_datetime.py::test_list": {
+          "before": "FAILED",
+          "after": "FAILED"
+        },
+        "test_study_container_datetime.py::test_tuple": {
+          "before": "FAILED",
+          "after": "FAILED"
+        }
+      },
+      "regression_counts": {},
+      "regression_cases": {},
+      "regression_pass_fraction": null,
+      "evidence": "results/partial_control/20261130T221356-ba6e89af/observed.json"
+    },
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 4,
+      "decoded_tool_actions": 4,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": [],
+      "observed_reproduction_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 219,
+    "episode_seconds": 72.58740466500012,
+    "agent_run": "results/benchmark_agent/20261201T192428-6e137f90",
+    "grader": "results/benchmark_grade/20261201T192821-15953423",
+    "calibration": "results/partial_control/20261130T221642-81c894d3/observed.json",
+    "base_image_id": "sha256:f6743fb2fa916dde4e0ab14859f51774ab4dcd3af36043b7e0e61fe6265e13d1",
+    "runtime_image_id": "sha256:145d63ea4720fcdc56a4bfbd48894e710b829abb4e40d83d2d620e9ffcd23bf1",
+    "functional_grade": 0,
+    "target_count": 8,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested": 0,
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested": 0,
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested": 0,
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested": 0
+    },
+    "targets": {
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 61
+    },
+    "regression_cases": {
+      "tests/test_fields.py::test_field_aliases[Integer-Integer]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[String-String]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Boolean-Boolean]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Url-Url]": "PASSED",
+      "tests/test_fields.py::TestField::test_repr": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_number_fields_prohbits_boolean": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_dict_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[LocalDateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 8,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": [],
+      "observed_reproduction_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 1774,
+    "episode_seconds": 163.09704696300014,
+    "agent_run": "results/benchmark_agent/20261201T192540-4d891b63",
+    "grader": "results/benchmark_grade/20261201T192841-8858c2da",
+    "calibration": "results/partial_control/20261130T221642-81c894d3/observed.json",
+    "base_image_id": "sha256:f6743fb2fa916dde4e0ab14859f51774ab4dcd3af36043b7e0e61fe6265e13d1",
+    "runtime_image_id": "sha256:145d63ea4720fcdc56a4bfbd48894e710b829abb4e40d83d2d620e9ffcd23bf1",
+    "functional_grade": 0,
+    "target_count": 8,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested": 0,
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested": 0,
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested": 0,
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested": 0
+    },
+    "targets": {
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      },
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 61
+    },
+    "regression_cases": {
+      "tests/test_fields.py::test_field_aliases[Integer-Integer]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[String-String]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Boolean-Boolean]": "PASSED",
+      "tests/test_fields.py::test_field_aliases[Url-Url]": "PASSED",
+      "tests/test_fields.py::TestField::test_repr": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed": "PASSED",
+      "tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set": "PASSED",
+      "tests/test_fields.py::TestField::test_number_fields_prohbits_boolean": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_simple_field_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_list_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestParentAndName::test_dict_root_inheritance": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[LocalDateTime]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]": "PASSED",
+      "tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages": "PASSED",
+      "tests/test_fields.py::TestErrorMessages::test_fail": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]": "PASSED",
+      "tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]": "PASSED",
+      "tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 8,
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  }
+]

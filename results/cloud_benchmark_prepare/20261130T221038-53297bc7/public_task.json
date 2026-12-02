@@ -1,0 +1,16 @@
+[
+  {
+    "environment_setup_commit": "8b3a32614fd4a74e93e9a63a042e74c1fea34466",
+    "base_commit": "456bacbbead4fa30a1a82892c9446ac9efb8055b",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "created_at": "2019-06-04T07:29:21Z",
+    "version": "3.0",
+    "problem_statement": "`only` argument inconsistent between Nested(S, many=True) and List(Nested(S))\n```python\r\nfrom pprint import pprint\r\n\r\nfrom marshmallow import Schema\r\nfrom marshmallow.fields import Integer, List, Nested, String\r\n\r\n\r\nclass Child(Schema):\r\n    name = String()\r\n    age = Integer()\r\n\r\n\r\nclass Family(Schema):\r\n    children = List(Nested(Child))\r\n\r\n\r\nclass Family2(Schema):\r\n    children = Nested(Child, many=True)\r\n\r\nfamily = {'children':[\r\n    {'name': 'Tommy', 'age': 12},\r\n    {'name': 'Lily', 'age': 15},\r\n]}\r\n\r\npprint(Family( only=['children.name']).dump(family).data)\r\npprint(Family2( only=['children.name']).dump(family).data)\r\n```\r\nreturns\r\n```\r\n{'children': [{'age': 12, 'name': 'Tommy'}, {'age': 15, 'name': 'Lily'}]}\r\n{'children': [{'name': 'Tommy'}, {'name': 'Lily'}]}\r\n```\r\n\r\ntested with marshmallow 2.15.4\r\n\r\nThe same applies to `exclude` argument.\n",
+    "patch": "",
+    "test_patch": "",
+    "hints_text": "",
+    "PASS_TO_PASS": "[]",
+    "FAIL_TO_PASS": "[]"
+  }
+]

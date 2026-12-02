@@ -1,0 +1,28 @@
+{
+  "run_id": "20261130T231034-0e095cf3",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T23:10:34.440598+00:00",
+  "status": "passed",
+  "config": {
+    "prepared": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pydicom__pydicom-811/prepared.json",
+    "extra": null,
+    "episode": null
+  },
+  "config_sha256": "c48941c3e2cab0c373e864591344c71ce975769dc4a9fd1273bddd84739486fe",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pydicom__pydicom-811/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 199170,
+  "parent_pid": 199086,
+  "condition_id": null,
+  "source_snapshot_sha256": "30afe499341d4f7cc2b5c81c2979d2c5ef3b4660e7a9a5a04f66526b42b5da19",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:10:53.424038+00:00",
+  "elapsed_seconds": 17.357528635999188
+}

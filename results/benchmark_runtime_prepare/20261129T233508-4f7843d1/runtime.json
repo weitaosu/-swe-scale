@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pydicom__pydicom-1048",
+  "base_image": "cs6158/pydicom__pydicom-1048-pytest-7.4.4",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_ap6fe882d4wk8vtg_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:8856e53807c5fa28f249510a87ef96a07676f98aacb81a605288e6efa9866612",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json"
+}

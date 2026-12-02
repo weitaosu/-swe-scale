@@ -1,0 +1,15 @@
+diff --git a/pyvista/core/filters/unstructured_grid.py b/pyvista/core/filters/unstructured_grid.py
+index 849bc82d..45d97cec 100644
+--- a/pyvista/core/filters/unstructured_grid.py
++++ b/pyvista/core/filters/unstructured_grid.py
+@@ -46,6 +46,11 @@ class UnstructuredGridFilters(DataSetFilters):
+         """
+         alg = _vtk.vtkSubdivideTetra()
+         alg.SetInputData(self)
++        
++        # Check if the input mesh has scalar data and pass it through the VTK pipeline
++        if self.cell_data.active_scalars is not None:
++            alg.SetActiveScalars(self.cell_data.active_scalars)
++        
+         _update_alg(alg)
+         return _get_output(alg)

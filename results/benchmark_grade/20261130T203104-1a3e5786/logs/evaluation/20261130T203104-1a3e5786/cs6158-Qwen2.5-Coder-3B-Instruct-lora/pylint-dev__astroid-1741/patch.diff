@@ -1,0 +1,14 @@
+diff --git a/astroid/typing.py b/astroid/typing.py
+index 990c9883..eb0ee35a 100644
+--- a/astroid/typing.py
++++ b/astroid/typing.py
+@@ -1,4 +1,10 @@
+ # Licensed under the LGPL: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html
++from .util import Uninferable
++
++class UninferableType:
++    """Special inference object, which is returned when inference fails."""
++    pass
++
+ # For details: https://github.com/PyCQA/astroid/blob/main/LICENSE
+ # Copyright (c) https://github.com/PyCQA/astroid/blob/main/CONTRIBUTORS.txt

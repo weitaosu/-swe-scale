@@ -1,0 +1,2 @@
+{"time": "2026-12-01T00:04:36.364404+00:00", "event": "run_started", "config": {"command": "grade", "suite": "development20", "state": "results/partial_eval_v1_15b", "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419", "instance_id": "pydicom__pydicom-938", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T00:05:17.037850+00:00", "event": "run_finished", "status": "passed", "error": null}

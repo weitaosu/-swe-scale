@@ -12,8 +12,13 @@ from swe_study.audit import Run
 from swe_study.common import write_json
 
 NAMES=[
+    'manifests/development20_v1.json','src/swe_study/partial_grading.py','scripts/partial_control.py',
+    'scripts/partial_report.py','scripts/run_development20.py','scripts/owned_runtime_entry.py',
+    'src/swe_study/verification_commands.py','src/swe_study/agent_traits.py','src/swe_study/pytest_parameters.py',
+    'scripts/replay_development_grades.py','scripts/analyze_development20.py',
+    'scripts/validate_runtime.py','tests/test_partial_grading.py','docs/development20.md',
     'scripts/cloud.py','scripts/remove_storage_cap.py','configs/agent.yaml','src/swe_study/docker_storage.py','src/swe_study/context_window.py','src/swe_study/container_images.py',
-    'src/swe_study/runtime.py','src/swe_study/serving.py','src/swe_study/storage.py',
+    'src/swe_study/runtime.py','src/swe_study/serving.py','src/swe_study/storage.py','src/swe_study/agent_protocol.py','src/swe_study/task_checkout.py','src/swe_study/cli.py',
     'src/swe_study/memory_head.py','src/swe_study/benchmark.py','src/swe_study/validation.py','src/swe_study/container_options.py','src/swe_study/container_archives.py','src/swe_study/evaluation.py',
     'scripts/check_container_api.py','scripts/stop_container_service.py','scripts/cloud_benchmark.py','scripts/benchmark_progress.py','scripts/cloud_validation.py','scripts/validate_context_window.py','scripts/replay_context_window.py','scripts/openhands_entry.py',
     'scripts/prepare_task_runtime.py','scripts/repair_task_environment.py','scripts/validate_pytest_legacy_setup.py','scripts/review_prestart_failure.py','scripts/reuse_task_preparation.py','scripts/preserve_cloud_results.py','scripts/validate_cloud_evaluation.py','scripts/validate_distributed_validation.py','scripts/swebench_entry.py','scripts/validate_task_metadata.py','scripts/validate_podman_builder.py',

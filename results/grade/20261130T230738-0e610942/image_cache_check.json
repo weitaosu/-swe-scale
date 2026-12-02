@@ -1,0 +1,9 @@
+{
+  "images": [
+    "cs6158/pyvista__pyvista-4417-vtk-9.2.6"
+  ],
+  "all_cached": true,
+  "reserve_bytes": 2000000000,
+  "returncode": 0,
+  "stderr": ""
+}

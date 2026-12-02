@@ -1,0 +1,2 @@
+{"time": "2026-11-29T22:50:40.902667+00:00", "event": "run_started", "config": {"snapshot": "artifacts/nersc/nersc-20261129T014403Z", "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419"}}
+{"time": "2026-11-29T22:50:45.301926+00:00", "event": "run_finished", "status": "passed", "error": null}

@@ -16,11 +16,20 @@ def reuse(run,client,source,state,suite,key,identity):
     source=local_path(source);state=local_path(state)
     if source==state: raise ValueError('Choose distinct source and destination studies')
     original_protocol=read_json(source/'protocol.json')
-    model_fields={'adapter','model','adapter_weights_sha256'}
+    # Only environment/control evidence is borrowed. Inference code, weights,
+    # and a destination panel containing this historical anchor may differ.
+    model_fields={'adapter','model','adapter_weights_sha256','agent_protocol_sha256','agent_entry_sha256',
+                  'worker_cleanup_sha256'}
+    source_suite=suite
+    if suite=='development20' and 'frozen_development20_ids' not in original_protocol:
+        if key not in original_protocol['frozen_development_ids'] or key not in identity['frozen_development20_ids']:
+            raise ValueError('Only a shared historical anchor can borrow development preparation')
+        model_fields.update(('frozen_development20_ids','development20_manifest_sha256'))
+        source_suite='development'
     if ({k:v for k,v in original_protocol.items() if k not in model_fields}!=
             {k:v for k,v in identity.items() if k not in model_fields}):
         raise ValueError('Task preparation protocols differ beyond model and adapter')
-    old=record_path(source,suite,key);target=record_path(state,suite,key)
+    old=record_path(source,source_suite,key);target=record_path(state,suite,key)
     item=read_json(old)
     if item.get('instance_id')!=key or item.get('passed') is not True or item.get('gold_passed') is not True:
         raise ValueError('Source task preparation did not pass')
@@ -59,7 +68,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--from-state',required=True);parser.add_argument('--state',required=True)
     parser.add_argument('--adapter',required=True)
-    parser.add_argument('--suite',choices=['development','final'],default='development')
+    parser.add_argument('--suite',choices=['development','development20','final'],default='development')
+    parser.add_argument('--instance-id')
     parser.add_argument('--max-tasks',type=int,default=1)
     args=parser.parse_args();setup_environment()
     if args.max_tasks<1:parser.error('--max-tasks must be positive')
@@ -70,6 +80,9 @@ def main():
         identity,rows,_=initialize_study(args.state,args.adapter,args.suite)
         require_storage();client=docker.from_env(timeout=60)
         try:
+            if args.instance_id:
+                rows=[row for row in rows if row['instance_id']==args.instance_id]
+                if not rows:raise ValueError('Task outside the frozen suite')
             for row in rows[:args.max_tasks]:reuse(run,client,args.from_state,args.state,args.suite,row['instance_id'],identity)
         finally:client.close()
         print('Preparation reused; keep shared task images until all borrowing studies finish.')

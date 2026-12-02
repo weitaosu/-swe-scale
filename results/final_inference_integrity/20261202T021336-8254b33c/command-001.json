@@ -1,0 +1,17 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/run_development20.py",
+    "--size",
+    "15b",
+    "--size",
+    "3b",
+    "--size",
+    "7b"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/final_inference_integrity/20261202T021336-8254b33c/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/final_inference_integrity/20261202T021336-8254b33c/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 32.02815163299965
+}

@@ -1,0 +1,8 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pylint-dev_s_astroid-1903": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest"
+  },
+  "runtime_images": {},
+  "container_prefix": "openhands-runtime-cs6158-20261130T222957-6ac56460",
+  "gold_material_exposed": false
+}

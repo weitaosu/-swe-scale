@@ -1,0 +1,34 @@
+{
+  "run_id": "20261130T220552-8871b913",
+  "stage": "benchmark_gold_control",
+  "started_at": "2026-11-30T22:05:52.971627+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "suite": "development20"
+  },
+  "config_sha256": "8f6959f63f6283d9a804e52ac04e7fbc2df4207d7fe60cc50d5a513c2bf57678",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "marshmallow-code__marshmallow-1359"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 111402,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "ebcd05ef250c04e58f98409646c58763a5dc2e319d317e3ba5fe63ebe36a8e17",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:06:29.982998+00:00",
+  "elapsed_seconds": 36.14697480199902
+}

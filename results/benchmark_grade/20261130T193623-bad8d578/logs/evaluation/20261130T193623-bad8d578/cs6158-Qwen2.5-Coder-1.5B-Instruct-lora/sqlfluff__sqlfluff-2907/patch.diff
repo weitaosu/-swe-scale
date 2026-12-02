@@ -1,0 +1,12 @@
+diff --git a/src/sqlfluff/core/templaters/jinja.py b/src/sqlfluff/core/templaters/jinja.py
+index 709e03d5..6b3f1ae4 100644
+--- a/src/sqlfluff/core/templaters/jinja.py
++++ b/src/sqlfluff/core/templaters/jinja.py
+@@ -12,6 +12,7 @@ from jinja2 import (
+     TemplateError,
+     TemplateSyntaxError,
+     meta,
++    StrictUndefined,
+ )
+ from jinja2.environment import Template
+ from jinja2.sandbox import SandboxedEnvironment

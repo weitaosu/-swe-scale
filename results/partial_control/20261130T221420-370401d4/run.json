@@ -1,0 +1,30 @@
+{
+  "run_id": "20261130T221420-370401d4",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T22:14:20.457218+00:00",
+  "status": "passed",
+  "config": {
+    "prepared": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/marshmallow-code__marshmallow-1359/prepared.json",
+    "extra": "gold",
+    "episode": null
+  },
+  "config_sha256": "1d5f122d3f72f792fcc05853a9ad3447228806c8d779a7cf8cd1e8e9d365b279",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/marshmallow-code__marshmallow-1359/prepared.json",
+    "--extra",
+    "gold"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 122421,
+  "parent_pid": 121411,
+  "condition_id": null,
+  "source_snapshot_sha256": "2f8ed81596d8b5fc7edff3c8e91e250fd2de37ebdcb96d1dcbf39ff8310e7061",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:14:38.766021+00:00",
+  "elapsed_seconds": 17.333871912000177
+}

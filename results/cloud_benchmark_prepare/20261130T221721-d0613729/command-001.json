@@ -1,0 +1,12 @@
+{
+  "args": [
+    "docker",
+    "pull",
+    "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T221721-d0613729/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T221721-d0613729/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 16.61354910999944
+}

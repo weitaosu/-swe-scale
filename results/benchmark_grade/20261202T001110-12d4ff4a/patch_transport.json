@@ -1,0 +1,12 @@
+{
+  "instance_id": "pylint-dev__astroid-1741",
+  "changed": false,
+  "crlf_pairs_normalized": 0,
+  "final_newline_added": false,
+  "original_sha256": "6c240cecfc9c759cac66fb55d0944f9c939d7b6900c36ca7aa67083c9235c76b",
+  "submitted_sha256": "6c240cecfc9c759cac66fb55d0944f9c939d7b6900c36ca7aa67083c9235c76b",
+  "original_characters": 1154,
+  "submitted_characters": 1154,
+  "scope": "Patch transport framing only; no hunk counts, paths or line contents repaired",
+  "saved_prediction_unchanged": true
+}

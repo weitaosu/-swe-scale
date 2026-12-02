@@ -1,0 +1,13 @@
+diff --git a/pydicom/filereader.py b/pydicom/filereader.py
+index 887cc9379..7cc393ec1 100644
+--- a/pydicom/filereader.py
++++ b/pydicom/filereader.py
+@@ -829,7 +829,7 @@ def dcmread(fp, defer_size=None, stop_before_pixels=False,
+     """
+     # Open file if not already a file object
+     caller_owns_file = True
+-    if isinstance(fp, str):
++    if isinstance(fp, (str, Path)):
+         # caller provided a file name; we own the file handle
+         caller_owns_file = False
+         try:

@@ -1,0 +1,25 @@
+{
+  "run_id": "20261201T205125-5af24a20",
+  "stage": "verify_synced_final_adapters",
+  "started_at": "2026-12-01T20:51:25.083784+00:00",
+  "status": "passed",
+  "config": {
+    "github_commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125",
+    "manifest": "https://raw.githubusercontent.com/weitaosu/-swe-scale/696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125/artifacts/nersc/nersc-20261129T014403Z/FILES.sha256"
+  },
+  "config_sha256": "bcd4ce714763a5b40d483111e4c9819c742f52d07e523efc59e8617c8c8c85e2",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "-c"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 70867,
+  "parent_pid": 70862,
+  "condition_id": null,
+  "source_snapshot_sha256": "7ed032ffbf0be09e1131e724d16ff9801c2438d22c504a44c2c99234a2ca186b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T20:51:26.971188+00:00",
+  "elapsed_seconds": 0.8836895120002737
+}

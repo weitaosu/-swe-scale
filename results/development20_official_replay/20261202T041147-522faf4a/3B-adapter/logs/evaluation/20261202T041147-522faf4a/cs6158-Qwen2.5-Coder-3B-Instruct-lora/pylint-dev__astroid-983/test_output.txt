@@ -1,0 +1,2586 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   astroid/inference.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit f4579c7495ed1ff1d57b69bf53088e4159f33dcb
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:32:54 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 53a20335357bbd734d74c3bfe22e3518f74f4d11
+diff --git a/astroid/inference.py b/astroid/inference.py
+index dd9a565a..55afa630 100644
+--- a/astroid/inference.py
++++ b/astroid/inference.py
+@@ -949,6 +949,10 @@ def _cached_generator(func, instance, args, kwargs, _cache={}):  # noqa: B006
+ @_cached_generator
+ def infer_functiondef(self, context=None):
+     if not self.decorators or not bases._is_property(self):
++        if not self.body:
++            yield None
++            return None
++
+         yield self
+         return dict(node=self, context=context)
+ 
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: lazy_object_proxy>=1.4.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from astroid==2.5.6) (1.11.0)
+Requirement already satisfied: wrapt<1.13,>=1.11 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from astroid==2.5.6) (1.12.1)
+Installing collected packages: astroid
+  Attempting uninstall: astroid
+    Found existing installation: astroid 2.5.6
+    Uninstalling astroid-2.5.6:
+      Successfully uninstalled astroid-2.5.6
+  DEPRECATION: Legacy editable install of astroid==2.5.6 from file:///testbed (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for astroid
+Successfully installed astroid
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 53a20335357bbd734d74c3bfe22e3518f74f4d11 tests/unittest_inference.py tests/unittest_scoped_nodes.py
+Updated 0 paths from dc601ff8
++ git apply -v -
+Checking patch tests/unittest_inference.py...
+Checking patch tests/unittest_scoped_nodes.py...
+Applied patch tests/unittest_inference.py cleanly.
+Applied patch tests/unittest_scoped_nodes.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA tests/unittest_inference.py tests/unittest_scoped_nodes.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-8.3.5, pluggy-1.5.0
+rootdir: /testbed
+configfile: setup.cfg
+collected 461 items
+
+tests/unittest_inference.py .ssFF.......................s............... [  9%]
+.............................F........F...x..........sF...x............. [ 25%]
+...F...F........F......x...............xFF.............................. [ 40%]
+............x.........F...FF.F....s........s.............F....F......... [ 56%]
+..............F.......Fx...F...................F..........s......xFF.F.. [ 72%]
+.                                                                        [ 72%]
+tests/unittest_scoped_nodes.py ....F.........F....................FF.... [ 81%]
+.....................................s.....................F...F...ss... [ 96%]
+.....F.........                                                          [100%]
+
+=================================== FAILURES ===================================
+__________________________ InferenceTest.test__new__ ___________________________
+
+self = <Instance of tests.unittest_inference.NewTest at 0x140599679145728>
+name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66680>
+lookupclass = False
+
+    def getattr(self, name, context=None, lookupclass=True):
+        try:
+>           values = self._proxied.instance_attr(name, context)
+
+astroid/bases.py:181: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>, name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66680>
+
+    def instance_attr(self, name, context=None):
+        """Get the list of nodes associated to the given attribute name.
+    
+        Assignments are looked for in both this class and in parents.
+    
+        :returns: The list of assignments to the given name.
+        :rtype: list(NodeNG)
+    
+        :raises AttributeInferenceError: If no attribute with this name
+            can be found in this class or parent classes.
+        """
+        # Return a copy, so we don't modify self.instance_attrs,
+        # which could lead to infinite loop.
+        values = list(self.instance_attrs.get(name, []))
+        # get all values from parents
+        for class_node in self.instance_attr_ancestors(name, context):
+            values += class_node.instance_attrs[name]
+        values = [n for n in values if not isinstance(n, node_classes.DelAttr)]
+        if values:
+            return values
+>       raise exceptions.AttributeInferenceError(
+            target=self, attribute=name, context=context
+        )
+E       astroid.exceptions.AttributeInferenceError: 'arg' not found on <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>.
+
+astroid/scoped_nodes.py:2422: AttributeInferenceError
+
+The above exception was the direct cause of the following exception:
+
+self = <Instance of tests.unittest_inference.NewTest at 0x140599679145728>
+name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66680>
+
+    def igetattr(self, name, context=None):
+        """inferred getattr"""
+        if not context:
+            context = contextmod.InferenceContext()
+        try:
+            context.lookupname = name
+            # avoid recursively inferring the same attr on the same class
+            if context.push(self._proxied):
+                raise exceptions.InferenceError(
+                    message="Cannot infer the same attribute again",
+                    node=self,
+                    context=context,
+                )
+    
+            # XXX frame should be self._proxied, or not ?
+>           get_attr = self.getattr(name, context, lookupclass=False)
+
+astroid/bases.py:220: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Instance of tests.unittest_inference.NewTest at 0x140599679145728>
+name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66680>
+lookupclass = False
+
+    def getattr(self, name, context=None, lookupclass=True):
+        try:
+            values = self._proxied.instance_attr(name, context)
+        except exceptions.AttributeInferenceError as exc:
+            if self.special_attributes and name in self.special_attributes:
+                return [self.special_attributes.lookup(name)]
+    
+            if lookupclass:
+                # Class attributes not available through the instance
+                # unless they are explicitly defined.
+                return self._proxied.getattr(name, context, class_context=False)
+    
+>           raise exceptions.AttributeInferenceError(
+                target=self, attribute=name, context=context
+            ) from exc
+E           astroid.exceptions.AttributeInferenceError: 'arg' not found on <Instance of tests.unittest_inference.NewTest at 0x140599679145728>.
+
+astroid/bases.py:191: AttributeInferenceError
+
+During handling of the above exception, another exception occurred:
+
+self = <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>, name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66590>
+class_context = False
+
+    def igetattr(self, name, context=None, class_context=True):
+        """Infer the possible values of the given variable.
+    
+        :param name: The name of the variable to infer.
+        :type name: str
+    
+        :returns: The inferred possible values.
+        :rtype: iterable(NodeNG or Uninferable)
+        """
+        # set lookup name since this is necessary to infer on import nodes for
+        # instance
+        context = contextmod.copy_context(context)
+        context.lookupname = name
+    
+        metaclass = self.metaclass(context=context)
+        try:
+>           attributes = self.getattr(name, context, class_context=class_context)
+
+astroid/scoped_nodes.py:2559: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>, name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66590>
+class_context = False
+
+    def getattr(self, name, context=None, class_context=True):
+        """Get an attribute from this class, using Python's attribute semantic.
+    
+        This method doesn't look in the :attr:`instance_attrs` dictionary
+        since it is done by an :class:`Instance` proxy at inference time.
+        It may return an :class:`Uninferable` object if
+        the attribute has not been
+        found, but a ``__getattr__`` or ``__getattribute__`` method is defined.
+        If ``class_context`` is given, then it is considered that the
+        attribute is accessed from a class context,
+        e.g. ClassDef.attribute, otherwise it might have been accessed
+        from an instance as well. If ``class_context`` is used in that
+        case, then a lookup in the implicit metaclass and the explicit
+        metaclass will be done.
+    
+        :param name: The attribute to look for.
+        :type name: str
+    
+        :param class_context: Whether the attribute can be accessed statically.
+        :type class_context: bool
+    
+        :returns: The attribute.
+        :rtype: list(NodeNG)
+    
+        :raises AttributeInferenceError: If the attribute cannot be inferred.
+        """
+        if not name:
+            raise exceptions.AttributeInferenceError(
+                target=self, attribute=name, context=context
+            )
+    
+        values = self.locals.get(name, [])
+        if name in self.special_attributes and class_context and not values:
+            result = [self.special_attributes.lookup(name)]
+            if name == "__bases__":
+                # Need special treatment, since they are mutable
+                # and we need to return all the values.
+                result += values
+            return result
+    
+        # don't modify the list in self.locals!
+        values = list(values)
+        for classnode in self.ancestors(recurs=True, context=context):
+            values += classnode.locals.get(name, [])
+    
+        if class_context:
+            values += self._metaclass_lookup_attribute(name, context)
+    
+        if not values:
+>           raise exceptions.AttributeInferenceError(
+                target=self, attribute=name, context=context
+            )
+E           astroid.exceptions.AttributeInferenceError: 'arg' not found on <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>.
+
+astroid/scoped_nodes.py:2490: AttributeInferenceError
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test__new__>
+
+    def test__new__(self):
+        code = """
+            class NewTest(object):
+                "doc"
+                def __new__(cls, arg):
+                    self = object.__new__(cls)
+                    self.arg = arg
+                    return self
+    
+            n = NewTest()
+        """
+        ast = parse(code, __name__)
+        self.assertRaises(InferenceError, list, ast["NewTest"].igetattr("arg"))
+        n = next(ast["n"].infer())
+>       inferred = list(n.igetattr("arg"))
+
+tests/unittest_inference.py:1466: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/bases.py:232: in igetattr
+    yield from self._wrap_attr(attrs, context)
+astroid/bases.py:238: in _wrap_attr
+    for attr in attrs:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>, name = 'arg'
+context = <astroid.context.InferenceContext object at 0x7fdfe9c66590>
+class_context = False
+
+    def igetattr(self, name, context=None, class_context=True):
+        """Infer the possible values of the given variable.
+    
+        :param name: The name of the variable to infer.
+        :type name: str
+    
+        :returns: The inferred possible values.
+        :rtype: iterable(NodeNG or Uninferable)
+        """
+        # set lookup name since this is necessary to infer on import nodes for
+        # instance
+        context = contextmod.copy_context(context)
+        context.lookupname = name
+    
+        metaclass = self.metaclass(context=context)
+        try:
+            attributes = self.getattr(name, context, class_context=class_context)
+            # If we have more than one attribute, make sure that those starting from
+            # the second one are from the same scope. This is to account for modifications
+            # to the attribute happening *after* the attribute's definition (e.g. AugAssigns on lists)
+            if len(attributes) > 1:
+                first_attr, attributes = attributes[0], attributes[1:]
+                first_scope = first_attr.scope()
+                attributes = [first_attr] + [
+                    attr
+                    for attr in attributes
+                    if attr.parent and attr.parent.scope() == first_scope
+                ]
+    
+            for inferred in bases._infer_stmts(attributes, context, frame=self):
+                # yield Uninferable object instead of descriptors when necessary
+                if not isinstance(inferred, node_classes.Const) and isinstance(
+                    inferred, bases.Instance
+                ):
+                    try:
+                        inferred._proxied.getattr("__get__", context)
+                    except exceptions.AttributeInferenceError:
+                        yield inferred
+                    else:
+                        yield util.Uninferable
+                elif isinstance(inferred, objects.Property):
+                    function = inferred.function
+                    if not class_context:
+                        # Through an instance so we can solve the property
+                        yield from function.infer_call_result(
+                            caller=self, context=context
+                        )
+                    # If we're in a class context, we need to determine if the property
+                    # was defined in the metaclass (a derived class must be a subclass of
+                    # the metaclass of all its bases), in which case we can resolve the
+                    # property. If not, i.e. the property is defined in some base class
+                    # instead, then we return the property object
+                    elif metaclass and function.parent.scope() is metaclass:
+                        # Resolve a property as long as it is not accessed through
+                        # the class itself.
+                        yield from function.infer_call_result(
+                            caller=self, context=context
+                        )
+                    else:
+                        yield inferred
+                else:
+                    yield function_to_method(inferred, self)
+        except exceptions.AttributeInferenceError as error:
+            if not name.startswith("__") and self.has_dynamic_getattr(context):
+                # class handle some dynamic attributes, return a Uninferable object
+                yield util.Uninferable
+            else:
+>               raise exceptions.InferenceError(
+                    str(error), target=self, attribute=name, context=context
+                ) from error
+E               astroid.exceptions.InferenceError: 'arg' not found on <ClassDef.NewTest l.2 at 0x7fdfe9ee5070>.
+
+astroid/scoped_nodes.py:2610: InferenceError
+____________________ InferenceTest.test__new__bound_methods ____________________
+
+func = <bound method infer_call of <Call l.3 at 0x7fdfe95f48e0>>
+instance = <Call l.3 at 0x7fdfe95f48e0>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.3 at 0x7fdfe95f48e0>, 'context': <astroid.context.InferenceContext object at 0x7fdfe9c1c900>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test__new__bound_methods>
+
+    def test__new__bound_methods(self):
+        node = extract_node(
+            """
+        class cls(object): pass
+        cls().__new__(cls) #@
+        """
+        )
+>       inferred = next(node.infer())
+
+tests/unittest_inference.py:1476: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.3 at 0x7fdfe95f48e0>>
+instance = <Call l.3 at 0x7fdfe95f48e0>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.3 at 0x7fdfe95f48e0>.
+
+astroid/decorators.py:140: InferenceError
+_______________________ InferenceTest.test_builtin_open ________________________
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_builtin_open>
+
+    def test_builtin_open(self):
+        code = """
+            open("toto.txt")
+        """
+        node = extract_node(code, __name__).func
+        inferred = list(node.infer())
+        self.assertEqual(len(inferred), 1)
+>       self.assertIsInstance(inferred[0], nodes.FunctionDef)
+E       AssertionError: None is not an instance of <class 'astroid.scoped_nodes.FunctionDef'>
+
+tests/unittest_inference.py:828: AssertionError
+________________ InferenceTest.test_conversion_of_dict_methods _________________
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_conversion_of_dict_methods>
+
+    def test_conversion_of_dict_methods(self):
+        ast_nodes = extract_node(
+            """
+        list({1:2, 2:3}.values()) #@
+        list({1:2, 2:3}.keys()) #@
+        tuple({1:2, 2:3}.values()) #@
+        tuple({1:2, 3:4}.keys()) #@
+        set({1:2, 2:4}.keys()) #@
+        """
+        )
+>       self.assertInferList(ast_nodes[0], [2, 3])
+
+tests/unittest_inference.py:1956: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/unittest_inference.py:97: in <lambda>
+    return lambda *args, **kwargs: func(arg, *args, **kwargs)
+tests/unittest_inference.py:89: in _assertInferElts
+    self.assertIsInstance(inferred, node_type)
+E   AssertionError: <Instance of builtins.list at 0x140599678125488> is not an instance of <class 'astroid.node_classes.List'>
+______________ InferenceTest.test_factory_methods_object_new_call ______________
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_factory_methods_object_new_call>
+
+    def test_factory_methods_object_new_call(self):
+        ast = extract_node(
+            """
+        class C:
+            @classmethod
+            def factory(cls):
+                return object.__new__(cls)
+    
+        class D(C):
+            pass
+    
+        C.factory() #@
+        D.factory() #@
+        """,
+            "module",
+        )
+        should_be_C = list(ast[0].infer())
+        should_be_D = list(ast[1].infer())
+        self.assertEqual(1, len(should_be_C))
+        self.assertEqual(1, len(should_be_D))
+>       self.assertEqual("module.C", should_be_C[0].qname())
+E       AssertionError: 'module.C' != Uninferable
+
+tests/unittest_inference.py:924: AssertionError
+_____ InferenceTest.test_infer_call_result_invalid_dunder_call_on_instance _____
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_infer_call_result_invalid_dunder_call_on_instance>
+
+    def test_infer_call_result_invalid_dunder_call_on_instance(self):
+        ast_nodes = extract_node(
+            """
+        class A:
+            __call__ = 42
+        class B:
+            __call__ = A()
+        class C:
+            __call = None
+        A() #@
+        B() #@
+        C() #@
+        """
+        )
+        for node in ast_nodes:
+            inferred = next(node.infer())
+>           self.assertRaises(InferenceError, next, inferred.infer_call_result(node))
+
+tests/unittest_inference.py:3722: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/bases.py:256: in infer_call_result
+    for node in self._proxied.igetattr("__call__", context):
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+_______________________ InferenceTest.test_infer_nested ________________________
+
+func = <bound method infer_attribute of <Attribute.__init__ l.7 at 0x7fdfe8b603d0>>
+instance = <Attribute.__init__ l.7 at 0x7fdfe8b603d0>, args = (None,)
+kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Attribute.__init__ l.7 at 0x7fdfe8b603d0>, 'context': <astroid.context.InferenceContext object at 0x7fdfea0d3a90>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_infer_nested>
+
+    def test_infer_nested(self):
+        code = """
+            def nested():
+                from threading import Thread
+    
+                class NestedThread(Thread):
+                    def __init__(self):
+                        Thread.__init__(self)
+        """
+        # Test that inferring Thread.__init__ looks up in
+        # the nested scope.
+        ast = parse(code, __name__)
+        callfunc = next(ast.nodes_of_class(nodes.Call))
+        func = callfunc.func
+>       inferred = func.inferred()[0]
+
+tests/unittest_inference.py:1576: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:740: in inferred
+    return list(self.infer())
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_attribute of <Attribute.__init__ l.7 at 0x7fdfe8b603d0>>
+instance = <Attribute.__init__ l.7 at 0x7fdfe8b603d0>, args = (None,)
+kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Attribute.__init__ l.7 at 0x7fdfe8b603d0>.
+
+astroid/decorators.py:140: InferenceError
+____ InferenceTest.test_inferring_context_manager_unpacking_inference_error ____
+
+    @wrapt.decorator
+    def _cached_generator(func, instance, args, kwargs, _cache={}):  # noqa: B006
+        node = args[0]
+        try:
+>           return iter(_cache[func, id(node)])
+E           KeyError: (<bound method infer_functiondef of <FunctionDef._select_source l.5 at 0x7fdfe9248f10>>, 140599667373776)
+
+astroid/inference.py:935: KeyError
+
+During handling of the above exception, another exception occurred:
+
+    @wrapt.decorator
+    def cached(func, instance, args, kwargs):
+        """Simple decorator to cache result of method calls without args."""
+        cache = getattr(instance, "__cache", None)
+        if cache is None:
+            instance.__cache = cache = {}
+        try:
+>           return cache[func]
+E           KeyError: <bound method FunctionDef.decoratornames of <FunctionDef._select_source l.5 at 0x7fdfe9248f10>>
+
+astroid/decorators.py:35: KeyError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_inferring_context_manager_unpacking_inference_error>
+
+    def test_inferring_context_manager_unpacking_inference_error(self):
+        # https://github.com/PyCQA/pylint/issues/1463
+        module = parse(
+            """
+        import contextlib
+    
+        @contextlib.contextmanager
+        def _select_source(a=None):
+            with _select_source() as result:
+                yield result
+    
+        result = _select_source()
+        with result as (a, b, c):
+            pass
+        """
+        )
+>       self.assertRaises(InferenceError, next, module["a"].infer())
+
+tests/unittest_inference.py:2294: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:96: in wrapped
+    generator = _func(node, context, **kwargs)
+astroid/inference.py:846: in infer_assign
+    stmts = list(self.assigned_stmts(context=context))
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/protocols.py:540: in with_assigned_stmts
+    for result in _infer_context_manager(self, mgr, context):
+astroid/protocols.py:459: in _infer_context_manager
+    inferred = next(mgr.infer(context=context))
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:222: in infer_call
+    for callee in self.func.infer(context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:366: in infer
+    generator = self._infer(context, **kwargs)
+astroid/inference.py:940: in _cached_generator
+    _cache[func, id(node)] = list(copy)
+astroid/inference.py:951: in infer_functiondef
+    if not self.decorators or not bases._is_property(self):
+astroid/bases.py:65: in _is_property
+    decoratornames = meth.decoratornames(context=context)
+astroid/decorators.py:37: in cached
+    cache[func] = result = func(*args, **kwargs)
+astroid/scoped_nodes.py:1649: in decoratornames
+    for infnode in decnode.infer(context=context):
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:288: in infer_attribute
+    for owner in self.expr.infer(context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:247: in infer_import
+    yield self.do_import_module(self.real_name(name))
+astroid/mixins.py:99: in do_import_module
+    return mymodule.import_module(
+astroid/scoped_nodes.py:680: in import_module
+    return MANAGER.ast_from_module_name(absmodname)
+astroid/manager.py:190: in ast_from_module_name
+    return self.ast_from_file(found_spec.location, modname, fallback=False)
+astroid/manager.py:98: in ast_from_file
+    return AstroidBuilder(self).file_build(filepath, modname)
+astroid/builder.py:143: in file_build
+    return self._post_build(module, encoding)
+astroid/builder.py:163: in _post_build
+    self.delayed_assattr(delayed)
+astroid/builder.py:233: in delayed_assattr
+    for inferred in node.expr.infer():
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def infer_call_result(self, caller, context=None):
+        """infer what a class instance is returning when called"""
+        context = contextmod.bind_context_to_node(context, self)
+        inferred = False
+        for node in self._proxied.igetattr("__call__", context):
+>           if node is util.Uninferable or not node.callable():
+E           AttributeError: 'NoneType' object has no attribute 'callable'
+
+astroid/bases.py:257: AttributeError
+_______________ InferenceTest.test_metaclass_custom_dunder_call ________________
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_metaclass_custom_dunder_call>
+
+    def test_metaclass_custom_dunder_call(self):
+        """The Metaclass __call__ should take precedence
+        over the default metaclass type call (initialization)
+    
+        See https://github.com/PyCQA/pylint/issues/2159
+        """
+        val = (
+>           extract_node(
+                """
+        class _Meta(type):
+            def __call__(cls):
+                return 1
+        class Clazz(metaclass=_Meta):
+            def __call__(self):
+                return 5.5
+    
+        Clazz() #@
+        """
+            )
+            .inferred()[0]
+            .value
+        )
+
+tests/unittest_inference.py:3858: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:740: in inferred
+    return list(self.infer())
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/scoped_nodes.py:2213: in infer_call_result
+    dunder_call = next(metaclass.igetattr("__call__", context))
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe8c43ca0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+__________ InferenceTest.test_metaclass_custom_dunder_call_boundnode ___________
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_metaclass_custom_dunder_call_boundnode>
+
+    def test_metaclass_custom_dunder_call_boundnode(self):
+        """The boundnode should be the calling class"""
+>       cls = extract_node(
+            """
+        class _Meta(type):
+            def __call__(cls):
+                return cls
+        class Clazz(metaclass=_Meta):
+            pass
+        Clazz() #@
+        """
+        ).inferred()[0]
+
+tests/unittest_inference.py:3877: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:740: in inferred
+    return list(self.infer())
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/scoped_nodes.py:2213: in infer_call_result
+    dunder_call = next(metaclass.igetattr("__call__", context))
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe930eee0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+_________________ InferenceTest.test_type__new__invalid_attrs __________________
+
+func = <bound method infer_call of <Call l.2 at 0x7fdfe9096c70>>
+instance = <Call l.2 at 0x7fdfe9096c70>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.2 at 0x7fdfe9096c70>, 'context': <astroid.context.InferenceContext object at 0x7fdfea37e810>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_type__new__invalid_attrs>
+
+    def test_type__new__invalid_attrs(self):
+        type_error_nodes = extract_node(
+            """
+        type.__new__(type, 'a', (), ()) #@
+        type.__new__(type, 'a', (), object) #@
+        type.__new__(type, 'a', (), 1) #@
+        """
+        )
+        for node in type_error_nodes:
+            with pytest.raises(InferenceError):
+                next(node.infer())
+    
+        # Ignore invalid keys
+        ast_nodes = extract_node(
+            """
+            type.__new__(type, 'a', (), {object: 1}) #@
+            type.__new__(type, 'a', (), {1:2, "a":5}) #@
+        """
+        )
+        for node in ast_nodes:
+>           inferred = next(node.infer())
+
+tests/unittest_inference.py:3595: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.2 at 0x7fdfe9096c70>>
+instance = <Call l.2 at 0x7fdfe9096c70>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.2 at 0x7fdfe9096c70>.
+
+astroid/decorators.py:140: InferenceError
+_________ InferenceTest.test_type__new__metaclass_and_ancestors_lookup _________
+
+func = <bound method infer_call of <Call l.6 at 0x7fdfe8b86af0>>
+instance = <Call l.6 at 0x7fdfe8b86af0>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.6 at 0x7fdfe8b86af0>, 'context': <astroid.context.InferenceContext object at 0x7fdfe91ced10>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_type__new__metaclass_and_ancestors_lookup>
+
+    def test_type__new__metaclass_and_ancestors_lookup(self):
+        ast_node = extract_node(
+            """
+        class Book(object):
+             title = 'Ubik'
+        class MetaBook(type):
+             title = 'Grimus'
+        type.__new__(MetaBook, 'book', (Book, ), {'title':'Catch 22'}) #@
+        """
+        )
+>       inferred = next(ast_node.infer())
+
+tests/unittest_inference.py:3636: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.6 at 0x7fdfe8b86af0>>
+instance = <Call l.6 at 0x7fdfe8b86af0>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.6 at 0x7fdfe8b86af0>.
+
+astroid/decorators.py:140: InferenceError
+________________ InferenceTest.test_type__new__metaclass_lookup ________________
+
+func = <bound method infer_call of <Call l.7 at 0x7fdfe84f0640>>
+instance = <Call l.7 at 0x7fdfe84f0640>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.7 at 0x7fdfe84f0640>, 'context': <astroid.context.InferenceContext object at 0x7fdfe95de220>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_type__new__metaclass_lookup>
+
+    def test_type__new__metaclass_lookup(self):
+        ast_node = extract_node(
+            """
+        class Metaclass(type):
+            def test(cls): pass
+            @classmethod
+            def test1(cls): pass
+            attr = 42
+        type.__new__(Metaclass, 'A', (), {}) #@
+        """
+        )
+>       inferred = next(ast_node.infer())
+
+tests/unittest_inference.py:3609: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.7 at 0x7fdfe84f0640>>
+instance = <Call l.7 at 0x7fdfe84f0640>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.7 at 0x7fdfe84f0640>.
+
+astroid/decorators.py:140: InferenceError
+_________________ InferenceTest.test_type__new__with_metaclass _________________
+
+func = <bound method infer_call of <Call l.6 at 0x7fdfe829d250>>
+instance = <Call l.6 at 0x7fdfe829d250>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.6 at 0x7fdfe829d250>, 'context': <astroid.context.InferenceContext object at 0x7fdfe8305db0>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_inference.InferenceTest testMethod=test_type__new__with_metaclass>
+
+    def test_type__new__with_metaclass(self):
+        ast_node = extract_node(
+            """
+        class Metaclass(type):
+            pass
+        class Entity(object):
+             pass
+        type.__new__(Metaclass, 'NewClass', (Entity,), {'a': 1}) #@
+        """
+        )
+>       inferred = next(ast_node.infer())
+
+tests/unittest_inference.py:3510: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.6 at 0x7fdfe829d250>>
+instance = <Call l.6 at 0x7fdfe829d250>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.6 at 0x7fdfe829d250>.
+
+astroid/decorators.py:140: InferenceError
+__________________________ TestCallable.test_callable __________________________
+
+func = <function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea190ca0>
+instance = None, args = (<Call l.1 at 0x7fdfe8ada640>, None), kwargs = {}
+_cache = {(<function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea15cdc0>, <Call l.14 at 0x7fdfe98d7790>):...ransform_wrapper at 0x7fdfea15c5e0>, <Call l.1 at 0x7fdfe9553550>): [<FrozenSet.frozenset l.1 at 0x7fdfe9bc05e0>], ...}
+
+    @wrapt.decorator
+    def _inference_tip_cached(func, instance, args, kwargs, _cache={}):
+        """Cache decorator used for inference tips"""
+        node = args[0]
+        try:
+>           return iter(_cache[func, node])
+E           KeyError: (<function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea190ca0>, <Call l.1 at 0x7fdfe8ada640>)
+
+astroid/__init__.py:94: KeyError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.unittest_inference.TestCallable testMethod=test_callable>
+
+    def test_callable(self):
+        expected = [
+            ("callable(len)", True),
+            ('callable("a")', False),
+            ("callable(callable)", True),
+            ("callable(lambda x, y: x+y)", True),
+            ("import os; __(callable(os))", False),
+            ("callable(int)", True),
+            (
+                """
+             def test(): pass
+             callable(test) #@""",
+                True,
+            ),
+            (
+                """
+             class C1:
+                def meth(self): pass
+             callable(C1) #@""",
+                True,
+            ),
+        ]
+        for code, expected_value in expected:
+            node = extract_node(code)
+>           inferred = next(node.infer())
+
+tests/unittest_inference.py:4404: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:352: in infer
+    yield from self._explicit_inference(self, context, **kwargs)
+astroid/__init__.py:96: in _inference_tip_cached
+    result = func(*args, **kwargs)
+astroid/brain/brain_builtin_inference.py:191: in _transform_wrapper
+    result = transform(node, context=context)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+node = <Call l.1 at 0x7fdfe8ada640>, context = None
+
+    def infer_callable(node, context=None):
+        """Understand callable calls
+    
+        This follows Python's semantics, where an object
+        is callable if it provides an attribute __call__,
+        even though that attribute is something which can't be
+        called.
+        """
+        if len(node.args) != 1:
+            # Invalid callable call.
+            raise UseInferenceDefault
+    
+        argument = node.args[0]
+        try:
+            inferred = next(argument.infer(context=context))
+        except InferenceError:
+            return util.Uninferable
+        if inferred is util.Uninferable:
+            return util.Uninferable
+>       return nodes.Const(inferred.callable())
+E       AttributeError: 'NoneType' object has no attribute 'callable'
+
+astroid/brain/brain_builtin_inference.py:549: AttributeError
+____________________ TestBool.test_bool_bool_special_method ____________________
+
+func = <function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea190a60>
+instance = None, args = (<Call l.25 at 0x7fdfe8ac07f0>, None), kwargs = {}
+_cache = {(<function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea15cdc0>, <Call l.14 at 0x7fdfe98d7790>):...ransform_wrapper at 0x7fdfea15c5e0>, <Call l.1 at 0x7fdfe9553550>): [<FrozenSet.frozenset l.1 at 0x7fdfe9bc05e0>], ...}
+
+    @wrapt.decorator
+    def _inference_tip_cached(func, instance, args, kwargs, _cache={}):
+        """Cache decorator used for inference tips"""
+        node = args[0]
+        try:
+>           return iter(_cache[func, node])
+E           KeyError: (<function register_builtin_transform.<locals>._transform_wrapper at 0x7fdfea190a60>, <Call l.25 at 0x7fdfe8ac07f0>)
+
+astroid/__init__.py:94: KeyError
+
+During handling of the above exception, another exception occurred:
+
+self = <tests.unittest_inference.TestBool testMethod=test_bool_bool_special_method>
+
+    def test_bool_bool_special_method(self):
+        ast_nodes = extract_node(
+            f"""
+        class FalseClass:
+           def {BOOL_SPECIAL_METHOD}(self):
+               return False
+        class TrueClass:
+           def {BOOL_SPECIAL_METHOD}(self):
+               return True
+        class C(object):
+           def __call__(self):
+               return False
+        class B(object):
+           {BOOL_SPECIAL_METHOD} = C()
+        class LambdaBoolFalse(object):
+            {BOOL_SPECIAL_METHOD} = lambda self: self.foo
+            @property
+            def foo(self): return 0
+        class FalseBoolLen(object):
+            __len__ = lambda self: self.foo
+            @property
+            def foo(self): return 0
+        bool(FalseClass) #@
+        bool(TrueClass) #@
+        bool(FalseClass()) #@
+        bool(TrueClass()) #@
+        bool(B()) #@
+        bool(LambdaBoolFalse()) #@
+        bool(FalseBoolLen()) #@
+        """
+        )
+        expected = [True, True, False, True, False, False, False]
+        for node, expected_value in zip(ast_nodes, expected):
+>           inferred = next(node.infer())
+
+tests/unittest_inference.py:4523: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:352: in infer
+    yield from self._explicit_inference(self, context, **kwargs)
+astroid/__init__.py:96: in _inference_tip_cached
+    result = func(*args, **kwargs)
+astroid/brain/brain_builtin_inference.py:191: in _transform_wrapper
+    result = transform(node, context=context)
+astroid/brain/brain_builtin_inference.py:598: in infer_bool
+    bool_value = inferred.bool_value(context=context)
+astroid/bases.py:311: in bool_value
+    result = _infer_method_result_truth(self, BOOL_SPECIAL_METHOD, context)
+astroid/bases.py:160: in _infer_method_result_truth
+    for value in meth.infer_call_result(instance, context=context):
+astroid/bases.py:256: in infer_call_result
+    for node in self._proxied.igetattr("__call__", context):
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe7f572e0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+______________ test_cannot_infer_call_result_for_builtin_methods _______________
+
+    def test_cannot_infer_call_result_for_builtin_methods():
+        node = extract_node(
+            """
+        a = "fast"
+        a
+        """
+        )
+        inferred = next(node.infer())
+        lenmeth = next(inferred.igetattr("__len__"))
+        with pytest.raises(InferenceError):
+>           next(lenmeth.infer_call_result(None, None))
+E           AttributeError: 'NoneType' object has no attribute 'infer_call_result'
+
+tests/unittest_inference.py:4989: AttributeError
+___________ test_call_on_instance_with_inherited_dunder_call_method ____________
+
+    def test_call_on_instance_with_inherited_dunder_call_method():
+        """Stop inherited __call__ method from incorrectly returning wrong class
+    
+        See https://github.com/PyCQA/pylint/issues/2199
+        """
+        node = extract_node(
+            """
+        class Base:
+            def __call__(self):
+                return self
+    
+        class Sub(Base):
+            pass
+        obj = Sub()
+        val = obj()
+        val #@
+        """
+        )
+>       [val] = node.inferred()
+
+tests/unittest_inference.py:5148: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:740: in inferred
+    return list(self.infer())
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/bases.py:256: in infer_call_result
+    for node in self._proxied.igetattr("__call__", context):
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe856b490>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+___________ test_attribute_inference_should_not_access_base_classes ____________
+
+    def test_attribute_inference_should_not_access_base_classes():
+        """attributes of classes should mask ancestor attribues"""
+        code = """
+        type.__new__ #@
+        """
+        res = extract_node(code).inferred()
+        assert len(res) == 1
+>       assert res[0].parent.name == "type"
+E       AttributeError: 'NoneType' object has no attribute 'parent'
+
+tests/unittest_inference.py:5229: AttributeError
+___________________________ test_property_inference ____________________________
+
+func = <bound method infer_call of <Call l.13 at 0x7fdfe8f7ad60>>
+instance = <Call l.13 at 0x7fdfe8f7ad60>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.13 at 0x7fdfe8f7ad60>, 'context': <astroid.context.InferenceContext object at 0x7fdfea079c20>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+    def test_property_inference():
+        code = """
+        class A:
+            @property
+            def test(self):
+                return 42
+    
+            @test.setter
+            def test(self, value):
+                return "banco"
+    
+        A.test #@
+        A().test #@
+        A.test.fget(A) #@
+        A.test.fset(A, "a_value") #@
+        A.test.setter #@
+        A.test.getter #@
+        A.test.deleter #@
+        """
+        (
+            prop,
+            prop_result,
+            prop_fget_result,
+            prop_fset_result,
+            prop_setter,
+            prop_getter,
+            prop_deleter,
+        ) = extract_node(code)
+    
+        inferred = next(prop.infer())
+        assert isinstance(inferred, objects.Property)
+        assert inferred.pytype() == "builtins.property"
+        assert inferred.type == "property"
+    
+        inferred = next(prop_result.infer())
+        print(prop_result.as_string())
+        assert isinstance(inferred, nodes.Const)
+        assert inferred.value == 42
+    
+>       inferred = next(prop_fget_result.infer())
+
+tests/unittest_inference.py:5676: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.13 at 0x7fdfe8f7ad60>>
+instance = <Call l.13 at 0x7fdfe8f7ad60>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.13 at 0x7fdfe8f7ad60>.
+
+astroid/decorators.py:140: InferenceError
+----------------------------- Captured stdout call -----------------------------
+A().test
+_____ test_allow_retrieving_instance_attrs_and_special_attrs_for_functions _____
+
+    def test_allow_retrieving_instance_attrs_and_special_attrs_for_functions():
+        code = """
+        class A:
+            def test(self):
+                "a"
+            # Add `__doc__` to `FunctionDef.instance_attrs` via an `AugAssign`
+            test.__doc__ += 'b'
+            test #@
+        """
+        node = extract_node(code)
+        inferred = next(node.infer())
+>       attrs = inferred.getattr("__doc__")
+E       AttributeError: 'NoneType' object has no attribute 'getattr'
+
+tests/unittest_inference.py:6033: AttributeError
+____________________ test_implicit_parameters_bound_method _____________________
+
+func = <bound method infer_attribute of <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>>
+instance = <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>, args = (None,)
+kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>, 'context': <astroid.context.InferenceContext object at 0x7fdfe8b13e50>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+    def test_implicit_parameters_bound_method():
+        code = """
+        class A(type):
+            @classmethod
+            def test(cls, first): return first
+            def __new__(cls, name, bases, dictionary):
+                return super().__new__(cls, name, bases, dictionary)
+    
+        A.test #@
+        A.__new__ #@
+        """
+        test, dunder_new = extract_node(code)
+        test = next(test.infer())
+        assert isinstance(test, BoundMethod)
+        assert test.implicit_parameters() == 1
+    
+>       dunder_new = next(dunder_new.infer())
+
+tests/unittest_inference.py:6054: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_attribute of <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>>
+instance = <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>, args = (None,)
+kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Attribute.__new__ l.9 at 0x7fdfe7eeaa00>.
+
+astroid/decorators.py:140: InferenceError
+_________________________ test_infer_generated_setter __________________________
+
+    def test_infer_generated_setter():
+        code = """
+        class A:
+            @property
+            def test(self):
+                pass
+        A.test.setter
+        """
+        node = extract_node(code)
+        inferred = next(node.infer())
+>       assert isinstance(inferred, nodes.FunctionDef)
+E       AssertionError: assert False
+E        +  where False = isinstance(None, <class 'astroid.scoped_nodes.FunctionDef'>)
+E        +    where <class 'astroid.scoped_nodes.FunctionDef'> = nodes.FunctionDef
+
+tests/unittest_inference.py:6097: AssertionError
+_________________________ ModuleNodeTest.test_getattr __________________________
+
+self = <tests.unittest_scoped_nodes.ModuleNodeTest testMethod=test_getattr>
+
+    def test_getattr(self):
+        yo = self.module.getattr("YO")[0]
+        self.assertIsInstance(yo, nodes.ClassDef)
+        self.assertEqual(yo.name, "YO")
+        red = next(self.module.igetattr("redirect"))
+        self.assertIsInstance(red, nodes.FunctionDef)
+        self.assertEqual(red.name, "four_args")
+>       namenode = next(self.module.igetattr("NameNode"))
+
+tests/unittest_scoped_nodes.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:96: in wrapped
+    generator = _func(node, context, **kwargs)
+astroid/inference.py:268: in infer_import_from
+    module = self.do_import_module()
+astroid/mixins.py:99: in do_import_module
+    return mymodule.import_module(
+astroid/scoped_nodes.py:680: in import_module
+    return MANAGER.ast_from_module_name(absmodname)
+astroid/manager.py:190: in ast_from_module_name
+    return self.ast_from_file(found_spec.location, modname, fallback=False)
+astroid/manager.py:98: in ast_from_file
+    return AstroidBuilder(self).file_build(filepath, modname)
+astroid/builder.py:143: in file_build
+    return self._post_build(module, encoding)
+astroid/builder.py:163: in _post_build
+    self.delayed_assattr(delayed)
+astroid/builder.py:233: in delayed_assattr
+    for inferred in node.expr.infer():
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/scoped_nodes.py:2213: in infer_call_result
+    dunder_call = next(metaclass.igetattr("__call__", context))
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe7e943d0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+________ FunctionNodeTest.test_abstract_methods_are_not_implicitly_none ________
+
+self = <tests.unittest_scoped_nodes.FunctionNodeTest testMethod=test_abstract_methods_are_not_implicitly_none>
+
+    def test_abstract_methods_are_not_implicitly_none(self):
+        code = """
+            from abc import ABCMeta, abstractmethod
+    
+            class Abstract(metaclass=ABCMeta):
+                @abstractmethod
+                def foo(self):
+                    pass
+                def bar(self):
+                    print('non-empty, non-pass, no return statements')
+            Abstract().foo()  #@
+            Abstract().bar()  #@
+    
+            class Concrete(Abstract):
+                def foo(self):
+                    return 123
+            Concrete().foo()  #@
+            Concrete().bar()  #@
+        """
+        afoo, abar, cfoo, cbar = builder.extract_node(code)
+    
+>       assert next(afoo.infer()) is util.Uninferable
+
+tests/unittest_scoped_nodes.py:512: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:222: in infer_call
+    for callee in self.func.infer(context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:288: in infer_attribute
+    for owner in self.expr.infer(context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/scoped_nodes.py:2213: in infer_call_result
+    dunder_call = next(metaclass.igetattr("__call__", context))
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe7c0afa0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+_____________ FunctionNodeTest.test_no_returns_is_implicitly_none ______________
+
+self = <tests.unittest_scoped_nodes.FunctionNodeTest testMethod=test_no_returns_is_implicitly_none>
+
+    def test_no_returns_is_implicitly_none(self):
+        code = """
+            def f():
+                print('non-empty, non-pass, no return statements')
+            value = f()
+            value
+        """
+        node = builder.extract_node(code)
+        inferred = next(node.infer())
+>       assert isinstance(inferred, nodes.Const)
+E       AssertionError: assert False
+E        +  where False = isinstance(Uninferable, <class 'astroid.node_classes.Const'>)
+E        +    where <class 'astroid.node_classes.Const'> = nodes.Const
+
+tests/unittest_scoped_nodes.py:478: AssertionError
+___________ FunctionNodeTest.test_only_raises_is_not_implicitly_none ___________
+
+func = <bound method infer_call of <Call l.4 at 0x7fdfe8e73340>>
+instance = <Call l.4 at 0x7fdfe8e73340>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+>           yield next(generator)
+E           StopIteration: {'node': <Call l.4 at 0x7fdfe8e73340>, 'context': <astroid.context.InferenceContext object at 0x7fdfe75114f0>}
+
+astroid/decorators.py:135: StopIteration
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.unittest_scoped_nodes.FunctionNodeTest testMethod=test_only_raises_is_not_implicitly_none>
+
+    def test_only_raises_is_not_implicitly_none(self):
+        code = """
+            def f():
+                raise SystemExit()
+            f()
+        """
+        node = builder.extract_node(code)  # type: nodes.Call
+>       inferred = next(node.infer())
+
+tests/unittest_scoped_nodes.py:488: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+func = <bound method infer_call of <Call l.4 at 0x7fdfe8e73340>>
+instance = <Call l.4 at 0x7fdfe8e73340>, args = (None,), kwargs = {}
+
+    @wrapt.decorator
+    def raise_if_nothing_inferred(func, instance, args, kwargs):
+        generator = func(*args, **kwargs)
+    
+        try:
+            yield next(generator)
+        except StopIteration as error:
+            # generator is empty
+            if error.args:
+                # pylint: disable=not-a-mapping
+>               raise exceptions.InferenceError(**error.args[0]) from error
+E               astroid.exceptions.InferenceError: Inference failed for <Call l.4 at 0x7fdfe8e73340>.
+
+astroid/decorators.py:140: InferenceError
+_________________ ClassNodeTest.test_nonregr_infer_callresult __________________
+
+self = <tests.unittest_scoped_nodes.ClassNodeTest testMethod=test_nonregr_infer_callresult>
+
+    def test_nonregr_infer_callresult(self):
+        astroid = builder.parse(
+            """
+            class Delegate(object):
+                def __get__(self, obj, cls):
+                    return getattr(obj._subject, self.attribute)
+    
+            class CompositeBuilder(object):
+                __call__ = Delegate()
+    
+            builder = CompositeBuilder(result, composite)
+            tgts = builder()
+        """
+        )
+        instance = astroid["tgts"]
+        # used to raise "'_Yes' object is not iterable", see
+        # https://bitbucket.org/logilab/astroid/issue/17
+>       self.assertEqual(list(instance.infer()), [util.Uninferable])
+
+tests/unittest_scoped_nodes.py:1202: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/bases.py:135: in _infer_stmts
+    for inferred in stmt.infer(context=context):
+astroid/node_classes.py:372: in infer
+    for i, result in enumerate(generator):
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/bases.py:256: in infer_call_result
+    for node in self._proxied.igetattr("__call__", context):
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe8e60d30>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+____________________ ClassNodeTest.test_slots_for_dict_keys ____________________
+
+self = <tests.unittest_scoped_nodes.ClassNodeTest testMethod=test_slots_for_dict_keys>
+
+    def test_slots_for_dict_keys(self):
+        module = builder.parse(
+            """
+        class Issue(object):
+          SlotDefaults = {'id': 0, 'id1':1}
+          __slots__ = SlotDefaults.keys()
+        """
+        )
+        cls = module["Issue"]
+        slots = cls.slots()
+>       self.assertEqual(len(slots), 2)
+E       TypeError: object of type 'NoneType' has no len()
+
+tests/unittest_scoped_nodes.py:1261: TypeError
+_____________ test_metaclass_cannot_infer_call_yields_an_instance ______________
+
+    def test_metaclass_cannot_infer_call_yields_an_instance():
+        node = builder.extract_node(
+            """
+        from undefined import Undefined
+        class Meta(type):
+            __call__ = Undefined
+        class A(metaclass=Meta):
+            pass
+        A()
+        """
+        )
+>       inferred = next(node.infer())
+
+tests/unittest_scoped_nodes.py:2133: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+astroid/node_classes.py:358: in infer
+    yield from self._infer(context, **kwargs)
+astroid/decorators.py:135: in raise_if_nothing_inferred
+    yield next(generator)
+astroid/decorators.py:99: in wrapped
+    res = next(generator)
+astroid/inference.py:228: in infer_call
+    yield from callee.infer_call_result(caller=self, context=callcontext)
+astroid/scoped_nodes.py:2213: in infer_call_result
+    dunder_call = next(metaclass.igetattr("__call__", context))
+astroid/scoped_nodes.py:2566: in igetattr
+    attributes = [first_attr] + [
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fdfe66388e0>
+
+    attributes = [first_attr] + [
+        attr
+        for attr in attributes
+>       if attr.parent and attr.parent.scope() == first_scope
+    ]
+E   AttributeError: 'NoneType' object has no attribute 'parent'
+
+astroid/scoped_nodes.py:2569: AttributeError
+=============================== warnings summary ===============================
+astroid/interpreter/_import/util.py:4
+  /testbed/astroid/interpreter/_import/util.py:4: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    import pkg_resources
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/unittest_inference.py::InferenceUtilsTest::test_path_wrapper
+PASSED tests/unittest_inference.py::InferenceTest::test_advanced_tupleassign_name_inference1
+PASSED tests/unittest_inference.py::InferenceTest::test_advanced_tupleassign_name_inference2
+PASSED tests/unittest_inference.py::InferenceTest::test_ancestors_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_ancestors_inference2
+PASSED tests/unittest_inference.py::InferenceTest::test_args_default_inference1
+PASSED tests/unittest_inference.py::InferenceTest::test_args_default_inference2
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_different_types_aug_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_different_types_aug_not_implemented_rop_fallback
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_different_types_augop_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_different_types_no_method_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_same_type_aug_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_same_type_aug_not_implemented_normal_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_same_type_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_subtype_aug_op_is_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_subtype_both_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_aug_op_subtype_normal_op_is_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_augassign
+PASSED tests/unittest_inference.py::InferenceTest::test_augop_supertypes_augop_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_augop_supertypes_none_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_augop_supertypes_normal_binop_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_augop_supertypes_not_implemented_returned_for_all
+PASSED tests/unittest_inference.py::InferenceTest::test_augop_supertypes_reflected_binop_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_bin_op_classes
+PASSED tests/unittest_inference.py::InferenceTest::test_bin_op_supertype_more_complicated_example
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_custom_class
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_float_div
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_add
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_bitand
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_bitor
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_bitxor
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_shiftleft
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_shiftright
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_int_sub
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_list_mul
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_list_mul_int
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_list_mul_none
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_on_self
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_other_type
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_other_type_using_reflected_operands
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_reflected_and_not_implemented_is_type_error
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_str_mul
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_tuple_add
+PASSED tests/unittest_inference.py::InferenceTest::test_binary_op_type_errors
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_ambiguity
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_different_types_no_method_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_different_types_normal_not_implemented_and_reflected
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_different_types_reflected_and_normal_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_different_types_reflected_only
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_different_types_unknown_bases
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_inference_errors
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_list_with_elts
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_same_types
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_subtype
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_subtype_implemented_in_parent
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_subtype_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_supertype
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_supertype_both_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_binop_supertype_rop_not_implemented
+PASSED tests/unittest_inference.py::InferenceTest::test_bool_value
+PASSED tests/unittest_inference.py::InferenceTest::test_bool_value_instances
+PASSED tests/unittest_inference.py::InferenceTest::test_bool_value_recursive
+PASSED tests/unittest_inference.py::InferenceTest::test_bool_value_variable
+PASSED tests/unittest_inference.py::InferenceTest::test_bound_method_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_bt_ancestor_crash
+PASSED tests/unittest_inference.py::InferenceTest::test_builtin_help
+PASSED tests/unittest_inference.py::InferenceTest::test_builtin_inference_py3k
+PASSED tests/unittest_inference.py::InferenceTest::test_builtin_name_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_builtin_types
+PASSED tests/unittest_inference.py::InferenceTest::test_bytes_subscript
+PASSED tests/unittest_inference.py::InferenceTest::test_callfunc_context_func
+PASSED tests/unittest_inference.py::InferenceTest::test_callfunc_context_lambda
+PASSED tests/unittest_inference.py::InferenceTest::test_callfunc_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_class_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_classmethod_inferred_by_context
+PASSED tests/unittest_inference.py::InferenceTest::test_context_call_for_context_managers
+PASSED tests/unittest_inference.py::InferenceTest::test_del1
+PASSED tests/unittest_inference.py::InferenceTest::test_del2
+PASSED tests/unittest_inference.py::InferenceTest::test_delayed_attributes_without_slots
+PASSED tests/unittest_inference.py::InferenceTest::test_dict_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_dict_inference_for_multiple_starred
+PASSED tests/unittest_inference.py::InferenceTest::test_dict_inference_kwargs
+PASSED tests/unittest_inference.py::InferenceTest::test_dict_inference_unpack_repeated_key
+PASSED tests/unittest_inference.py::InferenceTest::test_dict_invalid_args
+PASSED tests/unittest_inference.py::InferenceTest::test_exc_ancestors
+PASSED tests/unittest_inference.py::InferenceTest::test_except_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_f_arg_f
+PASSED tests/unittest_inference.py::InferenceTest::test_factory_method
+PASSED tests/unittest_inference.py::InferenceTest::test_factory_methods_cls_call
+PASSED tests/unittest_inference.py::InferenceTest::test_float_complex_ambiguity
+PASSED tests/unittest_inference.py::InferenceTest::test_frozenset_builtin_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_function_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_genexpr_bool_value
+PASSED tests/unittest_inference.py::InferenceTest::test_getattr_inference1
+PASSED tests/unittest_inference.py::InferenceTest::test_getattr_inference2
+PASSED tests/unittest_inference.py::InferenceTest::test_getattr_inference3
+PASSED tests/unittest_inference.py::InferenceTest::test_getattr_inference4
+PASSED tests/unittest_inference.py::InferenceTest::test_getitem_of_class_raised_type_error
+PASSED tests/unittest_inference.py::InferenceTest::test_im_func_unwrap
+PASSED tests/unittest_inference.py::InferenceTest::test_import_as
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_abstract_property_return_values
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arg_called_object_when_used_as_index_is_uninferable
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arg_called_type_defined_in_outer_scope_is_uninferable
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arg_called_type_is_uninferable
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arg_called_type_when_used_as_index_is_uninferable
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arg_called_type_when_used_as_subscript_is_uninferable
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_arguments
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_call_result_crash
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_cls_in_class_methods
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_coercion_rules_for_floats_complex
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_empty_nodes
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_subclass_attr_inner_class
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_subclass_attr_inner_class_works_indirectly
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_subclass_attr_instance_attr
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_subclass_attr_instance_attr_indirect
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_subclass_attr_outer_class
+PASSED tests/unittest_inference.py::InferenceTest::test_infer_variable_arguments
+PASSED tests/unittest_inference.py::InferenceTest::test_inference_restrictions
+PASSED tests/unittest_inference.py::InferenceTest::test_inferring_context_manager_skip_index_error
+PASSED tests/unittest_inference.py::InferenceTest::test_inferring_with_contextlib_contextmanager
+PASSED tests/unittest_inference.py::InferenceTest::test_inferring_with_contextlib_contextmanager_failures
+PASSED tests/unittest_inference.py::InferenceTest::test_inferring_with_statement
+PASSED tests/unittest_inference.py::InferenceTest::test_inferring_with_statement_failures
+PASSED tests/unittest_inference.py::InferenceTest::test_infinite_loop_for_decorators
+PASSED tests/unittest_inference.py::InferenceTest::test_inner_value_redefined_by_subclass
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_binary_operations
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_binary_operations_multiple_methods
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_binary_operations_parent
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_slicing
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_slicing_fails
+PASSED tests/unittest_inference.py::InferenceTest::test_instance_slicing_slices
+PASSED tests/unittest_inference.py::InferenceTest::test_invalid_slicing_primaries
+PASSED tests/unittest_inference.py::InferenceTest::test_invalid_subscripts
+PASSED tests/unittest_inference.py::InferenceTest::test_lambda_as_methods
+PASSED tests/unittest_inference.py::InferenceTest::test_list_builtin_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_list_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_listassign_name_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_lookup_cond_branches
+PASSED tests/unittest_inference.py::InferenceTest::test_matmul
+PASSED tests/unittest_inference.py::InferenceTest::test_metaclass__getitem__
+PASSED tests/unittest_inference.py::InferenceTest::test_metaclass_subclasses_arguments_are_classes_not_instances
+PASSED tests/unittest_inference.py::InferenceTest::test_metaclass_with_keyword_args
+PASSED tests/unittest_inference.py::InferenceTest::test_method_argument
+PASSED tests/unittest_inference.py::InferenceTest::test_module_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_mul_list_supports__index__
+PASSED tests/unittest_inference.py::InferenceTest::test_mulassign_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_name_bool_value
+PASSED tests/unittest_inference.py::InferenceTest::test_nested_contextmanager
+PASSED tests/unittest_inference.py::InferenceTest::test_no_infinite_ancestor_loop
+PASSED tests/unittest_inference.py::InferenceTest::test_no_runtime_error_in_repeat_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_absolute_import
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_func_arg
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_func_global
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_getitem_empty_tuple
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_inference_modifying_col_offset
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_instance_attrs
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_lambda_arg
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_layed_dictunpack
+PASSED tests/unittest_inference.py::InferenceTest::test_nonregr_multi_referential_addition
+PASSED tests/unittest_inference.py::InferenceTest::test_pluggable_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_property
+PASSED tests/unittest_inference.py::InferenceTest::test_python25_no_relative_import
+PASSED tests/unittest_inference.py::InferenceTest::test_scope_lookup_same_attributes
+PASSED tests/unittest_inference.py::InferenceTest::test_set_builtin_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_simple_for
+PASSED tests/unittest_inference.py::InferenceTest::test_simple_for_genexpr
+PASSED tests/unittest_inference.py::InferenceTest::test_simple_subscript
+PASSED tests/unittest_inference.py::InferenceTest::test_simple_tuple
+PASSED tests/unittest_inference.py::InferenceTest::test_slicing_list
+PASSED tests/unittest_inference.py::InferenceTest::test_slicing_str
+PASSED tests/unittest_inference.py::InferenceTest::test_slicing_tuple
+PASSED tests/unittest_inference.py::InferenceTest::test_special_method_masquerading_as_another
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_list_literal
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_literals_inference_issues
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_mapping_inference_issues
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_mapping_literal
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_mapping_literal_no_inference_possible
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_mapping_literal_non_const_keys_values
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_set_literal
+PASSED tests/unittest_inference.py::InferenceTest::test_starred_in_tuple_literal
+PASSED tests/unittest_inference.py::InferenceTest::test_stop_iteration_leak
+PASSED tests/unittest_inference.py::InferenceTest::test_str_methods
+PASSED tests/unittest_inference.py::InferenceTest::test_subscript_inference_error
+PASSED tests/unittest_inference.py::InferenceTest::test_subscript_multi_slice
+PASSED tests/unittest_inference.py::InferenceTest::test_subscript_multi_value
+PASSED tests/unittest_inference.py::InferenceTest::test_subscript_supports__index__
+PASSED tests/unittest_inference.py::InferenceTest::test_swap_assign_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_tuple_builtin_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_tuple_then_list
+PASSED tests/unittest_inference.py::InferenceTest::test_tupleassign_name_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_two_parents_from_same_module
+PASSED tests/unittest_inference.py::InferenceTest::test_type__new__invalid_bases
+PASSED tests/unittest_inference.py::InferenceTest::test_type__new__invalid_mcs_argument
+PASSED tests/unittest_inference.py::InferenceTest::test_type__new__invalid_name
+PASSED tests/unittest_inference.py::InferenceTest::test_type__new__not_enough_arguments
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_empty_type_errors
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_not
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_op_assignment
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_op_classes
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_op_instance_method_not_callable
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_op_leaks_stop_iteration
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_op_numbers
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_operands
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_type_errors
+PASSED tests/unittest_inference.py::InferenceTest::test_unary_type_errors_for_non_instance_objects
+PASSED tests/unittest_inference.py::InferenceTest::test_unbound_method_inference
+PASSED tests/unittest_inference.py::InferenceTest::test_unicode_methods
+PASSED tests/unittest_inference.py::GetattrTest::test_attribute_missing
+PASSED tests/unittest_inference.py::GetattrTest::test_attrname_not_string
+PASSED tests/unittest_inference.py::GetattrTest::test_default
+PASSED tests/unittest_inference.py::GetattrTest::test_lambda
+PASSED tests/unittest_inference.py::GetattrTest::test_lookup
+PASSED tests/unittest_inference.py::GetattrTest::test_yes_when_unknown
+PASSED tests/unittest_inference.py::HasattrTest::test_attribute_is_missing
+PASSED tests/unittest_inference.py::HasattrTest::test_attribute_is_not_missing
+PASSED tests/unittest_inference.py::HasattrTest::test_inference_errors
+PASSED tests/unittest_inference.py::HasattrTest::test_lambda
+PASSED tests/unittest_inference.py::BoolOpTest::test_bool_ops
+PASSED tests/unittest_inference.py::BoolOpTest::test_other_nodes
+PASSED tests/unittest_inference.py::BoolOpTest::test_yes_when_unknown
+PASSED tests/unittest_inference.py::TestCallable::test_callable_methods
+PASSED tests/unittest_inference.py::TestCallable::test_inference_errors
+PASSED tests/unittest_inference.py::TestCallable::test_not_callable
+PASSED tests/unittest_inference.py::TestBool::test_bool
+PASSED tests/unittest_inference.py::TestBool::test_bool_instance_not_callable
+PASSED tests/unittest_inference.py::TestType::test_type
+PASSED tests/unittest_inference.py::ArgumentsTest::test_args
+PASSED tests/unittest_inference.py::ArgumentsTest::test_defaults
+PASSED tests/unittest_inference.py::ArgumentsTest::test_fail_to_infer_args
+PASSED tests/unittest_inference.py::ArgumentsTest::test_kwargs
+PASSED tests/unittest_inference.py::ArgumentsTest::test_kwargs_access_by_name
+PASSED tests/unittest_inference.py::ArgumentsTest::test_kwargs_and_other_named_parameters
+PASSED tests/unittest_inference.py::ArgumentsTest::test_kwargs_are_overridden
+PASSED tests/unittest_inference.py::ArgumentsTest::test_kwonly_args
+PASSED tests/unittest_inference.py::ArgumentsTest::test_multiple_kwargs
+PASSED tests/unittest_inference.py::ArgumentsTest::test_multiple_starred_args
+PASSED tests/unittest_inference.py::SliceTest::test_slice
+PASSED tests/unittest_inference.py::SliceTest::test_slice_attributes
+PASSED tests/unittest_inference.py::SliceTest::test_slice_inference_error
+PASSED tests/unittest_inference.py::SliceTest::test_slice_type
+PASSED tests/unittest_inference.py::CallSiteTest::test_call_site
+PASSED tests/unittest_inference.py::CallSiteTest::test_call_site_starred_args
+PASSED tests/unittest_inference.py::CallSiteTest::test_call_site_valid_arguments
+PASSED tests/unittest_inference.py::CallSiteTest::test_duplicated_keyword_arguments
+PASSED tests/unittest_inference.py::ObjectDunderNewTest::test_object_dunder_new_is_inferred_if_decorator
+PASSED tests/unittest_inference.py::test_augassign_recursion
+PASSED tests/unittest_inference.py::test_infer_custom_inherit_from_property
+PASSED tests/unittest_inference.py::test_unpack_dicts_in_assignment
+PASSED tests/unittest_inference.py::test_slice_inference_in_for_loops
+PASSED tests/unittest_inference.py::test_slice_inference_in_for_loops_not_working
+PASSED tests/unittest_inference.py::test_unpacking_starred_and_dicts_in_assignment
+PASSED tests/unittest_inference.py::test_unpacking_starred_empty_list_in_assignment
+PASSED tests/unittest_inference.py::test_regression_infinite_loop_decorator
+PASSED tests/unittest_inference.py::test_stop_iteration_in_int
+PASSED tests/unittest_inference.py::TestInferencePropagation::test_call_starargs_propagation
+PASSED tests/unittest_inference.py::TestInferencePropagation::test_call_kwargs_propagation
+PASSED tests/unittest_inference.py::test_limit_inference_result_amount
+PASSED tests/unittest_inference.py::test_attribute_mro_object_inference
+PASSED tests/unittest_inference.py::test_inferred_sequence_unpacking_works
+PASSED tests/unittest_inference.py::test_recursion_error_inferring_slice
+PASSED tests/unittest_inference.py::test_exception_lookup_last_except_handler_wins
+PASSED tests/unittest_inference.py::test_exception_lookup_name_bound_in_except_handler
+PASSED tests/unittest_inference.py::test_builtin_inference_list_of_exceptions
+PASSED tests/unittest_inference.py::test_cannot_getattr_ann_assigns
+PASSED tests/unittest_inference.py::test_prevent_recursion_error_in_igetattr_and_context_manager_inference
+PASSED tests/unittest_inference.py::test_infer_context_manager_with_unknown_args
+PASSED tests/unittest_inference.py::test_subclass_of_exception[\n        class Error(Exception):\n            pass\n\n        a = Error()\n        a #@\n        ]
+PASSED tests/unittest_inference.py::test_subclass_of_exception[\n        class Error(Exception):\n            def method(self):\n                 self #@\n        ]
+PASSED tests/unittest_inference.py::test_ifexp_inference
+PASSED tests/unittest_inference.py::test_assert_last_function_returns_none_on_inference
+PASSED tests/unittest_inference.py::test_posonlyargs_inference
+PASSED tests/unittest_inference.py::test_infer_args_unpacking_of_self
+PASSED tests/unittest_inference.py::test_infer_exception_instance_attributes
+PASSED tests/unittest_inference.py::test_inference_is_limited_to_the_boundnode[\n        class A:\n            def __enter__(self):\n                return self\n            def __exit__(self, err_type, err, traceback):\n                return\n        class B(A):\n            pass\n        with B() as b:\n            b #@\n        -B]
+PASSED tests/unittest_inference.py::test_inference_is_limited_to_the_boundnode[\n    class A:\n        def __enter__(self):\n            return A()\n        def __exit__(self, err_type, err, traceback):\n            return\n    class B(A):\n            pass\n    with B() as b:\n        b #@\n    -A]
+PASSED tests/unittest_inference.py::test_inference_is_limited_to_the_boundnode[\n        class A:\n            def test(self):\n                return A()\n        class B(A):\n            def test(self):\n                return A.test(self)\n        B().test()\n        -A]
+PASSED tests/unittest_inference.py::test_property_as_string
+PASSED tests/unittest_inference.py::test_property_callable_inference
+PASSED tests/unittest_inference.py::test_recursion_error_inferring_builtin_containers
+PASSED tests/unittest_inference.py::test_inferaugassign_picking_parent_instead_of_stmt
+PASSED tests/unittest_inference.py::test_classmethod_from_builtins_inferred_as_bound
+PASSED tests/unittest_inference.py::test_infer_dict_passes_context
+PASSED tests/unittest_inference.py::test_custom_decorators_for_classmethod_and_staticmethods[\n            def klassmethod1(method):\n                @classmethod\n                def inner(cls):\n                    return method(cls)\n                return inner\n\n            class X(object):\n                @klassmethod1\n                def x(cls):\n                    return 'X'\n            X.x\n            -BoundMethod-classmethod]
+PASSED tests/unittest_inference.py::test_custom_decorators_for_classmethod_and_staticmethods[\n            def staticmethod1(method):\n                @staticmethod\n                def inner(cls):\n                    return method(cls)\n                return inner\n\n            class X(object):\n                @staticmethod1\n                def x(cls):\n                    return 'X'\n            X.x\n            -FunctionDef-staticmethod]
+PASSED tests/unittest_inference.py::test_custom_decorators_for_classmethod_and_staticmethods[\n            def klassmethod1(method):\n                def inner(cls):\n                    return method(cls)\n                return classmethod(inner)\n\n            class X(object):\n                @klassmethod1\n                def x(cls):\n                    return 'X'\n            X.x\n            -BoundMethod-classmethod]
+PASSED tests/unittest_inference.py::test_custom_decorators_for_classmethod_and_staticmethods[\n            def staticmethod1(method):\n                def inner(cls):\n                    return method(cls)\n                return staticmethod(inner)\n\n            class X(object):\n                @staticmethod1\n                def x(cls):\n                    return 'X'\n            X.x\n            -FunctionDef-staticmethod]
+PASSED tests/unittest_inference.py::test_dataclasses_subscript_inference_recursion_error_39
+PASSED tests/unittest_inference.py::test_self_reference_infer_does_not_trigger_recursion_error
+PASSED tests/unittest_inference.py::test_inferring_properties_multiple_time_does_not_mutate_locals_multiple_times
+PASSED tests/unittest_inference.py::test_getattr_fails_on_empty_values
+PASSED tests/unittest_inference.py::test_infer_first_argument_of_static_method_in_metaclass
+PASSED tests/unittest_inference.py::test_recursion_error_metaclass_monkeypatching
+PASSED tests/unittest_inference.py::test_super_inference_of_abstract_property
+PASSED tests/unittest_inference.py::test_infer_list_of_uninferables_does_not_crash
+PASSED tests/unittest_inference.py::test_issue926_infer_stmts_referencing_same_name_is_not_uninferable
+PASSED tests/unittest_inference.py::test_issue926_binop_referencing_same_name_is_not_uninferable
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_dict_interface
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_file_stream_api
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_file_stream_in_memory
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_file_stream_physical
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_import_1
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_import_2
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_module_getattr
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_public_names
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_relative_to_absolute_name
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_relative_to_absolute_name_beyond_top_level
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_special_attributes
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_stream_api
+PASSED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_wildcard_import_names
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_argnames
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_decorator_builtin_descriptors
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_default_value
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_dict_interface
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_dunder_class_local_to_classmethod
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_dunder_class_local_to_function
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_dunder_class_local_to_method
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_format_args
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_format_args_keyword_only_args
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_four_args
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_func_instance_attr
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_igetattr
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_is_abstract
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_is_abstract_decorated
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_is_generator
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_is_method
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_lambda_pytype
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_lambda_qname
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_method_init_subclass
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_navigation
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_return_annotation_is_not_the_last
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_return_nothing
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_special_attributes
+PASSED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_type_builtin_descriptor_subclasses
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test__bases__attribute
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test__mro__attribute
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_add_metaclass
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_all_ancestors_need_slots
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_ancestors
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_extra_decorators
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_extra_decorators_frame_is_not_class
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_extra_decorators_only_assignment_names_are_considered
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_extra_decorators_only_callfunc_are_considered
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_extra_decorators_only_same_name_considered
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_getattr
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_class_keywords
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_classmethod_attributes
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_cls_special_attributes_1
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_cls_special_attributes_2
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_dict_interface
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_duplicate_bases_namedtuple
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_extra_decorators_only_class_level_assignments
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_function_with_decorator_lineno
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_generator_from_infer_call_result_parent
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_getattr_from_grandpa
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_getattr_method_transform
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_has_dynamic_getattr
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_implicit_metaclass
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_implicit_metaclass_lookup
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_inner_classes
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_attr_ancestors
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_bound_method_lambdas
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_bound_method_lambdas_2
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_getattr
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_getattr_with_class_attr
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_instance_special_attributes
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_kite_graph
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_local_attr_ancestors
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_local_attr_invalid_mro
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_local_attr_mro
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_error
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_lookup
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_lookup_inference_errors
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_lookup_using_same_class
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_type
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_metaclass_yes_leak
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_methods
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_1
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_2
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_3
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_4
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_5
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_6
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_7
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_error_1
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_generic_error_2
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_with_attribute_classes
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_mro_with_factories
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_navigation
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_no_infinite_metaclass_loop
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_no_infinite_metaclass_loop_with_redefine
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_slots
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_slots_added_dynamically_still_inferred
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_slots_empty_list_of_slots
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_slots_taken_from_parents
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_type
+PASSED tests/unittest_scoped_nodes.py::ClassNodeTest::test_type_three_arguments
+PASSED tests/unittest_scoped_nodes.py::test_issue940_metaclass_subclass_property
+PASSED tests/unittest_scoped_nodes.py::test_issue940_property_grandchild
+PASSED tests/unittest_scoped_nodes.py::test_issue940_metaclass_property
+PASSED tests/unittest_scoped_nodes.py::test_issue940_with_metaclass_class_context_property
+PASSED tests/unittest_scoped_nodes.py::test_issue940_metaclass_values_funcdef
+PASSED tests/unittest_scoped_nodes.py::test_issue940_metaclass_derived_funcdef
+PASSED tests/unittest_scoped_nodes.py::test_issue940_metaclass_funcdef_is_not_datadescriptor
+PASSED tests/unittest_scoped_nodes.py::test_issue940_enums_as_a_real_world_usecase
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef func(a, b, /, d, e):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef func(a, b=None, /, d=None, e=None):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef func(a, other, other, b=None, /, d=None, e=None):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef func(a, other, other, b=None, /, d=None, e=None, **kwargs):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef name(p1, p2, /, p_or_kw, *, kw):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef __init__(self, other=(), /, **kw):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_python_38[\ndef __init__(self: int, other: float, /, **kw):\n    pass\n]
+PASSED tests/unittest_scoped_nodes.py::test_posonlyargs_default_value
+PASSED tests/unittest_scoped_nodes.py::test_ancestor_with_generic
+SKIPPED [1] tests/unittest_inference.py:3771: These tests require the six library
+SKIPPED [1] tests/unittest_inference.py:3789: These tests require the six library
+SKIPPED [1] tests/unittest_inference.py:3009: These tests require the six library
+SKIPPED [1] tests/unittest_inference.py:927: pathlib.Path cannot be inferred on Python 3.8
+SKIPPED [1] tests/unittest_inference.py:3364: These tests require the six library
+SKIPPED [1] tests/unittest_inference.py:2975: These tests require the six library
+SKIPPED [1] tests/unittest_inference.py:5878: Exact inference with dataclasses (replace function) in python3.9
+SKIPPED [1] tests/unittest_scoped_nodes.py:1145: These tests require the six library
+SKIPPED [1] tests/unittest_scoped_nodes.py:1172: These tests require the six library
+SKIPPED [1] tests/unittest_scoped_nodes.py:1328: These tests require the six library
+XFAIL tests/unittest_inference.py::InferenceTest::test_descriptor_are_callable - Descriptors are not properly inferred as callable
+XFAIL tests/unittest_inference.py::InferenceTest::test_function_metaclasses - Does not support function metaclasses
+XFAIL tests/unittest_inference.py::InferenceTest::test_inner_value_redefined_by_subclass_with_mro - Cannot reuse inner value due to inference context reuse
+XFAIL tests/unittest_inference.py::InferenceTest::test_metaclass_arguments_are_classes_not_instances - Metaclass arguments not inferred as classes
+XFAIL tests/unittest_inference.py::InferenceTest::test_string_interpolation - String interpolation is incorrect for modulo formatting
+XFAIL tests/unittest_inference.py::TestInferencePropagation::test_call_context_propagation - Relying on path copy
+XFAIL tests/unittest_inference.py::test_recursion_error_self_reference_type_call - Cannot fully infer all the base classes properly.
+FAILED tests/unittest_inference.py::InferenceTest::test__new__ - astroid.exce...
+FAILED tests/unittest_inference.py::InferenceTest::test__new__bound_methods
+FAILED tests/unittest_inference.py::InferenceTest::test_builtin_open - Assert...
+FAILED tests/unittest_inference.py::InferenceTest::test_conversion_of_dict_methods
+FAILED tests/unittest_inference.py::InferenceTest::test_factory_methods_object_new_call
+FAILED tests/unittest_inference.py::InferenceTest::test_infer_call_result_invalid_dunder_call_on_instance
+FAILED tests/unittest_inference.py::InferenceTest::test_infer_nested - astroi...
+FAILED tests/unittest_inference.py::InferenceTest::test_inferring_context_manager_unpacking_inference_error
+FAILED tests/unittest_inference.py::InferenceTest::test_metaclass_custom_dunder_call
+FAILED tests/unittest_inference.py::InferenceTest::test_metaclass_custom_dunder_call_boundnode
+FAILED tests/unittest_inference.py::InferenceTest::test_type__new__invalid_attrs
+FAILED tests/unittest_inference.py::InferenceTest::test_type__new__metaclass_and_ancestors_lookup
+FAILED tests/unittest_inference.py::InferenceTest::test_type__new__metaclass_lookup
+FAILED tests/unittest_inference.py::InferenceTest::test_type__new__with_metaclass
+FAILED tests/unittest_inference.py::TestCallable::test_callable - AttributeEr...
+FAILED tests/unittest_inference.py::TestBool::test_bool_bool_special_method
+FAILED tests/unittest_inference.py::test_cannot_infer_call_result_for_builtin_methods
+FAILED tests/unittest_inference.py::test_call_on_instance_with_inherited_dunder_call_method
+FAILED tests/unittest_inference.py::test_attribute_inference_should_not_access_base_classes
+FAILED tests/unittest_inference.py::test_property_inference - astroid.excepti...
+FAILED tests/unittest_inference.py::test_allow_retrieving_instance_attrs_and_special_attrs_for_functions
+FAILED tests/unittest_inference.py::test_implicit_parameters_bound_method - a...
+FAILED tests/unittest_inference.py::test_infer_generated_setter - AssertionEr...
+FAILED tests/unittest_scoped_nodes.py::ModuleNodeTest::test_getattr - Attribu...
+FAILED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_abstract_methods_are_not_implicitly_none
+FAILED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_no_returns_is_implicitly_none
+FAILED tests/unittest_scoped_nodes.py::FunctionNodeTest::test_only_raises_is_not_implicitly_none
+FAILED tests/unittest_scoped_nodes.py::ClassNodeTest::test_nonregr_infer_callresult
+FAILED tests/unittest_scoped_nodes.py::ClassNodeTest::test_slots_for_dict_keys
+FAILED tests/unittest_scoped_nodes.py::test_metaclass_cannot_infer_call_yields_an_instance
+======= 30 failed, 414 passed, 10 skipped, 7 xfailed, 1 warning in 4.29s =======
++ SWEBENCH_TEST_EXIT_CODE=1
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 1'
++ git checkout 53a20335357bbd734d74c3bfe22e3518f74f4d11 tests/unittest_inference.py tests/unittest_scoped_nodes.py
+>>>>> Test Exit Code: 1
+Updated 2 paths from dc601ff8

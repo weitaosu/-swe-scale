@@ -1,0 +1,35 @@
+{
+  "run_id": "20261130T234336-9b98066d",
+  "stage": "benchmark_agent",
+  "started_at": "2026-11-30T23:43:36.106280+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "adapter",
+    "suite": "development20"
+  },
+  "config_sha256": "aad31611be1810afa0c769b81b17b1718f516c4f3174b8ea6a0bc08b2599971d",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_v1_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pylint-dev__astroid-1903"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 246281,
+  "parent_pid": 196330,
+  "condition_id": null,
+  "source_snapshot_sha256": "7b792f8c879cd32753fcf50fdb47483ccab0be39c4e2e7e8e94f4664022624e6",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:46:45.078491+00:00",
+  "elapsed_seconds": 184.90869015899807
+}

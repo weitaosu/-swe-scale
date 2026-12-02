@@ -1,0 +1,38 @@
+{
+  "instance_id": "pvlib__pvlib-python-807",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pvlib__pvlib-python-807",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-7B-Instruct-lora",
+    "model_patch": "diff --git a/pvlib/irradiance.py b/pvlib/irradiance.py\nindex 9c62a01..34a2676 100644\n--- a/pvlib/irradiance.py\n+++ b/pvlib/irradiance.py\n@@ -1,4 +1,8 @@\n \"\"\"\n+from typing import Union, List\n+\n+from typing import Union, List\n+\n The ``irradiance`` module contains functions for modeling global\n horizontal irradiance, direct normal irradiance, diffuse horizontal\n irradiance, and total irradiance under various conditions.\n@@ -9,6 +13,25 @@ from collections import OrderedDict\n from functools import partial\n \n import numpy as np\n+def smooth_irradiance(irradiance_data: Union[np.ndarray, List[List[float]]], wavelet='db4', level=5) -> np.ndarray:\n+    \"\"\"\n+    Smooths the irradiance data using the Wavelet Variability Model.\n+\n+    Parameters:\n+        irradiance_data (Union[np.ndarray, List[List[float]]]): Input irradiance data.\n+        wavelet (str): Type of wavelet to use for smoothing. Default is 'db4'.\n+        level (int): Level of decomposition. Default is 5.\n+\n+    Returns:\n+        np.ndarray: Smoothed irradiance data.\n+    \"\"\"\n+    model = WaveletVariabilityModel(wavelet=wavelet, level=level)\n+    model.fit(irradiance_data)\n+    smoothed_data = model.predict(irradiance_data)\n+    return smoothed_data\n+\n+from .wavelet_variability_model import WaveletVariabilityModel\n+\n import pandas as pd\n \n from pvlib import atmosphere, solarposition, tools\ndiff --git a/pvlib/wavelet_variability_model.py b/pvlib/wavelet_variability_model.py\nnew file mode 100644\nindex 0000000..2994a19\n--- /dev/null\n+++ b/pvlib/wavelet_variability_model.py\n@@ -0,0 +1,63 @@\n+from typing import Union, List, Dict\n+import numpy as np\n+import pywt\n+\n+class WaveletVariabilityModel:\n+    def __init__(self, wavelet='db4', level=5):\n+        self.wavelet = wavelet\n+        self.level = level\n+\n+    def fit(self, data: Union[np.ndarray, List[List[float]]]) -> None:\n+        \"\"\"\n+        Fit the wavelet variability model to the input data.\n+\n+        Parameters:\n+            data (Union[np.ndarray, List[List[float]]]): Input data for fitting.\n+        \"\"\"\n+        self.coeffs = self._transform(np.array(data))\n+\n+    def predict(self, data: Union[np.ndarray, List[List[float]]]) -> np.ndarray:\n+        \"\"\"\n+        Predict the smoothed data using the fitted wavelet variability model.\n+\n+        Parameters:\n+            data (Union[np.ndarray, List[List[float]]]): Data to predict.\n+\n+        Returns:\n+            np.ndarray: Smoothed data.\n+        \"\"\"\n+        return self._reconstruct(self.coeffs)\n+\n+\n+    def _transform(self, data: np.ndarray) -> np.ndarray:\n+        \"\"\"\n+        Internal method to perform wavelet transformation.\n+\n+        Parameters:\n+            data (np.ndarray): Input data for transformation.\n+\n+        Returns:\n+            np.ndarray: Transformed data.\n+        \"\"\"\n+        coeffs = pywt.wavedec(data, self.wavelet, level=self.level)\n+        return coeffs\n+\n+    def _reconstruct(self, coeffs: List[np.ndarray]) -> np.ndarray:\n+        \"\"\"\n+        Internal method to reconstruct data from wavelet coefficients.\n+\n+        Parameters:\n+            coeffs (List[np.ndarray]): Wavelet coefficients.\n+\n+        Returns:\n+            np.ndarray: Reconstructed data.\n+        \"\"\"\n+        return pywt.waverec(coeffs, self.wavelet)\n+\n+# Example usage\n+if __name__ == \"__main__\":\n+    model = WaveletVariabilityModel()\n+    data = np.random.rand(100, 100)  # Example data\n+    model.fit(data)\n+    smoothed_data = model.predict(data)\n+    print(smoothed_data.shape)\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261201T234427-beee5224/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261201T234427-beee5224",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pvlib__pvlib-python-807",
+    "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183604-55bdecdf",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183645-e8606ca1",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183714-39b6d455",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-807/prepared.json",
+      "source_sha256": "b85fe9d08a87081159f8b2d0a840ace4cb31286b55d9625bbb87ea2d7abde1af",
+      "review_run": "results/benchmark_preparation_reuse/20261201T233458-48ae97b0",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261201T234941-a1d548ad"
+}

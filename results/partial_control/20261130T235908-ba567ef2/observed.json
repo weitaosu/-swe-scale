@@ -1,0 +1,102 @@
+{
+  "instance_id": "sqlfluff__sqlfluff-4997",
+  "image": "sha256:988ed1a2d2d58d52c9dfe51770712f23fcb5ab5b9cabf48f8ffa770be3b8407a",
+  "kind": "untouched",
+  "statuses": {
+    "test/core/config_test.py::test__config__nested_combine": "PASSED",
+    "test/core/config_test.py::test__config__dict_diff": "PASSED",
+    "test/core/config_test.py::test__config__load_file_dir": "PASSED",
+    "test/core/config_test.py::test__config__load_file_f": "PASSED",
+    "test/core/config_test.py::test__config__load_nested": "PASSED",
+    "test/core/config_test.py::test__config__iter_config_elems_from_dict": "PASSED",
+    "test/core/config_test.py::test__config__load_toml": "PASSED",
+    "test/core/config_test.py::test__config__load_placeholder_cfg": "PASSED",
+    "test/core/config_test.py::test__config__iter_config_paths_right_order": "PASSED",
+    "test/core/config_test.py::test__config__find_sqlfluffignore_in_same_directory": "PASSED",
+    "test/core/config_test.py::test__config__nested_config_tests": "PASSED",
+    "test/core/config_test.py::test__config__load_user_appdir_config": "PASSED",
+    "test/core/config_test.py::test__config__split_comma_separated_string[AL01,LT08,AL07-expected0]": "PASSED",
+    "test/core/config_test.py::test__config__split_comma_separated_string[\\nAL01,\\nLT08,\\nAL07,-expected1]": "PASSED",
+    "test/core/config_test.py::test__config__split_comma_separated_string[raw_str2-expected2]": "PASSED",
+    "test/core/config_test.py::test__config__split_comma_separated_string_correct_type": "PASSED",
+    "test/core/config_test.py::test__config__templater_selection": "PASSED",
+    "test/core/config_test.py::test__config__glob_exclude_config_tests": "PASSED",
+    "test/core/config_test.py::test__config__glob_include_config_tests": "PASSED",
+    "test/core/config_test.py::test__config__rules_set_to_none": "PASSED",
+    "test/core/config_test.py::test__config__rules_group_with_exclude": "PASSED",
+    "test/core/config_test.py::test__config__get_section": "PASSED",
+    "test/core/config_test.py::test__config__get": "PASSED",
+    "test/core/config_test.py::test__config__from_kwargs": "PASSED",
+    "test/core/config_test.py::test__config_missing_dialect": "PASSED",
+    "test/core/config_test.py::test__config__validate_configs_direct": "PASSED",
+    "test/core/config_test.py::test__config__validate_configs_indirect": "PASSED",
+    "test/core/config_test.py::test__config__validate_configs_precedence_same_file": "PASSED",
+    "test/core/config_test.py::test__config__toml_list_config": "PASSED",
+    "test/core/config_test.py::test__config__warn_unknown_rule": "PASSED",
+    "test/core/config_test.py::test__config__validate_configs_inline_layout[--": "FAILED",
+    "test/core/config_test.py::test__config__validate_configs_inline_layout[--sqlfluff:layout:type:comma:foo:bar\\nSELECT": "FAILED",
+    "test/core/config_test.py::test__process_inline_config": "FAILED"
+  },
+  "log": "results/partial_control/20261130T235908-ba567ef2/logs/evaluation/20261130T235908-ba567ef2/untouched/sqlfluff__sqlfluff-4997/test_output.txt",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "test/core/config_test.py::test__config__validate_configs_inline_layout[--",
+          "test/core/config_test.py::test__config__validate_configs_inline_layout[--sqlfluff:layout:type:comma:foo:bar\\nSELECT",
+          "test/core/config_test.py::test__process_inline_config"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [
+          "test/core/config_test.py::test__config__nested_combine",
+          "test/core/config_test.py::test__config__dict_diff",
+          "test/core/config_test.py::test__config__load_file_dir",
+          "test/core/config_test.py::test__config__load_file_f",
+          "test/core/config_test.py::test__config__load_nested",
+          "test/core/config_test.py::test__config__iter_config_elems_from_dict",
+          "test/core/config_test.py::test__config__load_toml",
+          "test/core/config_test.py::test__config__load_placeholder_cfg",
+          "test/core/config_test.py::test__config__iter_config_paths_right_order",
+          "test/core/config_test.py::test__config__find_sqlfluffignore_in_same_directory",
+          "test/core/config_test.py::test__config__nested_config_tests",
+          "test/core/config_test.py::test__config__load_user_appdir_config",
+          "test/core/config_test.py::test__config__split_comma_separated_string[AL01,LT08,AL07-expected0]",
+          "test/core/config_test.py::test__config__split_comma_separated_string[\\nAL01,\\nLT08,\\nAL07,-expected1]",
+          "test/core/config_test.py::test__config__split_comma_separated_string[raw_str2-expected2]",
+          "test/core/config_test.py::test__config__split_comma_separated_string_correct_type",
+          "test/core/config_test.py::test__config__templater_selection",
+          "test/core/config_test.py::test__config__glob_exclude_config_tests",
+          "test/core/config_test.py::test__config__glob_include_config_tests",
+          "test/core/config_test.py::test__config__rules_set_to_none",
+          "test/core/config_test.py::test__config__rules_group_with_exclude",
+          "test/core/config_test.py::test__config__get_section",
+          "test/core/config_test.py::test__config__get",
+          "test/core/config_test.py::test__config__from_kwargs",
+          "test/core/config_test.py::test__config_missing_dialect",
+          "test/core/config_test.py::test__config__validate_configs_direct",
+          "test/core/config_test.py::test__config__validate_configs_indirect",
+          "test/core/config_test.py::test__config__validate_configs_precedence_same_file",
+          "test/core/config_test.py::test__config__toml_list_config",
+          "test/core/config_test.py::test__config__warn_unknown_rule"
+        ],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "prepared": "results/partial_v1_15b/development20/tasks/sqlfluff__sqlfluff-4997/prepared.json"
+}

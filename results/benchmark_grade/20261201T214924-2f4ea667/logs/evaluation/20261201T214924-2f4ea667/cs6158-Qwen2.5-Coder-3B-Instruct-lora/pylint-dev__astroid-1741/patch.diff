@@ -1,0 +1,37 @@
+diff --git a/astroid/decorators.py b/astroid/decorators.py
+index b99803a2..70f73d5b 100644
+--- a/astroid/decorators.py
++++ b/astroid/decorators.py
+@@ -129,7 +129,7 @@ def yes_if_nothing_inferred(func, instance, args, kwargs):
+         yield next(generator)
+     except StopIteration:
+         # generator is empty
+-        yield util.Uninferable
++        yield _Uninferable
+         return
+ 
+     yield from generator
+diff --git a/astroid/nodes/scoped_nodes/scoped_nodes.py b/astroid/nodes/scoped_nodes/scoped_nodes.py
+index 411fe8b6..664ba91a 100644
+--- a/astroid/nodes/scoped_nodes/scoped_nodes.py
++++ b/astroid/nodes/scoped_nodes/scoped_nodes.py
+@@ -834,7 +834,7 @@ class DictComp(ComprehensionScope):
+         """Determine the boolean value of this node.
+ 
+         :returns: The boolean value of this node.
+-            For a :class:`DictComp` this is always :class:`Uninferable`.
++            For a :class:`DictComp` this is always :class:`_Uninferable`.
+         :rtype: Uninferable
+         """
+         return util.Uninferable
+diff --git a/astroid/typing.py b/astroid/typing.py
+index 990c9883..eec9550f 100644
+--- a/astroid/typing.py
++++ b/astroid/typing.py
+@@ -1,4 +1,7 @@
+ # Licensed under the LGPL: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html
++# Define a private class _Uninferable
++class _Uninferable:
++    pass
+ # For details: https://github.com/PyCQA/astroid/blob/main/LICENSE
+ # Copyright (c) https://github.com/PyCQA/astroid/blob/main/CONTRIBUTORS.txt

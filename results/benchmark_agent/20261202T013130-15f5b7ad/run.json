@@ -1,0 +1,35 @@
+{
+  "run_id": "20261202T013130-15f5b7ad",
+  "stage": "benchmark_agent",
+  "started_at": "2026-12-02T01:31:30.845678+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "adapter",
+    "suite": "development20"
+  },
+  "config_sha256": "50eb6a9ef6d442ebbe6b4854f62ac468d2d5d8fd53fa60c460b33f82d80a16d8",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_7b",
+    "--adapter",
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "--instance-id",
+    "sqlfluff__sqlfluff-4151"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 222331,
+  "parent_pid": 157961,
+  "condition_id": null,
+  "source_snapshot_sha256": "49a799828ee92a1d84984117ef9feaf37b111dab489dd9ebf19288472b2aed23",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T01:36:07.752150+00:00",
+  "elapsed_seconds": 275.74911622199943
+}

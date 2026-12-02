@@ -1,0 +1,43 @@
+{
+  "run_id": "20261130T221721-d0613729",
+  "stage": "cloud_benchmark_prepare",
+  "started_at": "2026-11-30T22:17:21.461269+00:00",
+  "status": "failed",
+  "config": {
+    "command": "prepare",
+    "suite": "development20",
+    "state": "results/partial_v1_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "pydicom__pydicom-811",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "ba21a0381d4dd30715a958632e04136e0b2b9c0e1c403118060ecfcb0bcfc1f7",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pydicom__pydicom-811"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 127612,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "0614420ce07ff0a745fd4267580606ca419e77073d60a6f0834fe76eaa829cd9",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:18:28.642130+00:00",
+  "elapsed_seconds": 65.70268458800274,
+  "error": {
+    "type": "ValueError",
+    "message": "Gold reference control did not resolve the selected task; inspect /mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_gold_control/20261130T221741-228340f1/grader_failure.json"
+  }
+}

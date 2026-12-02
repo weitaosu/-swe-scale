@@ -1,0 +1,18 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/study.py",
+    "grade",
+    "--control",
+    "blank",
+    "--instance-id",
+    "pydicom__pydicom-811",
+    "--python",
+    ".envs/eval/bin/python"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428/command-005.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428/command-005.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 34.58988942400174
+}

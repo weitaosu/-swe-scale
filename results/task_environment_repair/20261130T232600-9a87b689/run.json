@@ -1,0 +1,41 @@
+{
+  "run_id": "20261130T232600-9a87b689",
+  "stage": "task_environment_repair",
+  "started_at": "2026-11-30T23:26:00.665474+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pydicom__pydicom-938",
+    "numpy_version": null,
+    "pytest_version": "7.4.4",
+    "vtk_version": null,
+    "python_version": "3.8",
+    "utf8_locale": true,
+    "runtime_parent": null,
+    "evidence": "results/partial_control/20261130T224848-feafcdd5",
+    "resume_repair": null
+  },
+  "config_sha256": "78a34d5afb9b1f43d3096edc27a70c73d6cb6c935859294a31f8b007554794e3",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/repair_task_environment.py",
+    "--instance-id",
+    "pydicom__pydicom-938",
+    "--evidence",
+    "results/partial_control/20261130T224848-feafcdd5",
+    "--python-version",
+    "3.8",
+    "--pytest-version",
+    "7.4.4",
+    "--utf8-locale"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 225012,
+  "parent_pid": 195464,
+  "condition_id": null,
+  "source_snapshot_sha256": "b483b7909cdfb8668d0ac8a086fd442b5049b0d4036cd360b6fe98e93b3c1a8b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:28:46.242233+00:00",
+  "elapsed_seconds": 163.26997903400115
+}

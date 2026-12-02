@@ -1,0 +1,41 @@
+{
+  "instance_id": "pvlib__pvlib-python-1048",
+  "image": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa",
+  "kind": "untouched",
+  "statuses": {
+    "pvlib/tests/ivtools/test_utils.py": "ERROR"
+  },
+  "log": "results/partial_control/20261130T220446-e5a1aaa6/logs/evaluation/20261130T220446-e5a1aaa6/untouched/pvlib__pvlib-python-1048/test_output.txt",
+  "report": {
+    "patch_is_None": false,
+    "patch_exists": true,
+    "patch_successfully_applied": true,
+    "resolved": false,
+    "infra_failure": false,
+    "tests_status": {
+      "FAIL_TO_PASS": {
+        "success": [],
+        "failure": [
+          "pvlib/tests/ivtools/test_utils.py::test__numdiff",
+          "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve",
+          "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]",
+          "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]",
+          "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]"
+        ]
+      },
+      "PASS_TO_PASS": {
+        "success": [],
+        "failure": []
+      },
+      "FAIL_TO_FAIL": {
+        "success": [],
+        "failure": []
+      },
+      "PASS_TO_FAIL": {
+        "success": [],
+        "failure": []
+      }
+    }
+  },
+  "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json"
+}

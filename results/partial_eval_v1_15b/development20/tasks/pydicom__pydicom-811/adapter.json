@@ -1,0 +1,38 @@
+{
+  "instance_id": "pydicom__pydicom-811",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pydicom__pydicom-811",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-lora",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261130T233145-cc38aba8/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261130T233145-cc38aba8",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pydicom__pydicom-811",
+    "base_image": "cs6158/pydicom__pydicom-811-utf8",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_n99tog1nj06s1v44_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:5ff1607a55a4dff015732e3771a47d5dcb0827ddf829640e9b0c19b2e67b0830",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:54ab7416d9b52b2f348ac15b735b42a6f40d7b2437a35d5852dc766f8df1a684",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T225733-6311c1c3",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T225811-10503cd2",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T225839-73ad9ed5",
+    "reused_preparation": {
+      "source": "results/partial_v1_15b/development20/tasks/pydicom__pydicom-811/prepared.json",
+      "source_sha256": "f79d8f07ff45a9eec38bb867843a878da7a3208a3c71467d41985d742d6b8b85",
+      "review_run": "results/benchmark_preparation_reuse/20261130T231055-b90892f5",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T233403-69f899bb"
+}

@@ -1,0 +1,13 @@
+{
+  "Status": "running",
+  "Running": true,
+  "Paused": false,
+  "Restarting": false,
+  "OOMKilled": false,
+  "Dead": false,
+  "Pid": 19894,
+  "ExitCode": 0,
+  "Error": "",
+  "StartedAt": "2026-11-29T23:23:19.256705026Z",
+  "FinishedAt": "0001-01-01T00:00:00Z"
+}

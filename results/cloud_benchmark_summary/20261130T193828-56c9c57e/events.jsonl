@@ -1,0 +1,2 @@
+{"time": "2026-11-30T19:38:29.424144+00:00", "event": "run_started", "config": {"command": "summary", "suite": "development", "state": "results/benchmark_local_15b_checkout_prompt_v1", "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419", "instance_id": null, "max_tasks": 5, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-11-30T19:38:31.272552+00:00", "event": "run_finished", "status": "passed", "error": null}

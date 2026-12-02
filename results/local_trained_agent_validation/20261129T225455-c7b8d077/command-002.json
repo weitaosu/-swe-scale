@@ -1,0 +1,24 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "grade",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--suite",
+    "development",
+    "--state",
+    "results/benchmark_local_15b_context_v2",
+    "--instance-id",
+    "pvlib__pvlib-python-807",
+    "--max-tasks",
+    "1",
+    "--base-url",
+    "http://127.0.0.1:8615/v1"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_trained_agent_validation/20261129T225455-c7b8d077/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_trained_agent_validation/20261129T225455-c7b8d077/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 43.7345442529986
+}

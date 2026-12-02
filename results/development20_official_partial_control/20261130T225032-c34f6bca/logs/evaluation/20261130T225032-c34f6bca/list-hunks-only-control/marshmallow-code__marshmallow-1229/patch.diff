@@ -1,0 +1,22 @@
+diff --git a/src/marshmallow/fields.py b/src/marshmallow/fields.py
+--- a/src/marshmallow/fields.py
++++ b/src/marshmallow/fields.py
+@@ -576,12 +576,18 @@ def __init__(self, cls_or_instance, **kwargs):
+                 'The list elements must be a subclass or instance of '
+                 'marshmallow.base.FieldABC.',
+             )
++        if isinstance(self.container, Nested):
++            self.only = self.container.only
++            self.exclude = self.container.exclude
+ 
+     def _bind_to_schema(self, field_name, schema):
+         super()._bind_to_schema(field_name, schema)
+         self.container = copy.deepcopy(self.container)
+         self.container.parent = self
+         self.container.name = field_name
++        if isinstance(self.container, Nested):
++            self.container.only = self.only
++            self.container.exclude = self.exclude
+ 
+     def _serialize(self, value, attr, obj, **kwargs):
+         if value is None:

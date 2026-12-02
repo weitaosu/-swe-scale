@@ -1,0 +1,511 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "cohorts": {
+    "all20": {
+      "expected_per_condition": 20,
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 2,
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 5,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 5,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "anchors5": {
+      "expected_per_condition": 5,
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 2,
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "new15": {
+      "expected_per_condition": 15,
+      "groups": {
+        "1.5B base": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": null
+        },
+        "1.5B adapter": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": null
+        },
+        "3B base": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": null
+        },
+        "3B adapter": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "mean_observed_functional_grade": null
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        }
+      }
+    }
+  }
+}

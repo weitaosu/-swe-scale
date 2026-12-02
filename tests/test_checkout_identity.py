@@ -6,6 +6,8 @@ import subprocess
 
 import pytest
 
+from swe_study.task_checkout import checkout_command
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -86,3 +88,41 @@ def test_mode_allowance_never_hides_contents_paths_or_file_types(checkout, chang
     result = probe()
     assert result.returncode != 0
     assert 'SWE_STUDY_CHECKOUT_OK' not in result.stdout
+
+
+def test_full_episode_export_starts_empty_and_keeps_real_edits_and_modes(checkout):
+    repo, source, git, _ = checkout
+    base = git('rev-parse', 'HEAD')
+    git('update-index', '--chmod=+x', source.name)
+    git('commit', '-qm', 'image setup')
+    assert 'old mode 100644' in git('diff', '--cached', base)
+
+    prepared = subprocess.run(['bash', '-c', checkout_command(base, repo, prepare_export=True)],
+                              text=True, capture_output=True, check=True)
+    report = json.loads(prepared.stdout.splitlines()[0])
+    assert report['permission_only_differences']['HEAD'] == 1
+    assert report['initial_export_tree'] == report['frozen_tree'] == git('rev-parse', base + '^{tree}')
+    assert git('diff', '--cached', base) == ''
+    source.write_text('actual edit\n')
+    (repo / 'new.txt').write_text('new file\n')
+    git('add', '-A')
+    git('update-index', '--chmod=+x', source.name)
+    patch = git('diff', '--cached', base)
+    assert 'old mode 100644\nnew mode 100755' in patch
+    assert '+actual edit' in patch and '+new file' in patch
+
+
+@pytest.mark.parametrize('change', ['untracked', 'tracked'])
+def test_episode_setup_preserves_and_rejects_unexpected_files(checkout, change):
+    repo, source, git, _ = checkout
+    base = git('rev-parse', 'HEAD')
+    git('update-index', '--chmod=+x', source.name)
+    git('commit', '-qm', 'image setup')
+    changed = repo / 'unexpected.txt' if change == 'untracked' else source
+    changed.write_text('must be preserved\n')
+    before = git('rev-parse', 'HEAD'), git('ls-files', '--stage')
+    result = subprocess.run(['bash', '-c', checkout_command(base, repo, prepare_export=True)],
+                            text=True, capture_output=True)
+    assert result.returncode != 0 and 'SWE_STUDY_CHECKOUT_OK' not in result.stdout
+    assert before == (git('rev-parse', 'HEAD'), git('ls-files', '--stage'))
+    assert changed.read_text() == 'must be preserved\n'

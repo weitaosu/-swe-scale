@@ -1,0 +1,11 @@
+{
+  "policy": "history-window-v2",
+  "input_limit": 6144,
+  "original_prompt_tokens": 5882,
+  "prompt_tokens": 5882,
+  "dropped_message_indices": [],
+  "clipped_messages": [],
+  "changed": false,
+  "recent_exchange_target": 2,
+  "observation_content_cap": null
+}

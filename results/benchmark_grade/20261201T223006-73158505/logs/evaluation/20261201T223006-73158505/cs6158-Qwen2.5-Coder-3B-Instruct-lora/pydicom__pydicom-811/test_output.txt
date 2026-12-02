@@ -1,0 +1,411 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pydicom/filereader.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	mysillyfile.dcm
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit b30ebda7ac5992e0cabe1fcdc122a14ce8a069a6
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:49:20 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 7d0889e7143f5d4773fa74606efa816ed4e54c9f
+diff --git a/pydicom/filereader.py b/pydicom/filereader.py
+index 9e7bd8dc4..64ba05a8b 100644
+--- a/pydicom/filereader.py
++++ b/pydicom/filereader.py
+@@ -689,7 +689,8 @@ def read_partial(fileobj, stop_when=None, defer_size=None,
+ 
+     # Check to see if there's anything left to read
+     peek = fileobj.read(1)
+-    fileobj.seek(-1, 1)
++    if peek != b'':
++        fileobj.seek(-1, 1)
+ 
+     # `filobj` should be positioned at the start of the dataset by this point.
+     # Ensure we have appropriate values for `is_implicit_VR` and
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+Installing collected packages: pydicom
+  Attempting uninstall: pydicom
+    Found existing installation: pydicom 1.3.0.dev0
+    Uninstalling pydicom-1.3.0.dev0:
+      Successfully uninstalled pydicom-1.3.0.dev0
+  Running setup.py develop for pydicom
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+Successfully installed pydicom-1.3.0.dev0
++ git checkout 7d0889e7143f5d4773fa74606efa816ed4e54c9f pydicom/tests/test_filereader.py
+Updated 0 paths from 72e2296be
++ git apply -v -
+Checking patch pydicom/tests/test_filereader.py...
+Applied patch pydicom/tests/test_filereader.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA pydicom/tests/test_filereader.py
+============================= test session starts ==============================
+platform linux -- Python 3.6.13, pytest-7.0.1, pluggy-1.0.0
+rootdir: /testbed
+collected 88 items
+
+pydicom/tests/test_filereader.py ....................................... [ 44%]
+...........................................s.....                        [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testCT
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testCTPixelData
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testDeflate
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testDir
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testEmptyNumbersTag
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testExplicitVRBigEndianNoMeta
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testExplicitVRLittleEndianNoMeta
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testMR
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testNestedPrivateSQ
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testNoForce
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testNoMetaGroupLength
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testNoPixelsRead
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testNoTransferSyntaxInMeta
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testPlanarConfig
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testPrivateSQ
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testRTDose
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testRTPlan
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testRTstruct
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testSpecificTags
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testSpecificTagsWithUnknownLengthSQ
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testSpecificTagsWithUnknownLengthTag
+PASSED pydicom/tests/test_filereader.py::ReaderTests::testUTF8FileName
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_correct_ambiguous_explicit_vr
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_correct_ambiguous_vr
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_correct_ambiguous_vr_compressed
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_dcmread_does_not_raise
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_empty_file
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_file_meta_dataset_implicit_vr
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_group_length_wrong
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_long_specific_char_set
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_no_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_no_preamble_command_group_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_no_preamble_file_meta_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_preamble_command_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_preamble_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::ReaderTests::test_preamble_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x410]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[@A-0x40 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[[A-0x5b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[`A-0x60 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[{A-0x7b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\xffA-0xff 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[A\x00-0x41 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Z\x00-0x5a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[a\x00-0x61 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[z\x00-0x7a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x411]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00Z-0x00 0x5a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00a-0x00 0x61]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00z-0x00 0x7a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AA-AA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AZ-AZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZA-ZA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZZ-ZZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Aa-Aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Az-Az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aA-aA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aZ-aZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aa-aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[az-az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Za-Za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Zz-Zz]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zA-zA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zZ-zZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[za-za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zz-zz]
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_AE
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_OD_explicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_OD_implicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_OL_explicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_OL_implicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_UC_explicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_UC_implicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_UR_explicit_little
+PASSED pydicom/tests/test_filereader.py::ReadDataElementTests::test_read_UR_implicit_little
+PASSED pydicom/tests/test_filereader.py::DeferredReadTests::testFileExists
+PASSED pydicom/tests/test_filereader.py::DeferredReadTests::testTimeCheck
+PASSED pydicom/tests/test_filereader.py::DeferredReadTests::testValuesIdentical
+PASSED pydicom/tests/test_filereader.py::DeferredReadTests::testZippedDeferred
+PASSED pydicom/tests/test_filereader.py::ReadTruncatedFileTests::testReadFileWithMissingPixelData
+PASSED pydicom/tests/test_filereader.py::FileLikeTests::testReadFileGivenFileLikeObject
+PASSED pydicom/tests/test_filereader.py::FileLikeTests::testReadFileGivenFileObject
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_explicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_implicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_big_endian_explicit
+SKIPPED [1] pydicom/tests/test_filereader.py:951: Numpy not installed or gdcm is installed, gdcm fixes truncated data??
+======================== 87 passed, 1 skipped in 0.37s =========================
+>>>>> Test Exit Code: 0
++ SWEBENCH_TEST_EXIT_CODE=0
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 0'
++ git checkout 7d0889e7143f5d4773fa74606efa816ed4e54c9f pydicom/tests/test_filereader.py
+Updated 1 path from 72e2296be

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "instance_id": "pyvista__pyvista-4406",
+  "base_image": "cs6158/pyvista__pyvista-4406-vtk-9.2.6",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_miucdl2ioiuolu5g_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:38fe1393c8cb12ea9becbadf1fdec2e1609843d05d40c26d823d2b2cfd3dcb8c",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+  "base_image_id": "sha256:e8baad17ae7e7fbac8298a22e6fa0f1c7481660fa929da1d2c6dc05760f8c74d",
+  "base_repo_digests": [],
+  "gold_control": "results/benchmark_gold_control/20261130T231533-d0d481a5",
+  "gold_passed": true,
+  "blank_control": "results/benchmark_blank_control/20261130T231611-641ca001",
+  "new_image_ids": [],
+  "runtime_run": "results/benchmark_runtime_prepare/20261130T231631-d0a98456",
+  "reused_preparation": {
+    "source": "results/partial_v1_15b/development20/tasks/pyvista__pyvista-4406/prepared.json",
+    "source_sha256": "3ffe92d22b9d3bb3c216df868ee9aa62526ff5ba292bcba0e9d11b42080cfe11",
+    "review_run": "results/benchmark_preparation_reuse/20261130T235630-721e1f24",
+    "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+  }
+}

@@ -1,0 +1,42 @@
+diff --git a/scaling.py b/scaling.py
+new file mode 100644
+index 0000000..8d0f5b5
+--- /dev/null
++++ b/scaling.py
+@@ -0,0 +1,15 @@
++from pvlib.scaling import wvm_spatial_smoothing
++
++def wvm_spatial_smoothing(irradiance):
++    """
++    Calculate spatial smoothing of irradiance using the Wavelet Variability Model (WVM).
++
++    Parameters:
++        irradiance (DataFrame): DataFrame containing irradiance data with columns 'ghi', 'poa_clearsky',
++                              and possibly other relevant variables.
++
++    Returns:
++        DataFrame: DataFrame with smoothed irradiance data.
++    """
++    # Placeholder for actual WVM logic
++    pass
+diff --git a/test_wvm.py b/test_wvm.py
+new file mode 100644
+index 0000000..be02b30
+--- /dev/null
++++ b/test_wvm.py
+@@ -0,0 +1,15 @@
++import pandas as pd
++from pvlib import scaling
++
++# Sample irradiance data
++data = {
++    'ghi': [1000, 1200, 1400, 1600],
++    'poa_clearsky': [500, 600, 700, 800]
++}
++df = pd.DataFrame(data)
++
++# Call the WVM function
++result = wvm_spatial_smoothing(df)
++
++print("Original Data:\n", df)
++print("\nSmoothed Data:\n", result)

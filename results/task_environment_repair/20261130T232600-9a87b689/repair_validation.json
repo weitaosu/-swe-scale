@@ -1,0 +1,40 @@
+{
+  "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938:latest",
+  "base_image_id": "sha256:9649878d5264e487216fae34839cc91f20711506f186d6b6953405e45384f7e7",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938@sha256:9dba070c20d0e9df2bc2d82d7dd070932463bbeba1c075206349744e04b9d1a4"
+  ],
+  "parent_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938:latest",
+  "parent_image_id": "sha256:9649878d5264e487216fae34839cc91f20711506f186d6b6953405e45384f7e7",
+  "image": "cs6158/pydicom__pydicom-938-pytest-7.4.4-utf8-python-3.8",
+  "image_id": "sha256:188f378aa0d1b897b7f79966fd14e44a7aa939a3dabbc72fde4ec3b5a8ec6038",
+  "dependency_pins": {
+    "pytest": "7.4.4"
+  },
+  "versions_before": {
+    "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+    "filesystem_encoding": "ascii",
+    "packages": {
+      "pytest": "7.0.1",
+      "numpy": "1.19.2"
+    }
+  },
+  "versions_after": {
+    "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "7.4.4",
+      "numpy": "1.24.3"
+    }
+  },
+  "reason": "Historical task dependency compatibility; testbed pins: pytest==7.4.4",
+  "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+  "status": "gold_and_blank_controls_passed",
+  "failed_control": "results/partial_control/20261130T224848-feafcdd5",
+  "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T232600-9a87b689",
+  "controls": {
+    "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T232733-fa9cef9b/grade_validation.json",
+    "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T232822-22d1981e/grade_validation.json",
+    "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+  }
+}

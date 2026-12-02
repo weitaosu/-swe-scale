@@ -1,0 +1,24 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--suite",
+    "development",
+    "--state",
+    "results/benchmark_local_15b_context_v2",
+    "--instance-id",
+    "pydicom__pydicom-1048",
+    "--max-tasks",
+    "1",
+    "--base-url",
+    "http://127.0.0.1:8615/v1"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_full_paired_validation/20261129T233902-4a382fed/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_full_paired_validation/20261129T233902-4a382fed/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 235.66794173900053
+}

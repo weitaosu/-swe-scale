@@ -1,0 +1,23 @@
+{
+  "args": [
+    "docker",
+    "buildx",
+    "build",
+    "--progress=plain",
+    "--load",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_n99tog1nj06s1v44_y766p9z6jyxsud5c",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_n99tog1nj06s1v44",
+    "--tag",
+    "cs6158/runtime:oh_v0.13.1_cs6158_s_pydicom__pydicom-811-utf8",
+    "--platform",
+    "linux/amd64",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/tmp67avt5n9"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/runtime_build/20261130T225908-8d20f705/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/runtime_build/20261130T225908-8d20f705/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 155.98286281400215
+}

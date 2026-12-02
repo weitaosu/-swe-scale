@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pydicom__pydicom-938",
+  "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-938:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_atqa2ktajgod37n9_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:8c02369ea38eeee3f9496207d6149104f81b0d301799ddd31179919af67cf2cc",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit"
+}

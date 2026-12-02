@@ -1,0 +1,24 @@
+{
+  "run_id": "20261130T181536-b3d9333d",
+  "stage": "pipeline_regression",
+  "started_at": "2026-11-30T18:15:36.953807+00:00",
+  "status": "passed",
+  "config": {
+    "scope": "All CPU tests, WSL2, no GPU use"
+  },
+  "config_sha256": "7450fb2660765fd0f170cf9edbbba18bf8350e7f68c3f3d8b4e543205e933edf",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "-c"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 28350,
+  "parent_pid": 28349,
+  "condition_id": null,
+  "source_snapshot_sha256": "cf3b68d35c41165fd36fc37d95ffbffc6e5753aa6fbac21a13a748fcd3865b63",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T18:18:20.206945+00:00",
+  "elapsed_seconds": 162.11276310999983
+}

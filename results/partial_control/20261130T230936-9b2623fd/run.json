@@ -1,0 +1,28 @@
+{
+  "run_id": "20261130T230936-9b2623fd",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T23:09:36.700903+00:00",
+  "status": "passed",
+  "config": {
+    "prepared": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pvlib__pvlib-python-1739/prepared.json",
+    "extra": null,
+    "episode": null
+  },
+  "config_sha256": "661a2f2d675efddff85d7a842aa457b5eec4a976bbf5532c879e687635f0d0f5",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pvlib__pvlib-python-1739/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 198194,
+  "parent_pid": 197647,
+  "condition_id": null,
+  "source_snapshot_sha256": "8cf70c296fa6d7b5cf41f398842699922f9248f480b6b98d9aee17a33931e7b2",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:09:58.862532+00:00",
+  "elapsed_seconds": 21.248943663002137
+}

@@ -1,0 +1,10 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.sqlfluff_s_sqlfluff-4151": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4151:latest"
+  },
+  "runtime_images": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.sqlfluff_s_sqlfluff-4151": "cs6158/runtime:oh_v0.13.1_c476p7fijbfrbpwt_y766p9z6jyxsud5c"
+  },
+  "container_prefix": "openhands-runtime-cs6158-20261201T231241-6a154670",
+  "gold_material_exposed": false
+}

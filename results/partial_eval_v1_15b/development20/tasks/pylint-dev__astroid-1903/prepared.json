@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "instance_id": "pylint-dev__astroid-1903",
+  "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_evtn0y5j2qpfrp6x_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:4d49675be41bd71673a1c13136184f9e1b2a00996f2700702dfbe95057d38146",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+  "base_image_id": "sha256:13e6e9577f0169841f71ee8b077b21162c72976dafc55715ae2fb10579723bdc",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903@sha256:8ad3f6a7507031c32cf02f381f9fe366b3d80881e38c589ffbb14dac6273b0ed"
+  ],
+  "gold_control": "results/benchmark_gold_control/20261130T222847-b9608ebd",
+  "gold_passed": true,
+  "blank_control": "results/benchmark_blank_control/20261130T222936-c72b5e8d",
+  "new_image_ids": [],
+  "runtime_run": "results/benchmark_runtime_prepare/20261130T222957-6ac56460",
+  "reused_preparation": {
+    "source": "results/partial_v1_15b/development20/tasks/pylint-dev__astroid-1903/prepared.json",
+    "source_sha256": "355ebd9a01ded31e8d8d951c8059705f4b73bbf9a0646ebe97d1de9cc06ada00",
+    "review_run": "results/benchmark_preparation_reuse/20261130T231105-813e2c39",
+    "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+  }
+}

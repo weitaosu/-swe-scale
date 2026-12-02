@@ -1,0 +1,12 @@
+diff --git a/src/sqlfluff/core/config.py b/src/sqlfluff/core/config.py
+index 8d8ee2fa..13b4e6c3 100644
+--- a/src/sqlfluff/core/config.py
++++ b/src/sqlfluff/core/config.py
+@@ -992,7 +992,7 @@ class ProgressBarConfiguration:
+     parameters, then to be just utilized as just
+     ```
+     from sqlfluff.core.config import progress_bar_configuration
+-    is_progressbar_disabled = progress_bar_configuration.disable_progress_bar
++    disable_progress_bar = progress_bar_configuration.disable_progress_bar
+     ```
+     """

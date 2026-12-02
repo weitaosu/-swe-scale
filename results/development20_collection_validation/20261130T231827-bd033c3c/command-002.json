@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/build_cloud_evaluation_patch.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_collection_validation/20261130T231827-bd033c3c/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_collection_validation/20261130T231827-bd033c3c/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 6.7572996509989025
+}

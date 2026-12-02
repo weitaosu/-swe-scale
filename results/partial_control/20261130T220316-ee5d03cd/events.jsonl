@@ -1,0 +1,2 @@
+{"time": "2026-11-30T22:03:18.352203+00:00", "event": "run_started", "config": {"prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pydicom__pydicom-1048/prepared.json", "extra": null, "episode": null}}
+{"time": "2026-11-30T22:03:18.366265+00:00", "event": "run_finished", "status": "failed", "error": {"type": "TypeError", "message": "'DockerClient' object does not support the context manager protocol"}}

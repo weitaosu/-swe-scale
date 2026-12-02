@@ -1,0 +1,36 @@
+{
+  "instance_id": "pylint-dev__astroid-1741",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pylint-dev__astroid-1741",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-lora",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261129T235146-bd4ea734/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261129T235146-bd4ea734",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pylint-dev__astroid-1741",
+    "base_image": "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_4hpktddk86yfqigp_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Tracked contents, paths and file types match frozen base; regular-file executable-bit differences are counted and hashed in checkout.json",
+    "base_image_id": "sha256:f468bd3ab5e29d52c604f7becd51f6e598346e4bc49714a59d052ea9090e07ee",
+    "base_repo_digests": [
+      "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741@sha256:e01dace5e8c41ea24b52ea06808bdababd773a2dbf8752e66aad60ec2e7c78b5"
+    ],
+    "gold_control": "results/benchmark_gold_control/20261129T232354-078c22ee",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261129T232435-cd5ac28b",
+    "new_image_ids": [
+      "sha256:2f2e16184982a373086e80197d46c4e88420b3c29f2a75d9064076ad144ae4cf"
+    ],
+    "runtime_run": "results/benchmark_runtime_prepare/20261129T232454-a815850d"
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261129T235323-b639e6bc"
+}

@@ -1,0 +1,2744 @@
+{
+  "source_sha256": "187ac220eb2547019653d55a4c9387eb2e8c77350bbfabce324640dee7460731",
+  "totals": {
+    "examples": 400,
+    "processed_tokens": 6384162,
+    "target_tokens": 942614
+  },
+  "selected": [
+    {
+      "task": "Project-MONAI__MONAI-5932",
+      "tokens": 23687,
+      "targets": 2317,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10174",
+      "tokens": 16877,
+      "targets": 2223,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 16302,
+      "targets": 1649,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6585",
+      "tokens": 18464,
+      "targets": 4028,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15422",
+      "tokens": 24504,
+      "targets": 2524,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2010",
+      "tokens": 9810,
+      "targets": 3019,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-49118",
+      "tokens": 17223,
+      "targets": 1607,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7656",
+      "tokens": 14533,
+      "targets": 1483,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 5432,
+      "targets": 1480,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11567",
+      "tokens": 15111,
+      "targets": 2280,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-50173",
+      "tokens": 29480,
+      "targets": 3582,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-1651",
+      "tokens": 7555,
+      "targets": 1814,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7656",
+      "tokens": 14366,
+      "targets": 1194,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15699",
+      "tokens": 3810,
+      "targets": 861,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-5617",
+      "tokens": 21930,
+      "targets": 1903,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7111",
+      "tokens": 23712,
+      "targets": 2621,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4775",
+      "tokens": 15854,
+      "targets": 2351,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-10959",
+      "tokens": 12823,
+      "targets": 1718,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6090",
+      "tokens": 12917,
+      "targets": 3434,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6509",
+      "tokens": 12847,
+      "targets": 1734,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10683",
+      "tokens": 18556,
+      "targets": 1653,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-49011",
+      "tokens": 28130,
+      "targets": 2197,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15699",
+      "tokens": 5262,
+      "targets": 1103,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48995",
+      "tokens": 11040,
+      "targets": 1108,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8686",
+      "tokens": 17928,
+      "targets": 2393,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5543",
+      "tokens": 22514,
+      "targets": 2282,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6387",
+      "tokens": 22838,
+      "targets": 3352,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-56194",
+      "tokens": 18499,
+      "targets": 2985,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8597",
+      "tokens": 16152,
+      "targets": 1684,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8501",
+      "tokens": 8749,
+      "targets": 749,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-6809",
+      "tokens": 14556,
+      "targets": 1703,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5865",
+      "tokens": 20199,
+      "targets": 1706,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5348",
+      "tokens": 4921,
+      "targets": 1520,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5478",
+      "tokens": 19473,
+      "targets": 3062,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 5671,
+      "targets": 1589,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3891",
+      "tokens": 20557,
+      "targets": 4874,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-51741",
+      "tokens": 17901,
+      "targets": 2420,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6469",
+      "tokens": 26395,
+      "targets": 3686,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7212",
+      "tokens": 10141,
+      "targets": 2997,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-10441",
+      "tokens": 9608,
+      "targets": 1177,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5321",
+      "tokens": 22293,
+      "targets": 1406,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-47780",
+      "tokens": 30434,
+      "targets": 3031,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4186",
+      "tokens": 11486,
+      "targets": 1509,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10036",
+      "tokens": 12283,
+      "targets": 1607,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5406",
+      "tokens": 24338,
+      "targets": 3035,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4623",
+      "tokens": 15584,
+      "targets": 1605,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7023",
+      "tokens": 17324,
+      "targets": 1595,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 11209,
+      "targets": 1285,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-15976",
+      "tokens": 14593,
+      "targets": 2865,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9212",
+      "tokens": 28554,
+      "targets": 1613,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-51401",
+      "tokens": 22231,
+      "targets": 1836,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6159",
+      "tokens": 5255,
+      "targets": 1844,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4800",
+      "tokens": 19665,
+      "targets": 2807,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-51936",
+      "tokens": 27273,
+      "targets": 4019,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6299",
+      "tokens": 11066,
+      "targets": 1191,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 17027,
+      "targets": 1111,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5932",
+      "tokens": 27064,
+      "targets": 2326,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10401",
+      "tokens": 24921,
+      "targets": 1785,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8860",
+      "tokens": 13365,
+      "targets": 1241,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11567",
+      "tokens": 20158,
+      "targets": 2314,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4075",
+      "tokens": 21042,
+      "targets": 7405,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-5004",
+      "tokens": 14474,
+      "targets": 1396,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4796",
+      "tokens": 5599,
+      "targets": 1785,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9627",
+      "tokens": 8357,
+      "targets": 1598,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9235",
+      "tokens": 15009,
+      "targets": 1188,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5980",
+      "tokens": 16344,
+      "targets": 2803,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5960",
+      "tokens": 25649,
+      "targets": 3719,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-8380",
+      "tokens": 5589,
+      "targets": 1651,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8954",
+      "tokens": 16041,
+      "targets": 1233,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-6600",
+      "tokens": 15839,
+      "targets": 2221,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10174",
+      "tokens": 23631,
+      "targets": 3631,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57488",
+      "tokens": 21586,
+      "targets": 3313,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6924",
+      "tokens": 14928,
+      "targets": 1882,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-13721",
+      "tokens": 12483,
+      "targets": 1299,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4297",
+      "tokens": 13595,
+      "targets": 1393,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-54087",
+      "tokens": 17835,
+      "targets": 2145,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4990",
+      "tokens": 31632,
+      "targets": 3407,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7524",
+      "tokens": 12672,
+      "targets": 1538,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6352",
+      "tokens": 14270,
+      "targets": 2524,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 13284,
+      "targets": 2393,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7061",
+      "tokens": 23624,
+      "targets": 2714,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-5888",
+      "tokens": 10547,
+      "targets": 2439,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3576",
+      "tokens": 14824,
+      "targets": 3000,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3727",
+      "tokens": 11350,
+      "targets": 1796,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-10422",
+      "tokens": 18980,
+      "targets": 2054,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10401",
+      "tokens": 16506,
+      "targets": 4751,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8316",
+      "tokens": 7531,
+      "targets": 1801,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3675",
+      "tokens": 4225,
+      "targets": 1254,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-1571",
+      "tokens": 9200,
+      "targets": 2544,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15121",
+      "tokens": 13994,
+      "targets": 3205,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6159",
+      "tokens": 3453,
+      "targets": 970,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 18546,
+      "targets": 2045,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 17528,
+      "targets": 3479,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7167",
+      "tokens": 9752,
+      "targets": 1010,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4583",
+      "tokens": 18836,
+      "targets": 2013,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7081",
+      "tokens": 26516,
+      "targets": 3833,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-54189",
+      "tokens": 16967,
+      "targets": 1710,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6536",
+      "tokens": 25814,
+      "targets": 2782,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10392",
+      "tokens": 17798,
+      "targets": 3769,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 11678,
+      "targets": 1710,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 6619,
+      "targets": 2064,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52077",
+      "tokens": 17612,
+      "targets": 1382,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-1571",
+      "tokens": 11537,
+      "targets": 2299,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6523",
+      "tokens": 31720,
+      "targets": 5212,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 17119,
+      "targets": 1140,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-51793",
+      "tokens": 16473,
+      "targets": 4258,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5515",
+      "tokens": 29152,
+      "targets": 3392,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-5617",
+      "tokens": 18958,
+      "targets": 2777,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5794",
+      "tokens": 19958,
+      "targets": 2166,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9378",
+      "tokens": 12693,
+      "targets": 2818,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5109",
+      "tokens": 16051,
+      "targets": 2107,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-49766",
+      "tokens": 11792,
+      "targets": 2413,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5601",
+      "tokens": 22057,
+      "targets": 1758,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-53652",
+      "tokens": 16954,
+      "targets": 3684,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 2560,
+      "targets": 360,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5200",
+      "tokens": 5818,
+      "targets": 1073,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6147",
+      "tokens": 29001,
+      "targets": 4322,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 14235,
+      "targets": 1960,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-9193",
+      "tokens": 13807,
+      "targets": 1498,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5286",
+      "tokens": 29318,
+      "targets": 4074,
+      "mode": "embedded"
+    },
+    {
+      "task": "modin-project__modin-7225",
+      "tokens": 6484,
+      "targets": 1190,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-2254",
+      "tokens": 21039,
+      "targets": 2735,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6178",
+      "tokens": 13912,
+      "targets": 2657,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2696",
+      "tokens": 9729,
+      "targets": 1347,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9212",
+      "tokens": 15475,
+      "targets": 1954,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48966",
+      "tokens": 29088,
+      "targets": 2643,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11972",
+      "tokens": 12829,
+      "targets": 1436,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 5337,
+      "targets": 1414,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 11396,
+      "targets": 1029,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6585",
+      "tokens": 31233,
+      "targets": 13810,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8686",
+      "tokens": 21600,
+      "targets": 1403,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4969",
+      "tokens": 4263,
+      "targets": 1186,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6849",
+      "tokens": 12289,
+      "targets": 1402,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4847",
+      "tokens": 13386,
+      "targets": 1421,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-2254",
+      "tokens": 14811,
+      "targets": 2071,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9212",
+      "tokens": 13149,
+      "targets": 972,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-12951",
+      "tokens": 22024,
+      "targets": 1909,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48619",
+      "tokens": 27358,
+      "targets": 2556,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6802",
+      "tokens": 16451,
+      "targets": 2228,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7138",
+      "tokens": 13708,
+      "targets": 904,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-2254",
+      "tokens": 16941,
+      "targets": 2345,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7167",
+      "tokens": 10981,
+      "targets": 1334,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8920",
+      "tokens": 14750,
+      "targets": 2009,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 21198,
+      "targets": 1998,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 10473,
+      "targets": 1780,
+      "mode": "embedded"
+    },
+    {
+      "task": "facebookresearch__hydra-1783",
+      "tokens": 27129,
+      "targets": 2538,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7191",
+      "tokens": 10177,
+      "targets": 1426,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10401",
+      "tokens": 32747,
+      "targets": 2496,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4775",
+      "tokens": 13134,
+      "targets": 933,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-5617",
+      "tokens": 20794,
+      "targets": 3465,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14164",
+      "tokens": 6576,
+      "targets": 1839,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-58549",
+      "tokens": 20542,
+      "targets": 1869,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7191",
+      "tokens": 9991,
+      "targets": 1246,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-10441",
+      "tokens": 11826,
+      "targets": 1656,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5794",
+      "tokens": 19834,
+      "targets": 2272,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2446",
+      "tokens": 17451,
+      "targets": 1819,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3690",
+      "tokens": 17209,
+      "targets": 1984,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "tokens": 14274,
+      "targets": 1706,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9027",
+      "tokens": 14730,
+      "targets": 1182,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8072",
+      "tokens": 11624,
+      "targets": 1347,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6567",
+      "tokens": 23894,
+      "targets": 5877,
+      "mode": "embedded"
+    },
+    {
+      "task": "facebookresearch__hydra-1551",
+      "tokens": 24651,
+      "targets": 2827,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9240",
+      "tokens": 16316,
+      "targets": 2073,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3690",
+      "tokens": 19364,
+      "targets": 1986,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6585",
+      "tokens": 21436,
+      "targets": 5041,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-51605",
+      "tokens": 22257,
+      "targets": 2499,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4860",
+      "tokens": 3439,
+      "targets": 1050,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-13721",
+      "tokens": 24471,
+      "targets": 2588,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14397",
+      "tokens": 8221,
+      "targets": 1465,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9378",
+      "tokens": 10044,
+      "targets": 1487,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7111",
+      "tokens": 23589,
+      "targets": 2367,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8925",
+      "tokens": 14431,
+      "targets": 981,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5182",
+      "tokens": 17226,
+      "targets": 2219,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6204",
+      "tokens": 15358,
+      "targets": 1871,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48619",
+      "tokens": 10508,
+      "targets": 951,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57758",
+      "tokens": 16163,
+      "targets": 2568,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6895",
+      "tokens": 8964,
+      "targets": 1113,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5020",
+      "tokens": 28946,
+      "targets": 5009,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7138",
+      "tokens": 20646,
+      "targets": 1708,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5794",
+      "tokens": 30264,
+      "targets": 2558,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6034",
+      "tokens": 5808,
+      "targets": 612,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-50331",
+      "tokens": 15967,
+      "targets": 1756,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5862",
+      "tokens": 12103,
+      "targets": 2337,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-47804",
+      "tokens": 9886,
+      "targets": 979,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-47927",
+      "tokens": 24738,
+      "targets": 2391,
+      "mode": "embedded"
+    },
+    {
+      "task": "facebookresearch__hydra-1915",
+      "tokens": 15999,
+      "targets": 2251,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-13403",
+      "tokens": 29343,
+      "targets": 8114,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5109",
+      "tokens": 10131,
+      "targets": 1345,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-6600",
+      "tokens": 16016,
+      "targets": 1560,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-13403",
+      "tokens": 12835,
+      "targets": 4607,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-907",
+      "tokens": 14662,
+      "targets": 4072,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14795",
+      "tokens": 7778,
+      "targets": 1165,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4745",
+      "tokens": 19756,
+      "targets": 6139,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-53495",
+      "tokens": 21036,
+      "targets": 3298,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-5617",
+      "tokens": 9422,
+      "targets": 1036,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6178",
+      "tokens": 19654,
+      "targets": 3492,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8316",
+      "tokens": 9069,
+      "targets": 2494,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3576",
+      "tokens": 13353,
+      "targets": 2135,
+      "mode": "embedded"
+    },
+    {
+      "task": "bokeh__bokeh-13289",
+      "tokens": 16094,
+      "targets": 1821,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-6911",
+      "tokens": 13194,
+      "targets": 1254,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48995",
+      "tokens": 22016,
+      "targets": 2185,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5960",
+      "tokens": 14762,
+      "targets": 2452,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6509",
+      "tokens": 14219,
+      "targets": 1800,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6114",
+      "tokens": 23935,
+      "targets": 1699,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 16300,
+      "targets": 1632,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10392",
+      "tokens": 19195,
+      "targets": 2365,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4785",
+      "tokens": 15989,
+      "targets": 3019,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5908",
+      "tokens": 8313,
+      "targets": 2789,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5321",
+      "tokens": 11622,
+      "targets": 1018,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7061",
+      "tokens": 13230,
+      "targets": 1752,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5183",
+      "tokens": 5629,
+      "targets": 1567,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6178",
+      "tokens": 16409,
+      "targets": 2360,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-8380",
+      "tokens": 7596,
+      "targets": 1239,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6585",
+      "tokens": 14137,
+      "targets": 2603,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4950",
+      "tokens": 15465,
+      "targets": 2022,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6387",
+      "tokens": 22675,
+      "targets": 3962,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57173",
+      "tokens": 13947,
+      "targets": 2788,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-16781",
+      "tokens": 15906,
+      "targets": 2484,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 11596,
+      "targets": 1636,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5865",
+      "tokens": 10839,
+      "targets": 1648,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6854",
+      "tokens": 12707,
+      "targets": 1287,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8954",
+      "tokens": 18734,
+      "targets": 2242,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7317",
+      "tokens": 29971,
+      "targets": 3301,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10430",
+      "tokens": 20318,
+      "targets": 2370,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4775",
+      "tokens": 8817,
+      "targets": 915,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57058",
+      "tokens": 29174,
+      "targets": 3173,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-50713",
+      "tokens": 15505,
+      "targets": 3621,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5093",
+      "tokens": 10658,
+      "targets": 1966,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5321",
+      "tokens": 12118,
+      "targets": 1084,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52194",
+      "tokens": 20050,
+      "targets": 3407,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6034",
+      "tokens": 6524,
+      "targets": 1155,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5865",
+      "tokens": 10587,
+      "targets": 1320,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5516",
+      "tokens": 24577,
+      "targets": 4430,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6114",
+      "tokens": 20314,
+      "targets": 2074,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7105",
+      "tokens": 12088,
+      "targets": 1919,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 11533,
+      "targets": 1108,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-9431",
+      "tokens": 14883,
+      "targets": 2681,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5321",
+      "tokens": 10256,
+      "targets": 1159,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8484",
+      "tokens": 21505,
+      "targets": 4509,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-54687",
+      "tokens": 18867,
+      "targets": 3045,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5960",
+      "tokens": 22737,
+      "targets": 3825,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-10521",
+      "tokens": 14109,
+      "targets": 1133,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6895",
+      "tokens": 5743,
+      "targets": 1991,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-7894",
+      "tokens": 22464,
+      "targets": 2468,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4124",
+      "tokens": 10478,
+      "targets": 1346,
+      "mode": "embedded"
+    },
+    {
+      "task": "bokeh__bokeh-13289",
+      "tokens": 25003,
+      "targets": 2123,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-16906",
+      "tokens": 22761,
+      "targets": 2603,
+      "mode": "embedded"
+    },
+    {
+      "task": "bokeh__bokeh-13636",
+      "tokens": 14285,
+      "targets": 3285,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2238",
+      "tokens": 15143,
+      "targets": 1942,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-50844",
+      "tokens": 13432,
+      "targets": 2709,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 20621,
+      "targets": 3804,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5093",
+      "tokens": 11004,
+      "targets": 1784,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-1884",
+      "tokens": 4122,
+      "targets": 1314,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-2190",
+      "tokens": 18352,
+      "targets": 1862,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3576",
+      "tokens": 14216,
+      "targets": 3133,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7111",
+      "tokens": 12208,
+      "targets": 1559,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8511",
+      "tokens": 20783,
+      "targets": 2128,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 16905,
+      "targets": 962,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3403",
+      "tokens": 17399,
+      "targets": 1810,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6756",
+      "tokens": 23068,
+      "targets": 1739,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 10687,
+      "targets": 948,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3690",
+      "tokens": 15689,
+      "targets": 1601,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-58028",
+      "tokens": 20438,
+      "targets": 2592,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 18539,
+      "targets": 4061,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9378",
+      "tokens": 10212,
+      "targets": 1939,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5200",
+      "tokens": 4383,
+      "targets": 872,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3914",
+      "tokens": 10627,
+      "targets": 2384,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-53118",
+      "tokens": 22926,
+      "targets": 3386,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52516",
+      "tokens": 23213,
+      "targets": 2339,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3384",
+      "tokens": 14980,
+      "targets": 2305,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8965",
+      "tokens": 21841,
+      "targets": 5143,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48797",
+      "tokens": 10906,
+      "targets": 2321,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5478",
+      "tokens": 17360,
+      "targets": 2358,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57489",
+      "tokens": 25502,
+      "targets": 5606,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48176",
+      "tokens": 16214,
+      "targets": 2538,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5423",
+      "tokens": 15907,
+      "targets": 1957,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7023",
+      "tokens": 23247,
+      "targets": 2027,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-16203",
+      "tokens": 19814,
+      "targets": 1956,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-54186",
+      "tokens": 11790,
+      "targets": 2086,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6446",
+      "tokens": 4838,
+      "targets": 859,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6854",
+      "tokens": 14470,
+      "targets": 1907,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2454",
+      "tokens": 13040,
+      "targets": 1222,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7212",
+      "tokens": 17800,
+      "targets": 1899,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6374",
+      "tokens": 19413,
+      "targets": 1301,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7105",
+      "tokens": 10793,
+      "targets": 1247,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7111",
+      "tokens": 12432,
+      "targets": 1757,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 19042,
+      "targets": 3364,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-5617",
+      "tokens": 13100,
+      "targets": 1675,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14795",
+      "tokens": 7234,
+      "targets": 1738,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-12951",
+      "tokens": 11100,
+      "targets": 1775,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-7548",
+      "tokens": 19633,
+      "targets": 2538,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14164",
+      "tokens": 3872,
+      "targets": 1215,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3478",
+      "tokens": 15958,
+      "targets": 1750,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6114",
+      "tokens": 12337,
+      "targets": 1549,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4775",
+      "tokens": 9758,
+      "targets": 889,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "tokens": 10280,
+      "targets": 1009,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48736",
+      "tokens": 14290,
+      "targets": 2691,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-6749",
+      "tokens": 9169,
+      "targets": 1664,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-48797",
+      "tokens": 25018,
+      "targets": 2092,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-1809",
+      "tokens": 23631,
+      "targets": 4094,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6178",
+      "tokens": 11427,
+      "targets": 1644,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-13403",
+      "tokens": 19802,
+      "targets": 4043,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5182",
+      "tokens": 10762,
+      "targets": 1562,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-907",
+      "tokens": 6620,
+      "targets": 1787,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52077",
+      "tokens": 17429,
+      "targets": 1073,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-3576",
+      "tokens": 13421,
+      "targets": 2259,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-14397",
+      "tokens": 30414,
+      "targets": 14714,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-646",
+      "tokens": 8315,
+      "targets": 1215,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5478",
+      "tokens": 16769,
+      "targets": 1995,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4860",
+      "tokens": 9653,
+      "targets": 1289,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4186",
+      "tokens": 7810,
+      "targets": 1766,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15422",
+      "tokens": 22103,
+      "targets": 2891,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4796",
+      "tokens": 10761,
+      "targets": 1554,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-53856",
+      "tokens": 22514,
+      "targets": 3011,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6802",
+      "tokens": 20248,
+      "targets": 3212,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 21966,
+      "targets": 1821,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8903",
+      "tokens": 15365,
+      "targets": 1601,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9378",
+      "tokens": 10722,
+      "targets": 1832,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 17121,
+      "targets": 2568,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4775",
+      "tokens": 8951,
+      "targets": 985,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 18850,
+      "targets": 3013,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-49395",
+      "tokens": 8474,
+      "targets": 1521,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5348",
+      "tokens": 16320,
+      "targets": 2758,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-12548",
+      "tokens": 11453,
+      "targets": 2494,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 19485,
+      "targets": 4437,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 18230,
+      "targets": 3196,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-6560",
+      "tokens": 19700,
+      "targets": 3766,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11135",
+      "tokens": 11666,
+      "targets": 1585,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52528",
+      "tokens": 8102,
+      "targets": 1809,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6374",
+      "tokens": 8639,
+      "targets": 1866,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "tokens": 21833,
+      "targets": 1776,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6724",
+      "tokens": 11300,
+      "targets": 1663,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7490",
+      "tokens": 22810,
+      "targets": 3939,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3619",
+      "tokens": 11771,
+      "targets": 1477,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4344",
+      "tokens": 11582,
+      "targets": 1927,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3952",
+      "tokens": 17529,
+      "targets": 2455,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 28763,
+      "targets": 4091,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2553",
+      "tokens": 22128,
+      "targets": 1223,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-5839",
+      "tokens": 21211,
+      "targets": 6054,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10401",
+      "tokens": 16823,
+      "targets": 2376,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-440",
+      "tokens": 14500,
+      "targets": 1016,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-56522",
+      "tokens": 23200,
+      "targets": 2391,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11567",
+      "tokens": 15694,
+      "targets": 1870,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-54087",
+      "tokens": 17761,
+      "targets": 2138,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "tokens": 10341,
+      "targets": 1183,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6226",
+      "tokens": 10772,
+      "targets": 1098,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4662",
+      "tokens": 16817,
+      "targets": 2661,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-440",
+      "tokens": 13028,
+      "targets": 1196,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4986",
+      "tokens": 13664,
+      "targets": 2085,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-10308",
+      "tokens": 14084,
+      "targets": 2874,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-52076",
+      "tokens": 10618,
+      "targets": 2980,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8316",
+      "tokens": 24411,
+      "targets": 9625,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-1884",
+      "tokens": 10643,
+      "targets": 1337,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-53856",
+      "tokens": 12524,
+      "targets": 3077,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6114",
+      "tokens": 11692,
+      "targets": 1258,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "tokens": 18664,
+      "targets": 2236,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3547",
+      "tokens": 17549,
+      "targets": 2258,
+      "mode": "embedded"
+    },
+    {
+      "task": "modin-project__modin-7225",
+      "tokens": 14070,
+      "targets": 1772,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-2696",
+      "tokens": 10802,
+      "targets": 1304,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-6683",
+      "tokens": 24954,
+      "targets": 10871,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11134",
+      "tokens": 15399,
+      "targets": 2167,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-907",
+      "tokens": 11737,
+      "targets": 2291,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9212",
+      "tokens": 13575,
+      "targets": 1519,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-16061",
+      "tokens": 21758,
+      "targets": 2249,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7635",
+      "tokens": 14243,
+      "targets": 3310,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-50773",
+      "tokens": 8445,
+      "targets": 2537,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-5188",
+      "tokens": 15780,
+      "targets": 2379,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5406",
+      "tokens": 18709,
+      "targets": 1607,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-4109",
+      "tokens": 26603,
+      "targets": 3287,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 15898,
+      "targets": 1835,
+      "mode": "embedded"
+    },
+    {
+      "task": "conan-io__conan-15931",
+      "tokens": 18505,
+      "targets": 1875,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5020",
+      "tokens": 28519,
+      "targets": 2936,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "tokens": 6861,
+      "targets": 1585,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4969",
+      "tokens": 12753,
+      "targets": 1898,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3403",
+      "tokens": 11460,
+      "targets": 1201,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-15392",
+      "tokens": 10867,
+      "targets": 1493,
+      "mode": "embedded"
+    },
+    {
+      "task": "pydantic__pydantic-8316",
+      "tokens": 7267,
+      "targets": 1706,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-7148",
+      "tokens": 10591,
+      "targets": 3940,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-8185",
+      "tokens": 11871,
+      "targets": 1401,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 20193,
+      "targets": 3900,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5640",
+      "tokens": 9859,
+      "targets": 1408,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-6954",
+      "tokens": 17160,
+      "targets": 2746,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 20723,
+      "targets": 2745,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9027",
+      "tokens": 14870,
+      "targets": 1322,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4972",
+      "tokens": 16517,
+      "targets": 3115,
+      "mode": "embedded"
+    },
+    {
+      "task": "dask__dask-9378",
+      "tokens": 10754,
+      "targets": 2120,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3403",
+      "tokens": 11962,
+      "targets": 1494,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-1809",
+      "tokens": 13611,
+      "targets": 2260,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5794",
+      "tokens": 25015,
+      "targets": 3352,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-6954",
+      "tokens": 12725,
+      "targets": 2224,
+      "mode": "embedded"
+    },
+    {
+      "task": "Project-MONAI__MONAI-3478",
+      "tokens": 8854,
+      "targets": 1784,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6913",
+      "tokens": 27656,
+      "targets": 6518,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4075",
+      "tokens": 22482,
+      "targets": 5519,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5587",
+      "tokens": 28237,
+      "targets": 5338,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-5155",
+      "tokens": 18339,
+      "targets": 1798,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-6355",
+      "tokens": 25722,
+      "targets": 2283,
+      "mode": "embedded"
+    },
+    {
+      "task": "pandas-dev__pandas-57116",
+      "tokens": 7428,
+      "targets": 1972,
+      "mode": "embedded"
+    },
+    {
+      "task": "getmoto__moto-4918",
+      "tokens": 11302,
+      "targets": 1465,
+      "mode": "embedded"
+    },
+    {
+      "task": "python__mypy-11632",
+      "tokens": 12791,
+      "targets": 2138,
+      "mode": "embedded"
+    },
+    {
+      "task": "iterative__dvc-4124",
+      "tokens": 14823,
+      "targets": 3605,
+      "mode": "embedded"
+    }
+  ],
+  "excluded": [
+    {
+      "task": "pydantic__pydantic-8567",
+      "reason": "over_context:50812"
+    },
+    {
+      "task": "python__mypy-12943",
+      "reason": "over_context:75295"
+    },
+    {
+      "task": "getmoto__moto-5478",
+      "reason": "over_context:36605"
+    },
+    {
+      "task": "getmoto__moto-6387",
+      "reason": "over_context:43518"
+    },
+    {
+      "task": "getmoto__moto-5110",
+      "reason": "over_context:40058"
+    },
+    {
+      "task": "conan-io__conan-15109",
+      "reason": "over_context:45900"
+    },
+    {
+      "task": "python__mypy-10424",
+      "reason": "over_context:57448"
+    },
+    {
+      "task": "getmoto__moto-5899",
+      "reason": "over_context:34821"
+    },
+    {
+      "task": "python__mypy-11824",
+      "reason": "over_context:42739"
+    },
+    {
+      "task": "getmoto__moto-5959",
+      "reason": "over_context:34084"
+    },
+    {
+      "task": "pandas-dev__pandas-57089",
+      "reason": "over_context:52155"
+    },
+    {
+      "task": "pydantic__pydantic-8004",
+      "reason": "over_context:37319"
+    },
+    {
+      "task": "python__mypy-15155",
+      "reason": "over_context:40293"
+    },
+    {
+      "task": "python__mypy-11632",
+      "reason": "over_context:35982"
+    },
+    {
+      "task": "python__mypy-11567",
+      "reason": "over_context:66954"
+    },
+    {
+      "task": "getmoto__moto-7365",
+      "reason": "over_context:33150"
+    },
+    {
+      "task": "Project-MONAI__MONAI-5686",
+      "reason": "over_context:34708"
+    },
+    {
+      "task": "getmoto__moto-6387",
+      "reason": "over_context:69602"
+    },
+    {
+      "task": "getmoto__moto-5980",
+      "reason": "over_context:36497"
+    },
+    {
+      "task": "iterative__dvc-5004",
+      "reason": "over_context:48851"
+    },
+    {
+      "task": "modin-project__modin-7189",
+      "reason": "over_context:53527"
+    },
+    {
+      "task": "dask__dask-9213",
+      "reason": "over_context:36902"
+    },
+    {
+      "task": "getmoto__moto-5865",
+      "reason": "over_context:35388"
+    },
+    {
+      "task": "pandas-dev__pandas-53418",
+      "reason": "over_context:33177"
+    },
+    {
+      "task": "dask__dask-8597",
+      "reason": "over_context:33467"
+    },
+    {
+      "task": "python__mypy-15184",
+      "reason": "over_context:35901"
+    },
+    {
+      "task": "getmoto__moto-5960",
+      "reason": "over_context:38967"
+    },
+    {
+      "task": "dask__dask-10972",
+      "reason": "over_context:62438"
+    },
+    {
+      "task": "iterative__dvc-4778",
+      "reason": "over_context:53470"
+    },
+    {
+      "task": "pandas-dev__pandas-50232",
+      "reason": "over_context:74900"
+    },
+    {
+      "task": "getmoto__moto-5134",
+      "reason": "over_context:51688"
+    },
+    {
+      "task": "pandas-dev__pandas-57018",
+      "reason": "over_context:41754"
+    },
+    {
+      "task": "getmoto__moto-5960",
+      "reason": "over_context:32930"
+    },
+    {
+      "task": "getmoto__moto-6585",
+      "reason": "over_context:33125"
+    },
+    {
+      "task": "pandas-dev__pandas-53709",
+      "reason": "over_context:35727"
+    },
+    {
+      "task": "facebookresearch__hydra-1915",
+      "reason": "over_context:38569"
+    },
+    {
+      "task": "dask__dask-9378",
+      "reason": "over_context:45642"
+    },
+    {
+      "task": "pydantic__pydantic-8316",
+      "reason": "over_context:55159"
+    },
+    {
+      "task": "getmoto__moto-7111",
+      "reason": "over_context:32770"
+    }
+  ],
+  "labeled_commands": {
+    "ls -R /workspace/Project-MONAI__MONAI__1.1": 3,
+    "create": 487,
+    "view": 2569,
+    "str_replace": 1156,
+    "ls -la /workspace/python__mypy__0.820": 1,
+    "ls -la /testbed": 7,
+    "ls -la /testbed/mypy": 1,
+    "which mypy": 1,
+    "cd /testbed && mypy test_strict_equality.py": 1,
+    "cd /testbed && grep -n \"in (\" mypy/checkexpr.py": 1,
+    "ls -R /workspace/conan-io__conan__2.1": 3,
+    "cd /workspace && python reproduce.py": 13,
+    "conan profile detect": 1,
+    "python3 /workspace/reproduce_bug.py": 7,
+    "insert": 75,
+    "undo_edit": 26,
+    "ls -R /workspace/python__mypy__0.800": 1,
+    "pip uninstall -y typing_extensions-stubs": 1,
+    "ls -R /workspace/getmoto__moto__4.2": 4,
+    "ls -R /workspace/python__mypy__0.910": 1,
+    "pip install fs": 2,
+    "ls -R /workspace/Project-MONAI__MONAI__1.0": 1,
+    "ls -R /workspace/getmoto__moto__4.1": 9,
+    "ls -R /workspace/pandas-dev__pandas__2.2": 2,
+    "ls /workspace/pandas-dev__pandas__2.2": 3,
+    "ls -R /workspace/dask__dask__2022.01": 1,
+    "cd /workspace && python reproduce_error.py": 4,
+    "cd /workspace && python test_numpy.py": 1,
+    "cd /workspace && python test_edge_cases.py": 2,
+    "python /workspace/reproduce.py": 20,
+    "rm /workspace/getmoto__moto__4.1/reproduce.py": 1,
+    "pip install pyjwt": 1,
+    "ls -R /workspace/getmoto__moto__3.1": 6,
+    "ls -R /workspace/getmoto__moto__4.0": 4,
+    "cd /workspace && python test_regions.py": 1,
+    "ls -R /workspace/pandas-dev__pandas__2.1": 4,
+    "python3 /workspace/python__mypy__0.820/repro.py": 5,
+    "ls -R /workspace/python__mypy__0.920": 1,
+    "ls /workspace/dask__dask__2024.4": 1,
+    "ls -R /workspace/python__mypy__0.820": 4,
+    "ls -R /workspace/iterative__dvc__0.93": 1,
+    "bash /workspace/python__mypy__0.820/run_mypy.sh": 5,
+    "ls -R /workspace/Project-MONAI__MONAI__0.9": 1,
+    "ls /workspace/pandas-dev__pandas__2.1/": 1,
+    "ls -la /workspace/Project-MONAI__MONAI__1.2": 1,
+    "cd /testbed && ls -la": 3,
+    "cd /testbed && python reproduce.py": 10,
+    "cd /testbed && pip install pytorch-lightning": 1,
+    "cd /testbed && python test_edge_cases.py": 2,
+    "cd /testbed && python test_lightning.py": 2,
+    "cd /testbed && rm test_lightning.py": 1,
+    "ls -R /workspace/dask__dask__2022.8": 1,
+    "python /workspace/reproduce_ssim.py": 2,
+    "python /workspace/test_edge_cases.py": 2,
+    "ls -la /workspace/pydantic__pydantic__2.7": 1,
+    "pip install openai pydantic==2.7.0b1": 1,
+    "python /testbed/reproduce_error.py": 5,
+    "python /workspace/edge_cases.py": 4,
+    "ls -R /workspace/Project-MONAI__MONAI__0.6": 1,
+    "ls -R /workspace/dask__dask__2022.6": 1,
+    "ls -R /workspace/pandas-dev__pandas__2.0": 2,
+    "python /workspace/reproduce_issue.py": 4,
+    "ls -la /workspace/iterative__dvc__0.51": 1,
+    "cd /testbed && ls -R dvc/": 1,
+    "cd /testbed && python reproduce_error.py": 3,
+    "cd /testbed && grep -n \"is_callback\" dvc/stage.py": 1,
+    "ls -R /workspace/python__mypy__0.970": 1,
+    "mypy reproduce_error.py --show-traceback": 3,
+    "pytest /workspace/getmoto__moto__4.2/tests": 1,
+    "ls -R /workspace/facebookresearch__hydra__1.1": 2,
+    "ls -R /workspace/Project-MONAI__MONAI__0.5": 1,
+    "ls -R /workspace/Project-MONAI__MONAI__0.8": 8,
+    "ls -la /workspace/getmoto__moto__4.1": 4,
+    "grep -n \"group\" /testbed/moto/iam/models.py": 1,
+    "grep -n \"class Group\" /testbed/moto/iam/models.py": 1,
+    "ls -la /testbed/moto/awslambda": 1,
+    "python /testbed/reproduce_lambda.py": 4,
+    "python /testbed/reproduce_lambda_edge_cases.py": 2,
+    "ls -R /workspace/conan-io__conan__2.0": 1,
+    "python3 /workspace/repro_test.py": 4,
+    "ls -R /workspace/dask__dask__2021.01": 1,
+    "python3 setup.py build_ext --inplace": 1,
+    "ls -R /workspace/facebookresearch__hydra__1.2": 1,
+    "ls -l /workspace/Project-MONAI__MONAI__0.2": 1,
+    "ls -l /testbed": 1,
+    "find /workspace/Project-MONAI__MONAI__0.9": 1,
+    "ls /workspace/pandas-dev__pandas__2.1": 1,
+    "ls -R /workspace/bokeh__bokeh__3.3": 2,
+    "cd /workspace && python3 test_python2_paths.py": 1,
+    "ls -la /workspace/iterative__dvc__1.9": 1,
+    "grep -n \"exists\" /testbed/dvc/tree/base.py": 1,
+    "python3 /testbed/reproduce_http_exists.py": 2,
+    "python /workspace/reproduce_bug.py": 2,
+    "grep -rn \"class \" /testbed/moto/awslambda": 1,
+    "python /testbed/reproduce_issue.py": 3,
+    "ls -R /workspace/dask__dask__2022.04": 1,
+    "mkdir -p /workspace/python__mypy__0.820/repro": 1,
+    "ls -R /workspace/dask__dask__2021.07": 1,
+    "ls -R /workspace/iterative__dvc__1.1": 1,
+    "ls -R /workspace/iterative__dvc__0.92": 1,
+    "ls -R /workspace/Project-MONAI__MONAI__1.2": 1,
+    "ls /workspace/pandas-dev__pandas__3.0/": 1,
+    "ls /workspace/pandas-dev__pandas__3.0/pandas": 1,
+    "tail -n 20 /workspace/repro_script.log": 2,
+    "ls -R /workspace/iterative__dvc__1.0": 2,
+    "ls /workspace/pandas-dev__pandas__1.5": 1,
+    "ls /workspace/pandas-dev__pandas__1.5/pandas": 1,
+    "ls /workspace/pandas-dev__pandas__1.5/pandas/core": 1,
+    "ls -R /workspace/python__mypy__1.7": 1,
+    "pip show moto": 1,
+    "pip install --upgrade moto": 2,
+    "edit": 1,
+    "grep -rn 'iam' /workspace/getmoto__moto__4.1/moto": 1,
+    "ls /workspace/getmoto__moto__5.0/moto": 1,
+    "pip list | grep moto": 1,
+    "pip install duckdb --upgrade": 1,
+    "pip install duckdb-engine": 1,
+    "ls -R /workspace/modin-project__modin__0.29": 1,
+    "pip install xmlschema": 1,
+    "ls -la /workspace/iterative__dvc__1.11": 1,
+    "ls -R /testbed/dvc": 1,
+    "cd /testbed && python reproduce_edge_cases.py": 1,
+    "ls -R /workspace/conan-io__conan__2.3": 1,
+    "cd /workspace/iterative__dvc__2.8 && ls -la": 1,
+    "ls -R /workspace/iterative__dvc__2.8": 1,
+    "pip list": 1,
+    "pip install alembic==1.7.0": 1
+  },
+  "first_commands": {
+    "ls -R /workspace/Project-MONAI__MONAI__1.1": 2,
+    "ls -la /workspace/python__mypy__0.820": 1,
+    "view": 354,
+    "ls -R /workspace/conan-io__conan__2.1": 2,
+    "ls -R /workspace/python__mypy__0.800": 1,
+    "ls -R /workspace/dask__dask__2022.01": 1,
+    "ls -R /workspace/getmoto__moto__4.1": 6,
+    "ls -R /workspace/getmoto__moto__3.1": 4,
+    "ls -R /workspace/getmoto__moto__4.0": 2,
+    "ls -R /workspace/python__mypy__0.920": 1,
+    "ls -R /workspace/Project-MONAI__MONAI__0.9": 1,
+    "ls -la /workspace/Project-MONAI__MONAI__1.2": 1,
+    "ls -R /workspace/dask__dask__2022.8": 1,
+    "ls -la /workspace/pydantic__pydantic__2.7": 1,
+    "ls -R /workspace/dask__dask__2022.6": 1,
+    "ls -la /workspace/iterative__dvc__0.51": 1,
+    "ls -R /workspace/facebookresearch__hydra__1.1": 2,
+    "ls -R /workspace/python__mypy__0.820": 3,
+    "ls -R /workspace/Project-MONAI__MONAI__0.5": 1,
+    "ls -la /workspace/getmoto__moto__4.1": 3,
+    "ls -R /workspace/pandas-dev__pandas__2.1": 1,
+    "ls -R /workspace/getmoto__moto__4.2": 2,
+    "ls -R /workspace/dask__dask__2021.01": 1,
+    "ls -la /workspace/iterative__dvc__1.9": 1,
+    "ls -R /workspace/dask__dask__2021.07": 1,
+    "ls -R /workspace/iterative__dvc__1.1": 1,
+    "ls -R /workspace/bokeh__bokeh__3.3": 1,
+    "ls -R /workspace/Project-MONAI__MONAI__1.2": 1,
+    "ls -R /workspace/Project-MONAI__MONAI__0.8": 1,
+    "ls -la /workspace/iterative__dvc__1.11": 1
+  },
+  "unique_training_systems": 1,
+  "training_systems": [
+    {
+      "count": 400,
+      "characters": 4758,
+      "token_count": 1094
+    }
+  ],
+  "inference_system_tokens": 1157,
+  "inference_system_matches_training": false,
+  "recorded_processed_tokens": 19152486,
+  "recorded_target_tokens": 2827842,
+  "three_epoch_processed_matches": true,
+  "three_epoch_targets_match": true,
+  "local_edit_fixtures": 6
+}

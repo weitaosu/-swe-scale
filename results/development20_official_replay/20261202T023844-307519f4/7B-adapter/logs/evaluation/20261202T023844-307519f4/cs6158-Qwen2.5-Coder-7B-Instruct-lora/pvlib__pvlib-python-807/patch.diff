@@ -1,0 +1,108 @@
+diff --git a/pvlib/irradiance.py b/pvlib/irradiance.py
+index 9c62a01..34a2676 100644
+--- a/pvlib/irradiance.py
++++ b/pvlib/irradiance.py
+@@ -1,4 +1,8 @@
+ """
++from typing import Union, List
++
++from typing import Union, List
++
+ The ``irradiance`` module contains functions for modeling global
+ horizontal irradiance, direct normal irradiance, diffuse horizontal
+ irradiance, and total irradiance under various conditions.
+@@ -9,6 +13,25 @@ from collections import OrderedDict
+ from functools import partial
+ 
+ import numpy as np
++def smooth_irradiance(irradiance_data: Union[np.ndarray, List[List[float]]], wavelet='db4', level=5) -> np.ndarray:
++    """
++    Smooths the irradiance data using the Wavelet Variability Model.
++
++    Parameters:
++        irradiance_data (Union[np.ndarray, List[List[float]]]): Input irradiance data.
++        wavelet (str): Type of wavelet to use for smoothing. Default is 'db4'.
++        level (int): Level of decomposition. Default is 5.
++
++    Returns:
++        np.ndarray: Smoothed irradiance data.
++    """
++    model = WaveletVariabilityModel(wavelet=wavelet, level=level)
++    model.fit(irradiance_data)
++    smoothed_data = model.predict(irradiance_data)
++    return smoothed_data
++
++from .wavelet_variability_model import WaveletVariabilityModel
++
+ import pandas as pd
+ 
+ from pvlib import atmosphere, solarposition, tools
+diff --git a/pvlib/wavelet_variability_model.py b/pvlib/wavelet_variability_model.py
+new file mode 100644
+index 0000000..2994a19
+--- /dev/null
++++ b/pvlib/wavelet_variability_model.py
+@@ -0,0 +1,63 @@
++from typing import Union, List, Dict
++import numpy as np
++import pywt
++
++class WaveletVariabilityModel:
++    def __init__(self, wavelet='db4', level=5):
++        self.wavelet = wavelet
++        self.level = level
++
++    def fit(self, data: Union[np.ndarray, List[List[float]]]) -> None:
++        """
++        Fit the wavelet variability model to the input data.
++
++        Parameters:
++            data (Union[np.ndarray, List[List[float]]]): Input data for fitting.
++        """
++        self.coeffs = self._transform(np.array(data))
++
++    def predict(self, data: Union[np.ndarray, List[List[float]]]) -> np.ndarray:
++        """
++        Predict the smoothed data using the fitted wavelet variability model.
++
++        Parameters:
++            data (Union[np.ndarray, List[List[float]]]): Data to predict.
++
++        Returns:
++            np.ndarray: Smoothed data.
++        """
++        return self._reconstruct(self.coeffs)
++
++
++    def _transform(self, data: np.ndarray) -> np.ndarray:
++        """
++        Internal method to perform wavelet transformation.
++
++        Parameters:
++            data (np.ndarray): Input data for transformation.
++
++        Returns:
++            np.ndarray: Transformed data.
++        """
++        coeffs = pywt.wavedec(data, self.wavelet, level=self.level)
++        return coeffs
++
++    def _reconstruct(self, coeffs: List[np.ndarray]) -> np.ndarray:
++        """
++        Internal method to reconstruct data from wavelet coefficients.
++
++        Parameters:
++            coeffs (List[np.ndarray]): Wavelet coefficients.
++
++        Returns:
++            np.ndarray: Reconstructed data.
++        """
++        return pywt.waverec(coeffs, self.wavelet)
++
++# Example usage
++if __name__ == "__main__":
++    model = WaveletVariabilityModel()
++    data = np.random.rand(100, 100)  # Example data
++    model.fit(data)
++    smoothed_data = model.predict(data)
++    print(smoothed_data.shape)

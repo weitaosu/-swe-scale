@@ -1,0 +1,32 @@
+{
+  "run_id": "20261130T223024-e1d53c26",
+  "stage": "runtime_build",
+  "started_at": "2026-11-30T22:30:24.202646+00:00",
+  "status": "passed",
+  "config": {
+    "tags": [
+      "cs6158/runtime:oh_v0.13.1_evtn0y5j2qpfrp6x_y766p9z6jyxsud5c",
+      "cs6158/runtime:oh_v0.13.1_evtn0y5j2qpfrp6x",
+      "cs6158/runtime:oh_v0.13.1_swebench_s_sweb.eval.x86_64.pylint-dev_1776_astroid-1903_t_latest"
+    ],
+    "platform": "linux/amd64",
+    "build_context": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/tmpa1xf9_3x"
+  },
+  "config_sha256": "bc9be888886e1af762548b4c7685fa9cb923515ca38c7e135b93910047bc0612",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/prepare_task_runtime.py",
+    "--task-file",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T222840-6aef6c5e/public_task.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 145130,
+  "parent_pid": 143650,
+  "condition_id": null,
+  "source_snapshot_sha256": "948c56c8c074aaefe7e4e5355a66d685e301789dbd89b1c1cddeabf936c1beba",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:33:04.346425+00:00",
+  "elapsed_seconds": 159.06571897499816
+}

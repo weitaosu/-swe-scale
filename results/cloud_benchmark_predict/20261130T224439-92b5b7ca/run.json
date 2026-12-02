@@ -1,0 +1,39 @@
+{
+  "run_id": "20261130T224439-92b5b7ca",
+  "stage": "cloud_benchmark_predict",
+  "started_at": "2026-11-30T22:44:39.826325+00:00",
+  "status": "passed",
+  "config": {
+    "command": "predict",
+    "suite": "development20",
+    "state": "results/partial_eval_v1_3b",
+    "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "e7988fb6cb8b45afae8b8b8c985ad9077efe9e9a835ab9ded857becb3b3f2f19",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_v1_3b",
+    "--adapter",
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1",
+    "--instance-id",
+    "marshmallow-code__marshmallow-1229"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 165800,
+  "parent_pid": 125533,
+  "condition_id": null,
+  "source_snapshot_sha256": "deb9206478fee3f79058d3a9f2295b6b265e1a8b73ef88bd572a21593b4bf96a",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:55:19.769837+00:00",
+  "elapsed_seconds": 638.6045468449993
+}

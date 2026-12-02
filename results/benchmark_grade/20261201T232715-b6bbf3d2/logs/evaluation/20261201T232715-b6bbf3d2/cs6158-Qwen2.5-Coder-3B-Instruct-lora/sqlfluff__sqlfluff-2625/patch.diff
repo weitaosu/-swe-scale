@@ -1,0 +1,21 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..01226bc1
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,15 @@
++import subprocess
++
++def run_sqlfluff_command(command):
++    try:
++        result = subprocess.run(command, shell=True, capture_output=True, text=True)
++        print("Command Output:")
++        print(result.stdout)
++        print("Command Errors:")
++        print(result.stderr)
++    except Exception as e:
++        print(f"An error occurred: {e}")
++
++# Command to reproduce the error
++command = "sqlfluff lint --format github-annotation --annotation-level failure --nofail"
++run_sqlfluff_command(command)

@@ -1,0 +1,38 @@
+{
+  "instance_id": "sqlfluff__sqlfluff-2907",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-3B-Instruct-lora",
+    "model_patch": "diff --git a/reproduce_error.py b/reproduce_error.py\nnew file mode 100644\nindex 00000000..49a9d0c3\n--- /dev/null\n+++ b/reproduce_error.py\n@@ -0,0 +1,27 @@\n+import os\n+from sqlfluff import Linter as Linter\n+\n+# Create a temporary SQL file with the problematic content\n+with open('temp.sql', 'w') as f:\n+    f.write(\n+        \"\"\"\n+        {% if True %}\n+            {% set some_var %}1{% endset %}\n+            SELECT {{some_var}}\n+        {% endif %}\n+        \"\"\"\n+    )\n+\n+# Initialize the linter\n+linter = Linter(dialect='snowflake', templater='jinja')\n+\n+# Run the linting\n+results = linter.lint_path('temp.sql')\n+\n+# Print the results\n+print(\"Linting Results:\")\n+for result in results:\n+    print(f\"L: {result.line_number} | P: {result.column_number} | {result.rule_code} | {result.message}\")\n+\n+# Clean up\n+os.remove('temp.sql')\n\\ No newline at end of file\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261201T212654-a4c2f195/predictions.jsonl",
+  "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+  "agent_run": "results/benchmark_agent/20261201T212654-a4c2f195",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_j18wjreljkxw9f4j_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:1012a6617524f9fc2629d7cf5d3d4dc9403fd3e579f7751a09f143e8029103ed",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:dbe11c219eda52562187962f180e2654113dc2550f621d4dddca2c40655c8922",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183755-c5d0b86e",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183835-20b03e57",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183858-a94ad1f3",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/sqlfluff__sqlfluff-2907/prepared.json",
+      "source_sha256": "a28380f4c00bf790ffb23bfce62d3ed5b2b67e572d7e5aea3cca64198f6232ea",
+      "review_run": "results/benchmark_preparation_reuse/20261201T210857-4ed89142",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261201T213145-b76dc08f"
+}

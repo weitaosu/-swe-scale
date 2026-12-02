@@ -1,0 +1,2170 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pydicom/data/data_manager.py
+	modified:   pydicom/dataset.py
+	modified:   pydicom/dicomdir.py
+	modified:   pydicom/filereader.py
+	modified:   pydicom/fileutil.py
+	modified:   pydicom/filewriter.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit 600820a47d3fc9e43ab430a8a1e07d6e7eaed186
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:43:57 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 00c248441ffb8b7d46c6d855b723e696a8f5aada
+diff --git a/pydicom/data/data_manager.py b/pydicom/data/data_manager.py
+index 9101a3591..e186c545b 100644
+--- a/pydicom/data/data_manager.py
++++ b/pydicom/data/data_manager.py
+@@ -5,6 +5,8 @@ import fnmatch
+ import os
+ from os.path import abspath, dirname, join
+ 
++from pydicom.fileutil import path_from_pathlike
++
+ DATA_ROOT = abspath(dirname(__file__))
+ 
+ 
+@@ -13,7 +15,7 @@ def get_files(base, pattern):
+ 
+     Parameters
+     ----------
+-    base : str
++    base : str or PathLike
+         Base directory to recursively search.
+ 
+     pattern : str
+@@ -26,6 +28,7 @@ def get_files(base, pattern):
+         The list of filenames matched.
+     """
+ 
++    base = path_from_pathlike(base)
+     # if the user forgot to add them
+     pattern = "*" + pattern + "*"
+ 
+diff --git a/pydicom/dataset.py b/pydicom/dataset.py
+index 0d28f46f9..a8dc9c3b3 100644
+--- a/pydicom/dataset.py
++++ b/pydicom/dataset.py
+@@ -35,6 +35,7 @@ from pydicom.datadict import dictionary_VR
+ from pydicom.datadict import (tag_for_keyword, keyword_for_tag,
+                               repeater_has_keyword)
+ from pydicom.dataelem import DataElement, DataElement_from_raw, RawDataElement
++from pydicom.fileutil import path_from_pathlike
+ from pydicom.pixel_data_handlers.util import (
+     convert_color_space, reshape_pixel_array, get_image_pixel_ids
+ )
+@@ -1733,7 +1734,7 @@ class Dataset(dict):
+ 
+         Parameters
+         ----------
+-        filename : str or file-like
++        filename : str or PathLike or file-like
+             Name of file or the file-like to write the new DICOM file to.
+         write_like_original : bool, optional
+             If ``True`` (default), preserves the following information from
+@@ -2238,7 +2239,7 @@ class FileDataset(Dataset):
+ 
+         Parameters
+         ----------
+-        filename_or_obj : str or BytesIO or None
++        filename_or_obj : str or PathLike or BytesIO or None
+             Full path and filename to the file, memory buffer object, or
+             ``None`` if is a :class:`io.BytesIO`.
+         dataset : Dataset or dict
+@@ -2263,6 +2264,7 @@ class FileDataset(Dataset):
+         self.is_implicit_VR = is_implicit_VR
+         self.is_little_endian = is_little_endian
+         filename = None
++        filename_or_obj = path_from_pathlike(filename_or_obj)
+         if isinstance(filename_or_obj, str):
+             filename = filename_or_obj
+             self.fileobj_type = open
+diff --git a/pydicom/dicomdir.py b/pydicom/dicomdir.py
+index 1925c24c6..4e6b55035 100644
+--- a/pydicom/dicomdir.py
++++ b/pydicom/dicomdir.py
+@@ -28,7 +28,7 @@ class DicomDir(FileDataset):
+ 
+         Parameters
+         ----------
+-        filename_or_obj : str or None
++        filename_or_obj : str or PathLike or file-like or None
+             Full path and filename to the file of ``None`` if
+             :class:`io.BytesIO`.
+         dataset : dataset.Dataset
+diff --git a/pydicom/filereader.py b/pydicom/filereader.py
+index 887cc9379..ebf6b1b2f 100644
+--- a/pydicom/filereader.py
++++ b/pydicom/filereader.py
+@@ -19,7 +19,7 @@ from pydicom.dataset import (Dataset, FileDataset)
+ from pydicom.dicomdir import DicomDir
+ from pydicom.errors import InvalidDicomError
+ from pydicom.filebase import DicomFile
+-from pydicom.fileutil import read_undefined_length_value
++from pydicom.fileutil import read_undefined_length_value, path_from_pathlike
+ from pydicom.misc import size_in_bytes
+ from pydicom.sequence import Sequence
+ from pydicom.tag import (ItemTag, SequenceDelimiterTag, TupleTag, Tag, BaseTag)
+@@ -769,7 +769,7 @@ def dcmread(fp, defer_size=None, stop_before_pixels=False,
+ 
+     Parameters
+     ----------
+-    fp : str or file-like
++    fp : str or PathLike or file-like
+         Either a file-like object, or a string containing the file name. If a
+         file-like object, the caller is responsible for closing it.
+     defer_size : int or str or None, optional
+@@ -829,6 +829,7 @@ def dcmread(fp, defer_size=None, stop_before_pixels=False,
+     """
+     # Open file if not already a file object
+     caller_owns_file = True
++    fp = path_from_pathlike(fp)
+     if isinstance(fp, str):
+         # caller provided a file name; we own the file handle
+         caller_owns_file = False
+diff --git a/pydicom/fileutil.py b/pydicom/fileutil.py
+index affcc7d70..5ce003e73 100644
+--- a/pydicom/fileutil.py
++++ b/pydicom/fileutil.py
+@@ -1,6 +1,8 @@
+ # Copyright 2008-2018 pydicom authors. See LICENSE file for details.
+ """Functions for reading to certain bytes, e.g. delimiters."""
+-
++import os
++import pathlib
++import sys
+ from struct import pack, unpack
+ 
+ from pydicom.misc import size_in_bytes
+@@ -93,7 +95,7 @@ def read_undefined_length_value(fp,
+                                 is_little_endian,
+                                 delimiter_tag,
+                                 defer_size=None,
+-                                read_size=1024*8):
++                                read_size=1024 * 8):
+     """Read until `delimiter_tag` and return the value up to that point.
+ 
+     On completion, the file will be set to the first byte after the delimiter
+@@ -260,3 +262,32 @@ def read_delimiter_item(fp, delimiter):
+     if length != 0:
+         logger.warn("Expected delimiter item to have length 0, "
+                     "got %d at file position 0x%x", length, fp.tell() - 4)
++
++
++def path_from_pathlike(file_object):
++    """Returns the path if `file_object` is a path-like object, otherwise the
++    original `file_object`.
++
++    Parameters
++    ----------
++    file_object: str or PathLike or file-like
++
++    Returns
++    -------
++    str or file-like
++        the string representation of the given path object, or the object
++        itself in case of an object not representing a path.
++
++    ..note:
++
++        ``PathLike`` objects have been introduced in Python 3.6. In Python 3.5,
++        only objects of type :class:`pathlib.Path` are considered.
++    """
++    if sys.version_info < (3, 6):
++        if isinstance(file_object, pathlib.Path):
++            return str(file_object)
++        return file_object
++    try:
++        return os.fspath(file_object)
++    except TypeError:
++        return file_object
+diff --git a/pydicom/filewriter.py b/pydicom/filewriter.py
+index 7279df77b..0e1216686 100644
+--- a/pydicom/filewriter.py
++++ b/pydicom/filewriter.py
+@@ -11,6 +11,7 @@ from pydicom.charset import (
+ from pydicom.dataelem import DataElement_from_raw
+ from pydicom.dataset import Dataset, validate_file_meta
+ from pydicom.filebase import DicomFile, DicomFileLike, DicomBytesIO
++from pydicom.fileutil import path_from_pathlike
+ from pydicom.multival import MultiValue
+ from pydicom.tag import (Tag, ItemTag, ItemDelimiterTag, SequenceDelimiterTag,
+                          tag_in_exception)
+@@ -810,7 +811,7 @@ def dcmwrite(filename, dataset, write_like_original=True):
+ 
+     Parameters
+     ----------
+-    filename : str or file-like
++    filename : str or PathLike or file-like
+         Name of file or the file-like to write the new DICOM file to.
+     dataset : pydicom.dataset.FileDataset
+         Dataset holding the DICOM information; e.g. an object read with
+@@ -883,6 +884,7 @@ def dcmwrite(filename, dataset, write_like_original=True):
+ 
+     caller_owns_file = True
+     # Open file if not already a file object
++    filename = path_from_pathlike(filename)
+     if isinstance(filename, str):
+         fp = DicomFile(filename, 'wb')
+         # caller provided a file name; we own the file handle
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: pydicom
+  Attempting uninstall: pydicom
+    Found existing installation: pydicom 2.0.0.dev0
+    Uninstalling pydicom-2.0.0.dev0:
+      Successfully uninstalled pydicom-2.0.0.dev0
+  DEPRECATION: Legacy editable install of pydicom==2.0.0.dev0 from file:///testbed (setup.py develop) is deprecated. pip 25.0 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for pydicom
+Successfully installed pydicom
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 00c248441ffb8b7d46c6d855b723e696a8f5aada pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+error: pathspec 'pydicom/tests/test_fileutil.py' did not match any file(s) known to git
++ git apply -v -
+Checking patch pydicom/tests/test_filereader.py...
+Checking patch pydicom/tests/test_fileutil.py...
+Checking patch pydicom/tests/test_filewriter.py...
+Applied patch pydicom/tests/test_filereader.py cleanly.
+Applied patch pydicom/tests/test_fileutil.py cleanly.
+Applied patch pydicom/tests/test_filewriter.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+============================= test session starts ==============================
+platform linux -- Python 3.8.20, pytest-7.4.4, pluggy-1.5.0
+rootdir: /testbed
+collected 260 items
+
+pydicom/tests/test_filereader.py ....................................... [ 15%]
+..................................................s..............        [ 40%]
+pydicom/tests/test_fileutil.py ...                                       [ 41%]
+pydicom/tests/test_filewriter.py ....................................... [ 56%]
+........................................................................ [ 83%]
+..........................................                               [100%]
+
+=============================== warnings summary ===============================
+pydicom/tests/test_filereader.py::TestReader::test_empty_numbers_tag
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_empty_numbers_tag is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_UTF8_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_UTF8_filename is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_pathlib_path_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_pathlib_path_filename is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_RTPlan
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_RTPlan is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_RTDose
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_RTDose is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_CT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_CT is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_CT_PixelData
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_CT_PixelData is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_force
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_force is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_RTStruct
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_RTStruct is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_dir
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_dir is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_MR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_MR is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_deflate
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_deflate is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_pixels_read
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_pixels_read is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_specific_tags
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_specific_tags is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_SQ
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_SQ is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_tag
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_tag is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_tag_with_unknown_length_tag_too_short
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_tag_with_unknown_length_tag_too_short is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_private_SQ
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_private_SQ is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_nested_private_SQ
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_nested_private_SQ is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_meta_group_length
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_meta_group_length is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_transfer_syntax_in_meta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_transfer_syntax_in_meta is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_little_endian_no_meta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_little_endian_no_meta is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_big_endian_no_meta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_big_endian_no_meta is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_planar_config
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_planar_config is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_explicit_vr
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_explicit_vr is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr_compressed
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr_compressed is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_long_specific_char_set
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_long_specific_char_set is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_preamble_file_meta_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_preamble_file_meta_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_preamble_command_group_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_preamble_command_group_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_group_length_wrong
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_group_length_wrong is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_preamble_command_meta_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_preamble_command_meta_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_preamble_meta_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_preamble_meta_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_preamble_commandset_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_preamble_commandset_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_meta_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_meta_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_commandset_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_commandset_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_file_meta_dataset_implicit_vr
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_file_meta_dataset_implicit_vr is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_no_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_no_dataset is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_empty_file
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_empty_file is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_empty_specific_character_set
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_empty_specific_character_set is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_dcmread_does_not_raise
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_dcmread_does_not_raise is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReader::test_lut_descriptor
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReader::test_lut_descriptor is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_AE
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_AE is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_SV_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_SV_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testCT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testCT is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testCT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testCT is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testMR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testMR is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testMR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testMR is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000 is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000 is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000 is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000 is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_empty_AT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_empty_AT is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_empty_LO
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_empty_LO is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DA
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DA is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DA
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DA is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_TM
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_TM is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_TM
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_TM is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DT is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DT
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DT is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_ascii_vr_with_padding
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_ascii_vr_with_padding is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_explicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_explicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UN_implicit_little
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UN_implicit_little is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_unknown_vr_raises
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_unknown_vr_raises is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_raises
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_raises is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_little_endian
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_little_endian is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_big_endian
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_big_endian is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestScratchWrite::testImpl_LE_deflen_write
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestScratchWrite::testImpl_LE_deflen_write is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_default
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_default is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_custom
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_custom is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_no_preamble
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_no_preamble is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_ds_unchanged
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_ds_unchanged is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_file_meta_unchanged
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_file_meta_unchanged is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_filemeta_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_filemeta_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_filemeta_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_filemeta_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta_dataset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta_dataset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_read_write_identical
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_read_write_identical is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_transfer_syntax_not_added
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_transfer_syntax_not_added is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_bad_elements
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_bad_elements is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_missing_elements
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_missing_elements is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_group_length_updated
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_group_length_updated is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_filelike_position
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_filelike_position is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_meta_unchanged
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_meta_unchanged is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWritePN::test_single_byte_multi_charset_groups
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/python.py:194: PytestRemovedIn8Warning: Passing None has been deprecated.
+  See https://docs.pytest.org/en/latest/how-to/capture-warnings.html#additional-use-cases-of-warnings-in-tests for alternatives in common use cases.
+    result = testfunction(**testargs)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_no_encoding
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_no_encoding is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_encode_mixed_charsets_text
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_encode_mixed_charsets_text is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text_multivalue
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text_multivalue is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding_enforce_standard
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding_enforce_standard is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteText::test_single_value_with_delimiters
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:911: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteText::test_single_value_with_delimiters is using nose-specific method: `teardown(self)`
+  To remove this warning, rename it to `teardown_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    next(it)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_correct_data
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_correct_data is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_correct_data
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_correct_data is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_incorrect_data
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_incorrect_data is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_incorrect_data
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_incorrect_data is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_to_gzip
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_to_gzip is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_too_big_data_in_explicit_encoding
+  /opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/fixtures.py:895: PytestRemovedIn8Warning: Support for nose tests is deprecated and will be removed in a future release.
+  pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_too_big_data_in_explicit_encoding is using nose-specific method: `setup(self)`
+  To remove this warning, rename it to `setup_method(self)`
+  See docs: https://docs.pytest.org/en/stable/deprecations.html#support-for-tests-written-for-nose
+    fixture_result = next(generator)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_numbers_tag
+PASSED pydicom/tests/test_filereader.py::TestReader::test_UTF8_filename
+PASSED pydicom/tests/test_filereader.py::TestReader::test_pathlib_path_filename
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTPlan
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTDose
+PASSED pydicom/tests/test_filereader.py::TestReader::test_CT
+PASSED pydicom/tests/test_filereader.py::TestReader::test_CT_PixelData
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_force
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTStruct
+PASSED pydicom/tests/test_filereader.py::TestReader::test_dir
+PASSED pydicom/tests/test_filereader.py::TestReader::test_MR
+PASSED pydicom/tests/test_filereader.py::TestReader::test_deflate
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_pixels_read
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_tag
+PASSED pydicom/tests/test_filereader.py::TestReader::test_tag_with_unknown_length_tag_too_short
+PASSED pydicom/tests/test_filereader.py::TestReader::test_private_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_nested_private_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_meta_group_length
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_transfer_syntax_in_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_little_endian_no_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_big_endian_no_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_planar_config
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_explicit_vr
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr_compressed
+PASSED pydicom/tests/test_filereader.py::TestReader::test_long_specific_char_set
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_preamble_file_meta_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_preamble_command_group_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_group_length_wrong
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_command_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_file_meta_dataset_implicit_vr
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_file
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_specific_character_set
+PASSED pydicom/tests/test_filereader.py::TestReader::test_dcmread_does_not_raise
+PASSED pydicom/tests/test_filereader.py::TestReader::test_lut_descriptor
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x410]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[@A-0x40 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[[A-0x5b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[`A-0x60 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[{A-0x7b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\xffA-0xff 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[A\x00-0x41 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Z\x00-0x5a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[a\x00-0x61 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[z\x00-0x7a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x411]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00Z-0x00 0x5a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00a-0x00 0x61]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00z-0x00 0x7a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AA-AA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AZ-AZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZA-ZA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZZ-ZZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Aa-Aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Az-Az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aA-aA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aZ-aZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aa-aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[az-az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Za-Za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Zz-Zz]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zA-zA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zZ-zZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[za-za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zz-zz]
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_AE
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_SV_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_implicit_little
+PASSED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_explicit_little
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred
+PASSED pydicom/tests/test_filereader.py::TestReadTruncatedFile::testReadFileWithMissingPixelData
+PASSED pydicom/tests/test_filereader.py::TestReadTruncatedFile::testReadFileWithMissingPixelDataArray
+PASSED pydicom/tests/test_filereader.py::TestFileLike::test_read_file_given_file_object
+PASSED pydicom/tests/test_filereader.py::TestFileLike::test_read_file_given_file_like_object
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_explicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_implicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_big_endian_explicit
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testCT
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testMR
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_empty_AT
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_empty_LO
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DA
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DA
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_TM
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_TM
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DT
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DT
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_ascii_vr_with_padding
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UN_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_unknown_vr_raises
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_representation_vm_one
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_representation_vm_three
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_data
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_waveform_bits_allocated
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_lut_descriptor
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_overlay
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_sequence
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_write_new_ambiguous
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_explicit_using_attribute
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_explicit_using_index
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_implicit_using_attribute
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_implicit_using_index
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_not_ambiguous
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_not_ambiguous_raw_data_element
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_correct_ambiguous_data_element
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_correct_ambiguous_raw_data_element
+PASSED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_raises
+PASSED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_little_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestScratchWrite::testImpl_LE_deflen_write
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_preamble_default
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_preamble_custom
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_no_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_none_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_bad_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_prefix
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_prefix_none
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_ds_changed
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raw_elements_preserved_implicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raw_elements_preserved_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_implicit_to_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_dataset_with_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_implicit_to_explicit_vr_using_destination
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_explicit_to_implicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_big_to_little_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_little_to_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_changed_character_set
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_private_tag_vr_from_implicit_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_rgb_from_implicit_to_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_not_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_raises
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_media_storage_sop_class_uid_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_no_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raise_no_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_add_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_standard
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_commandset_no_written
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_bad_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_missing_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_group_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_group_length_updated
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_version
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_implementation_version_name_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_implementation_class_uid_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_filelike_position
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_default
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_custom
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_no_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_ds_unchanged
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_file_meta_unchanged
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_filemeta_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_filemeta_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_read_write_identical
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_transfer_syntax_not_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_bad_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_missing_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_group_length_updated
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_filelike_position
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_meta_unchanged
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_empty_value
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_list
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_singleton
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_exception
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestWritePN::test_no_encoding
+PASSED pydicom/tests/test_filewriter.py::TestWritePN::test_single_byte_multi_charset_groups
+PASSED pydicom/tests/test_filewriter.py::TestWritePN::test_single_byte_multi_charset_values
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_no_encoding
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_encode_mixed_charsets_text
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text_multivalue
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding_enforce_standard
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_value_with_delimiters
+PASSED pydicom/tests/test_filewriter.py::TestWriteDT::test_format_dt
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_correct_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_correct_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_incorrect_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_incorrect_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_to_gzip
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_too_big_data_in_explicit_encoding
+SKIPPED [1] pydicom/tests/test_filereader.py:1022: No public elements with VR of SV
+================= 259 passed, 1 skipped, 199 warnings in 0.79s =================
++ SWEBENCH_TEST_EXIT_CODE=0
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 0'
++ git checkout 00c248441ffb8b7d46c6d855b723e696a8f5aada pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+>>>>> Test Exit Code: 0
+error: pathspec 'pydicom/tests/test_fileutil.py' did not match any file(s) known to git

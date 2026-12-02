@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "control": "gold",
+  "total_instances": 1,
+  "resolved_instances": 1,
+  "resolved_ids": [
+    "pyvista__pyvista-4329"
+  ],
+  "scope": "control",
+  "official_report": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T232011-ca79ffb5/logs/evaluation/20261130T232011-ca79ffb5/results.json"
+}

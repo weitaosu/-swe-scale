@@ -1,0 +1,47 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..fe4713eb
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,29 @@
++import os
++from sqlfluff.core.linter.linter import Linter
++
++# Define the content of the SQL file
++sql_content = """
++{% if True %}
++    {% set some_var %}1{% endset %}
++    SELECT {{some_var}}
++{% endif %}
++"""
++
++# Write the content to a temporary file
++with open('temp.sql', 'w') as f:
++    f.write(sql_content)
++
++# Initialize the linter
++linter = Linter()
++
++# Run the linting
++results = linter.lint_path('temp.sql')
++results = linter.lint_path('temp.sql').linted_dir
++
++# Print the results
++print("Linting Results:")
++for result in results.linted_files:
++    print(result)
++
++# Clean up
++os.remove('temp.sql')
+\ No newline at end of file
+diff --git a/temp.sql b/temp.sql
+new file mode 100644
+index 00000000..9e510cbf
+--- /dev/null
++++ b/temp.sql
+@@ -0,0 +1,5 @@
++
++{% if True %}
++    {% set some_var %}1{% endset %}
++    SELECT {{some_var}}
++{% endif %}

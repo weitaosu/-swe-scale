@@ -1,0 +1,39 @@
+diff --git a/astroid/arguments.py b/astroid/arguments.py
+index 8ac83dcb..acb3a278 100644
+--- a/astroid/arguments.py
++++ b/astroid/arguments.py
+@@ -49,7 +49,7 @@ class CallSite:
+         self.keyword_arguments = {
+             key: value
+             for key, value in self._unpacked_kwargs.items()
+-            if value is not Uninferable
++            if value is not _Uninferable
+         }
+ 
+     @classmethod
+diff --git a/astroid/util.py b/astroid/util.py
+index 39fba921..ddc7c69b 100644
+--- a/astroid/util.py
++++ b/astroid/util.py
+@@ -30,7 +30,7 @@ def lazy_import(module_name: str) -> lazy_object_proxy.Proxy:
+ 
+ 
+ @object.__new__
+-class Uninferable:
++class _Uninferable:
+     """Special inference object, which is returned when inference fails."""
+ 
+     def __repr__(self) -> str:
+@@ -47,6 +47,13 @@ class Uninferable:
+             return object.__getattribute__(self, name)
+         return self
+ 
++class UninferableType:
++    """Utility class for typing purposes, representing an uninferable type."""
++
++    @staticmethod
++    def get_uninferable():
++        return _Uninferable()
++
+     def __call__(self, *args, **kwargs):
+         return self

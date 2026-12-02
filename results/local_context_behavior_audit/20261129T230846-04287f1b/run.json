@@ -1,0 +1,25 @@
+{
+  "run_id": "20261129T230846-04287f1b",
+  "stage": "local_context_behavior_audit",
+  "started_at": "2026-11-29T23:08:46.565357+00:00",
+  "status": "passed",
+  "config": {
+    "server_run": "results/local_trained_adapter_server/20261129T225511-23c36e3a",
+    "scope": "Real final 1.5B adapter, one paired pvlib-807 diagnostic"
+  },
+  "config_sha256": "5450795cb7d9cdaf3d4fe0110731b9376fdb34d632af1975c82c18b291d1c1f1",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/agent/bin/python",
+  "argv": [
+    ".cache/tmp/audit_local_context_behavior.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 3875,
+  "parent_pid": 3874,
+  "condition_id": null,
+  "source_snapshot_sha256": "b93aa86cedc79cdf819fd36768d04954fef05efac723115cdd5b1d390ed64379",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T23:08:53.605968+00:00",
+  "elapsed_seconds": 5.972257738998451
+}

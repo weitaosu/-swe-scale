@@ -1,0 +1,12 @@
+{
+  "args": [
+    "docker",
+    "pull",
+    "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406:latest"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T223952-47834c4a/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T223952-47834c4a/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 23.44179714299753
+}

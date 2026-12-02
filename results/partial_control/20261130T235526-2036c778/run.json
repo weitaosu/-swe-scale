@@ -1,0 +1,28 @@
+{
+  "run_id": "20261130T235526-2036c778",
+  "stage": "partial_control",
+  "started_at": "2026-11-30T23:55:26.639446+00:00",
+  "status": "passed",
+  "config": {
+    "prepared": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pyvista__pyvista-4417/prepared.json",
+    "extra": null,
+    "episode": null
+  },
+  "config_sha256": "3c8a3e5a7d50a44d940172f650d960bc26eb8cd198404a91ebe7fdb987ecc1f0",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/partial_control.py",
+    "--prepared",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_v1_15b/development20/tasks/pyvista__pyvista-4417/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 260127,
+  "parent_pid": 260101,
+  "condition_id": null,
+  "source_snapshot_sha256": "625dbef038f1d75dd0a67cb6aa24845c7df320e7cb0df73ae3418d13bc122e32",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:55:50.580080+00:00",
+  "elapsed_seconds": 22.532431531002658
+}

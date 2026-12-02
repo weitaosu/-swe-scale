@@ -1,0 +1,12 @@
+{
+  "args": [
+    "docker",
+    "pull",
+    "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T221038-53297bc7/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/cloud_benchmark_prepare/20261130T221038-53297bc7/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 3.2155955319976783
+}

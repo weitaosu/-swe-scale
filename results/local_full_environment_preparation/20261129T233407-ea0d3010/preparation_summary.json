@@ -1,0 +1,10 @@
+{
+  "errors": {},
+  "prepared": {
+    "pvlib__pvlib-python-807": true,
+    "pydicom__pydicom-1048": true,
+    "sqlfluff__sqlfluff-2907": true,
+    "pylint-dev__astroid-1741": true,
+    "pvlib__pvlib-python-1048": true
+  }
+}

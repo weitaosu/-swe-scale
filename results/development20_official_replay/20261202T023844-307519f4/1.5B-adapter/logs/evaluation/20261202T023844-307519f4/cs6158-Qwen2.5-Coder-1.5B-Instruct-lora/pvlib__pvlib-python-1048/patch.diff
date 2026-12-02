@@ -1,0 +1,15 @@
+diff --git a/pvlib/ivtools/utility.py b/pvlib/ivtools/utility.py
+index 2896abc..0d2c1de 100644
+--- a/pvlib/ivtools/utility.py
++++ b/pvlib/ivtools/utility.py
+@@ -59,8 +59,8 @@ def _numdiff(x, f):
+     df2 = np.zeros(n)
+ 
+     # first two points are special
+-    df[:2] = float("Nan")
+-    df2[:2] = float("Nan")
++    df[:2] = 0.0
++    df2[:2] = 0.0
+ 
+     # Last two points are special
+     df[-2:] = float("Nan")

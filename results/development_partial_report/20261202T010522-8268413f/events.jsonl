@@ -1,0 +1,2 @@
+{"time": "2026-12-02T01:05:23.485188+00:00", "event": "run_started", "config": {"command": "report", "prepared": null, "baseline": null, "tool_guide_v2": true}}
+{"time": "2026-12-02T01:06:09.698018+00:00", "event": "run_finished", "status": "passed", "error": null}

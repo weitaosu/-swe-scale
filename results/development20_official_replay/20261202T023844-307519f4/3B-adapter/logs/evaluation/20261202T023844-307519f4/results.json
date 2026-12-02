@@ -1,0 +1,97 @@
+{
+    "total_instances": 20,
+    "submitted_instances": 20,
+    "completed_instances": 10,
+    "resolved_instances": 1,
+    "unresolved_instances": 9,
+    "infra_failure_instances": 0,
+    "ambiguous_failure_instances": 1,
+    "empty_patch_instances": 10,
+    "error_instances": 0,
+    "completed_ids": [
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-811",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-983",
+        "pyvista__pyvista-4406",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-2907",
+        "sqlfluff__sqlfluff-4151"
+    ],
+    "incomplete_ids": [],
+    "empty_patch_ids": [
+        "marshmallow-code__marshmallow-1229",
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1048",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pydicom__pydicom-1048",
+        "pylint-dev__astroid-1903",
+        "pyvista__pyvista-4329",
+        "pyvista__pyvista-4417",
+        "sqlfluff__sqlfluff-4997"
+    ],
+    "submitted_ids": [
+        "marshmallow-code__marshmallow-1229",
+        "marshmallow-code__marshmallow-1359",
+        "pvlib__pvlib-python-1048",
+        "pvlib__pvlib-python-1739",
+        "pvlib__pvlib-python-1782",
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-1048",
+        "pydicom__pydicom-811",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-1903",
+        "pylint-dev__astroid-983",
+        "pyvista__pyvista-4329",
+        "pyvista__pyvista-4406",
+        "pyvista__pyvista-4417",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-2907",
+        "sqlfluff__sqlfluff-4151",
+        "sqlfluff__sqlfluff-4997"
+    ],
+    "resolved_ids": [
+        "pydicom__pydicom-811"
+    ],
+    "unresolved_ids": [
+        "pvlib__pvlib-python-807",
+        "pydicom__pydicom-1033",
+        "pydicom__pydicom-938",
+        "pylint-dev__astroid-1741",
+        "pylint-dev__astroid-983",
+        "pyvista__pyvista-4406",
+        "sqlfluff__sqlfluff-2625",
+        "sqlfluff__sqlfluff-2907",
+        "sqlfluff__sqlfluff-4151"
+    ],
+    "infra_failure_ids": [],
+    "ambiguous_failure_ids": [
+        "pylint-dev__astroid-1741"
+    ],
+    "failure_reasons": {
+        "pylint-dev__astroid-1741": "no_tests_collected"
+    },
+    "error_ids": [],
+    "schema_version": 2,
+    "unstopped_instances": 0,
+    "unstopped_containers": [],
+    "unremoved_images": [
+        "cs6158/pvlib-python-807:numpy-1.26.4",
+        "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+        "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1229:latest",
+        "swebench/sweb.eval.x86_64.marshmallow-code_1776_marshmallow-1359:latest",
+        "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-1033:latest",
+        "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1741:latest",
+        "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-1903:latest",
+        "swebench/sweb.eval.x86_64.pylint-dev_1776_astroid-983:latest",
+        "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2625:latest",
+        "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+        "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4151:latest",
+        "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997:latest"
+    ]
+}

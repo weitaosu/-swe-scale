@@ -1,0 +1,28 @@
+{
+  "run_id": "20261129T225023-6cd4eaaf",
+  "stage": "docker-storage",
+  "started_at": "2026-11-29T22:50:23.829207+00:00",
+  "status": "passed",
+  "config": {
+    "command": "docker-storage",
+    "backing_file": "/mnt/c/Users/weita/AppData/Local/Packages/CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc/LocalState/ext4.vhdx"
+  },
+  "config_sha256": "2715d8080afac14a10bb1e45bc0252765db2d99a49e5051e55d7ee282d3ffd06",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "scripts/study.py",
+    "docker-storage",
+    "--backing-file",
+    "/mnt/c/Users/weita/AppData/Local/Packages/CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc/LocalState/ext4.vhdx"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 94858,
+  "parent_pid": 94857,
+  "condition_id": null,
+  "source_snapshot_sha256": "030c37dfab2f0e529ef18da7a29219058df2b1b52a79300ea6dd8397fb58428b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T22:50:25.747394+00:00",
+  "elapsed_seconds": 0.6708201350011223
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "sqlfluff__sqlfluff-4997",
+  "base_image": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997:latest",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_fe8mar3edoetvot5_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:dd9011176d9ddfab7a61da2e1b9920c1db1663fd120e3540e0350cab71b6341a",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit"
+}

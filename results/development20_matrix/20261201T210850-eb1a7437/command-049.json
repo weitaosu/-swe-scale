@@ -1,0 +1,20 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_3b",
+    "--adapter",
+    "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1",
+    "--instance-id",
+    "pyvista__pyvista-4417"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T210850-eb1a7437/command-049.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T210850-eb1a7437/command-049.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 288.5192353429993
+}

@@ -1,0 +1,17 @@
+{
+  "args": [
+    "docker",
+    "buildx",
+    "build",
+    "--progress=plain",
+    "--load",
+    "--tag",
+    "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907:latest",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/vendor/swe-bench-tasks/tasks/sqlfluff__sqlfluff-2907"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_full_environment_preparation/20261129T231510-7065cb25/command-004.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/local_full_environment_preparation/20261129T231510-7065cb25/command-004.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 127.09523184700083
+}

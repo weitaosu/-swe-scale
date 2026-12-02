@@ -1,0 +1,36 @@
+{
+  "run_id": "20261130T231504-bcd56b01",
+  "stage": "grade",
+  "started_at": "2026-11-30T23:15:04.496717+00:00",
+  "status": "passed",
+  "config": {
+    "command": "grade",
+    "predictions": null,
+    "control": "blank",
+    "python": ".envs/eval/bin/python",
+    "instance_id": "pyvista__pyvista-4406",
+    "smoke": false
+  },
+  "config_sha256": "c877ed8a3ea19efd076249c248cc84b5b091b0f960b26f1ef8bde8f14cd06e55",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/study.py",
+    "grade",
+    "--control",
+    "blank",
+    "--instance-id",
+    "pyvista__pyvista-4406",
+    "--python",
+    ".envs/eval/bin/python"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 207380,
+  "parent_pid": 205757,
+  "condition_id": null,
+  "source_snapshot_sha256": "6b66afac79e45df5f775d324998388739d6377d697f9b1224b0114f1c9fb3ad8",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:15:29.350765+00:00",
+  "elapsed_seconds": 23.809454116999405
+}

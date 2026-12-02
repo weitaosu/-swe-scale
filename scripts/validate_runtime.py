@@ -15,6 +15,9 @@ if '--child' not in sys.argv:
     raise SystemExit(0)
 with Run('runtime_replay',{'mode':'scripted tool mechanics; no model or benchmark score','task':'pvlib__pvlib-python-807'}) as run:
     configure_runtime(run.path);require_storage();guard=StorageGuard();guard.check(15*10**9)
+    from owned_runtime_entry import restrict_cleanup
+    from openhands.runtime.impl.eventstream import eventstream_runtime
+    restrict_cleanup(eventstream_runtime,run.id)
     from openhands.core.config import AppConfig,SandboxConfig
     from openhands.events import EventStream
     from openhands.storage.memory import InMemoryFileStore
@@ -23,7 +26,7 @@ with Run('runtime_replay',{'mode':'scripted tool mechanics; no model or benchmar
     from openhands.events.action import CmdRunAction,IPythonRunCellAction
     image=read_json('manifests/image_overrides.json')['overrides']['pvlib__pvlib-python-807']['image']
     cfg=AppConfig(run_as_openhands=False,workspace_base=None,workspace_mount_path=None,file_store='memory',file_store_path=str(run.path/'events'),cache_dir=str(root/'.cache/openhands'),sandbox=SandboxConfig(base_container_image=image,use_host_network=False,keep_runtime_alive=False,timeout=60,platform='linux/amd64'))
-    runtime=EventStreamRuntime(cfg,EventStream(run.id,InMemoryFileStore()),sid='cs6158-'+run.id,plugins=CodeActAgent.sandbox_plugins)
+    runtime=EventStreamRuntime(cfg,EventStream(run.id,InMemoryFileStore()),sid='cs6158-'+run.id+'-replay',plugins=CodeActAgent.sandbox_plugins)
     try:
         asyncio.run(runtime.connect())
         runtime.container.reload();details=runtime.container.attrs

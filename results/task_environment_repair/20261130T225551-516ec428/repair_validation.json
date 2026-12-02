@@ -1,0 +1,38 @@
+{
+  "base_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest",
+  "base_image_id": "sha256:23a46688c67c7d17b3d7a92baa45ff07e17e38faa9514a53f0d02133ee37ca6a",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811@sha256:10e97bac77aaacc9a24cd094d9cd59315396e207f11b6a599152ef878c2ca37d"
+  ],
+  "parent_image": "swebench/sweb.eval.x86_64.pydicom_1776_pydicom-811:latest",
+  "parent_image_id": "sha256:23a46688c67c7d17b3d7a92baa45ff07e17e38faa9514a53f0d02133ee37ca6a",
+  "image": "cs6158/pydicom__pydicom-811-utf8",
+  "image_id": "sha256:54ab7416d9b52b2f348ac15b735b42a6f40d7b2437a35d5852dc766f8df1a684",
+  "dependency_pins": {},
+  "versions_before": {
+    "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+    "filesystem_encoding": "ascii",
+    "packages": {
+      "pytest": "7.0.1",
+      "numpy": "1.19.2"
+    }
+  },
+  "versions_after": {
+    "python": "3.6.13 |Anaconda, Inc.| (default, Jun  4 2021, 14:25:59) \n[GCC 7.5.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "7.0.1",
+      "numpy": "1.19.2"
+    }
+  },
+  "reason": "Historical task dependency compatibility; testbed pins: ",
+  "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+  "status": "gold_and_blank_controls_passed",
+  "failed_control": "results/benchmark_gold_control/20261130T221741-228340f1",
+  "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T225551-516ec428",
+  "controls": {
+    "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225559-0fb2a466/grade_validation.json",
+    "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225653-426a62bd/grade_validation.json",
+    "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+  }
+}

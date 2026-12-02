@@ -1,0 +1,9 @@
+{
+  "images": [
+    "cs6158/pydicom__pydicom-811-utf8"
+  ],
+  "all_cached": true,
+  "reserve_bytes": 2000000000,
+  "returncode": 0,
+  "stderr": ""
+}

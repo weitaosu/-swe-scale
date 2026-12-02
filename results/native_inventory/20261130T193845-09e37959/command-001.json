@@ -1,0 +1,13 @@
+{
+  "args": [
+    "node.exe",
+    "C:/Users/weita/Desktop/SE in AI/proj/results/native_inventory/20261130T193845-09e37959/indexer.js",
+    "C:/Users/weita/Desktop/SE in AI/proj",
+    "C:/Users/weita/Desktop/SE in AI/proj/results/native_inventory/20261130T193845-09e37959"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/native_inventory/20261130T193845-09e37959/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/native_inventory/20261130T193845-09e37959/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 4.036704726999233
+}

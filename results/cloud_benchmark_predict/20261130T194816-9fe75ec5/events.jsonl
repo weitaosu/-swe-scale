@@ -1,0 +1,2 @@
+{"time": "2026-11-30T19:48:17.122335+00:00", "event": "run_started", "config": {"command": "predict", "suite": "development", "state": "results/benchmark_local_3b_checkout_prompt_v1", "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1", "instance_id": null, "max_tasks": 5, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-11-30T20:27:52.400338+00:00", "event": "run_finished", "status": "passed", "error": null}

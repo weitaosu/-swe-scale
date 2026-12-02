@@ -1,0 +1,38 @@
+{
+  "instance_id": "pydicom__pydicom-938",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pydicom__pydicom-938",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-7B-Instruct-lora",
+    "model_patch": "diff --git a/reproduce_error.py b/reproduce_error.py\nnew file mode 100644\nindex 000000000..8489766ca\n--- /dev/null\n+++ b/reproduce_error.py\n@@ -0,0 +1,18 @@\n+import pydicom\n+\n+try:\n+    from pydicom.dataelem import DataElement\n+\n+# Simulate a recursive issue\n+def recursive_test():\n+    tag = pydicom.tag.Tag(0x0000, 0x0000)\n+    value = b'\\x00' * 1000  # Large buffer to simulate large data\n+    element = DataElement(tag, 'OB', value)\n+    return element.value\n+\n+try:\n+    result = recursive_test()\n+except RecursionError as e:\n+    print(f\"Recursion Error: {e}\")\n+except Exception as e:\n+    print(f\"Error occurred: {e}\")\n\\ No newline at end of file\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261202T005041-fe4103bb/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261202T005041-fe4103bb",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pydicom__pydicom-938",
+    "base_image": "cs6158/pydicom__pydicom-938-pytest-7.4.4-utf8-python-3.8",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_zq9r4zsmc10scbff_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:feb0b235135e4ff325a9583f1aa7bb777de1b7f81aa4c880dd35483497ca11e6",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:188f378aa0d1b897b7f79966fd14e44a7aa939a3dabbc72fde4ec3b5a8ec6038",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T232849-1398db79",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T232927-a4480594",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T232948-5984f177",
+    "reused_preparation": {
+      "source": "results/partial_v1_15b/development20/tasks/pydicom__pydicom-938/prepared.json",
+      "source_sha256": "e1adb917e65c1d3f2c7613a7ed6f4951efbf664a84fd00ad305438d2561836f9",
+      "review_run": "results/benchmark_preparation_reuse/20261201T233534-8c66c214",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261202T005357-6c222ffe"
+}

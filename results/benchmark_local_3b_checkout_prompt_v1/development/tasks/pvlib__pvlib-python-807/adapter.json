@@ -1,0 +1,38 @@
+{
+  "instance_id": "pvlib__pvlib-python-807",
+  "condition": "adapter",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pvlib__pvlib-python-807",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-3B-Instruct-lora",
+    "model_patch": "diff --git a/pvlib/scaling.py b/pvlib/scaling.py\nnew file mode 100644\nindex 0000000..60999d5\n--- /dev/null\n+++ b/pvlib/scaling.py\n@@ -0,0 +1,31 @@\n+# Import necessary libraries\n+import numpy as np\n+from scipy.signal import wavelet\n+\n+def wvm(irradiance, wavelet_type='db4', level=5):\n+    \"\"\"\n+    Apply the Wavelet Variability Model (WVM) to smooth the irradiance.\n+\n+    Parameters:\n+    irradiance (np.array): Irradiance data to be smoothed.\n+    wavelet_type (str): Type of wavelet to use. Default is 'db4'.\n+    level (int): Number of decomposition levels. Default is 5.\n+\n+    Returns:\n+    np.array: Smoothed irradiance.\n+    \"\"\"\n+    # Ensure input is a numpy array\n+    irradiance = np.array(irradiance)\n+    \n+    # Perform wavelet decomposition\n+    coeffs = wavelet.wavedec(irradiance, wavelet_type, level=level)\n+    \n+    # Apply WVM by setting coefficients to zero\n+    # Here we apply a simple thresholding approach\n+    for i in range(1, len(coeffs)):\n+        coeffs[i] = np.zeros_like(coeffs[i])\n+    \n+    # Reconstruct the signal\n+    smoothed_irradiance = wavelet.waverec(coeffs, wavelet_type)\n+    \n+    return smoothed_irradiance\n"
+  },
+  "predictions_file": "results/benchmark_agent/20261130T195235-575d8403/predictions.jsonl",
+  "agent_error": "Agent got stuck in a loop",
+  "agent_run": "results/benchmark_agent/20261130T195235-575d8403",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pvlib__pvlib-python-807",
+    "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183604-55bdecdf",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183645-e8606ca1",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183714-39b6d455",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-807/prepared.json",
+      "source_sha256": "b85fe9d08a87081159f8b2d0a840ace4cb31286b55d9625bbb87ea2d7abde1af",
+      "review_run": "results/benchmark_preparation_reuse/20261130T194455-c6be422c",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T202820-b1c06032"
+}

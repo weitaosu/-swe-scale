@@ -1,0 +1,30 @@
+{
+  "run_id": "20261201T205250-0f3d898f",
+  "stage": "local_7b_adapter_restore",
+  "started_at": "2026-12-01T20:52:50.137375+00:00",
+  "status": "failed",
+  "config": {
+    "commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125",
+    "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "source": "artifacts/nersc/nersc-20261129T014403Z"
+  },
+  "config_sha256": "0dfbff731c07951647335682f4429d34497c2f6ea0035e86a7c9bde95d7d7000",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "-c"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 71959,
+  "parent_pid": 71954,
+  "condition_id": null,
+  "source_snapshot_sha256": "cb2d2b9c558060a9c4a04b04d6f4dc2523950c13171603936a7c1c3137d27fb0",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T20:54:53.955120+00:00",
+  "elapsed_seconds": 127.57503721500052,
+  "error": {
+    "type": "IncompleteRead",
+    "message": "IncompleteRead(0 bytes read, 4194304 more expected)"
+  }
+}

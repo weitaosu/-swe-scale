@@ -1,0 +1,2 @@
+{"time": "2026-12-01T20:38:31.042083+00:00", "event": "run_started", "config": {"command": "grade", "suite": "development20", "state": "results/partial_eval_tool_guide_v2_15b", "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419", "instance_id": "pyvista__pyvista-4417", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T20:39:13.717349+00:00", "event": "run_finished", "status": "passed", "error": null}

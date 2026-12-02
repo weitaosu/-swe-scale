@@ -1,0 +1,21 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/swebench_entry.py",
+    "--dataset_name",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/grading_dataset.json",
+    "--predictions_path",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/blank_predictions.jsonl",
+    "--max_workers",
+    "1",
+    "--run_id",
+    "20261130T230824-3dc9965b",
+    "--instance_ids",
+    "pyvista__pyvista-4417"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 26.677319106998766
+}

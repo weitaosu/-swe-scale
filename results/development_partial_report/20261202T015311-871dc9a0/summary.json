@@ -1,0 +1,1614 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "inference_protocol": "tool-guide-v2",
+  "reproduction_metric_sha256": "3a1dcb0e0b0c708bea4f8c2a1c05f4edae3e727a7112f35d433945fa6826532e",
+  "reporter_sha256": "0847dc7c070529b193f2b3bb628c13524f63890829719c698c53f302ca03af9b",
+  "cohorts": {
+    "all20": {
+      "expected_per_condition": 20,
+      "groups": {
+        "1.5B base": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 813.7
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 81.72960718035011
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 5.75
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0.1
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 6,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 11,
+          "episodes_with_package_edit": 5,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 2171.9
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 184.01831690635007
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 20.95
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0.9
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 6,
+              "mean": 9
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 2378.25
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 143.5946438171499
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 2.15
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0.1
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 1,
+          "nonempty": 10,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 14,
+          "episodes_with_package_edit": 5,
+          "collection_errors": 1,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 2514.7
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 226.37240463419985
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 17.5
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0.05
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 1.35
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 9,
+              "mean": 5.777777777777778
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 0.9960664335664335
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 5
+        },
+        "7B base": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 1469.55
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 105.63329501225053
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 8.3
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 1.95
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "7B adapter": {
+          "graded": 20,
+          "missing_ids": [],
+          "official_resolved": 1,
+          "nonempty": 13,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 14,
+          "episodes_with_package_edit": 11,
+          "collection_errors": 5,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 20,
+              "mean": 2619.9
+            },
+            "episode_seconds": {
+              "episodes": 20,
+              "mean": 210.8866657409002
+            },
+            "decoded_tool_actions": {
+              "episodes": 20,
+              "mean": 19.1
+            },
+            "malformed_tool_observations": {
+              "episodes": 20,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 20,
+              "mean": 2.5
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 14,
+              "mean": 5.642857142857143
+            },
+            "regression_retention": {
+              "episodes": 16,
+              "mean": 0.8707424702490492
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 5
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 5,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              15
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0.05,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.15
+            ]
+          }
+        },
+        "7B adapter minus 7B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 5,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              15
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0.05,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.15
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 5,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              15
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0.05,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.15
+            ]
+          }
+        },
+        "7B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 5,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              15
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0.05,
+            "wins": 1,
+            "ties": 19,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.15
+            ]
+          }
+        },
+        "7B base minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 20,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 3B adapter": {
+          "functional_grade": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 1,
+            "ties": 18,
+            "losses": 1,
+            "paired_task_bootstrap_95": [
+              -15,
+              15
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 20,
+            "expected_tasks": 20,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 1,
+            "ties": 18,
+            "losses": 1,
+            "paired_task_bootstrap_95": [
+              -0.15,
+              0.15
+            ]
+          }
+        }
+      }
+    },
+    "anchors5": {
+      "expected_per_condition": 5,
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 676.4
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 79.00908584259996
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 4.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 3,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 2762.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 217.3997713405999
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 23.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 3
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 9.666666666666666
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 4921.6
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 246.51015773380058
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 2.4
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0.4
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 3,
+          "episodes_with_package_edit": 2,
+          "collection_errors": 1,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 2726.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 246.77654532920025
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 21
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 2.8
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 5
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "7B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 1215.4
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 98.01916747680079
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 8.8
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0.8
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "7B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 4,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 4,
+          "collection_errors": 3,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 3003.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 231.87378745960012
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 21.8
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 3.6
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 4,
+              "mean": 3.25
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 7B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B base minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 3B adapter": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "new15": {
+      "expected_per_condition": 15,
+      "groups": {
+        "1.5B base": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 859.4666666666667
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 82.63644762626683
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 6.266666666666667
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0.13333333333333333
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 7,
+          "episodes_with_package_edit": 2,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 1974.9333333333334
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 172.8911654282668
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 20.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0.2
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 8.333333333333334
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 1530.4666666666667
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 109.28947251159964
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 2.066666666666667
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B adapter": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 1,
+          "nonempty": 7,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 11,
+          "episodes_with_package_edit": 3,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 2444
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 219.57102440253306
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 16.333333333333332
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0.06666666666666667
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0.8666666666666667
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 6,
+              "mean": 6.166666666666667
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 0.9958041958041958
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 6.666666666666667
+        },
+        "7B base": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 1554.2666666666667
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 108.17133752406711
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 8.133333333333333
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 2.3333333333333335
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "7B adapter": {
+          "graded": 15,
+          "missing_ids": [],
+          "official_resolved": 1,
+          "nonempty": 9,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 10,
+          "episodes_with_package_edit": 7,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 2491.9333333333334
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 203.89095850133356
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 18.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 2.1333333333333333
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 10,
+              "mean": 6.6
+            },
+            "regression_retention": {
+              "episodes": 15,
+              "mean": 0.8621253015989858
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 6.666666666666667
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 6.666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              20
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0.06666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.2
+            ]
+          }
+        },
+        "7B adapter minus 7B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 6.666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              20
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0.06666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.2
+            ]
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 6.666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              20
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0.06666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.2
+            ]
+          }
+        },
+        "7B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 6.666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              20
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0.06666666666666667,
+            "wins": 1,
+            "ties": 14,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0.2
+            ]
+          }
+        },
+        "7B base minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "7B adapter minus 3B adapter": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 1,
+            "ties": 13,
+            "losses": 1,
+            "paired_task_bootstrap_95": [
+              -20,
+              20
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 15,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 1,
+            "ties": 13,
+            "losses": 1,
+            "paired_task_bootstrap_95": [
+              -0.2,
+              0.2
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,884 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "inference_protocol": "tool-guide-v2",
+  "reproduction_metric_sha256": "3a1dcb0e0b0c708bea4f8c2a1c05f4edae3e727a7112f35d433945fa6826532e",
+  "reporter_sha256": "e87d726e0aefd344e7607a9b33495dab013c95ce54482812c920552d7a01aa4d",
+  "cohorts": {
+    "all20": {
+      "expected_per_condition": 20,
+      "groups": {
+        "1.5B base": {
+          "graded": 15,
+          "missing_ids": [
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 684
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 77.83338045593338
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 5.533333333333333
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 11,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 15,
+          "missing_ids": [
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 5,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 8,
+          "episodes_with_package_edit": 5,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 15,
+              "mean": 2045.5333333333333
+            },
+            "episode_seconds": {
+              "episodes": 15,
+              "mean": 177.2929453149334
+            },
+            "decoded_tool_actions": {
+              "episodes": 15,
+              "mean": 21.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 15,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 15,
+              "mean": 1.1333333333333333
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 5,
+              "mean": 8
+            },
+            "regression_retention": {
+              "episodes": 11,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 0,
+          "missing_ids": [
+            "pvlib__pvlib-python-807",
+            "pydicom__pydicom-1048",
+            "sqlfluff__sqlfluff-2907",
+            "pylint-dev__astroid-1741",
+            "pvlib__pvlib-python-1048",
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        },
+        "3B adapter": {
+          "graded": 0,
+          "missing_ids": [
+            "pvlib__pvlib-python-807",
+            "pydicom__pydicom-1048",
+            "sqlfluff__sqlfluff-2907",
+            "pylint-dev__astroid-1741",
+            "pvlib__pvlib-python-1048",
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 15,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 15,
+            "expected_tasks": 20,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 15,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 20,
+            "complete": false
+          }
+        }
+      }
+    },
+    "anchors5": {
+      "expected_per_condition": 5,
+      "groups": {
+        "1.5B base": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 676.4
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 79.00908584259996
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 4.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 5,
+          "missing_ids": [],
+          "official_resolved": 0,
+          "nonempty": 3,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 3,
+          "collection_errors": 2,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 5,
+              "mean": 2762.8
+            },
+            "episode_seconds": {
+              "episodes": 5,
+              "mean": 217.3997713405999
+            },
+            "decoded_tool_actions": {
+              "episodes": 5,
+              "mean": 23.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 5,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 5,
+              "mean": 3
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 3,
+              "mean": 9.666666666666666
+            },
+            "regression_retention": {
+              "episodes": 1,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 0,
+          "missing_ids": [
+            "pvlib__pvlib-python-807",
+            "pydicom__pydicom-1048",
+            "sqlfluff__sqlfluff-2907",
+            "pylint-dev__astroid-1741",
+            "pvlib__pvlib-python-1048"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        },
+        "3B adapter": {
+          "graded": 0,
+          "missing_ids": [
+            "pvlib__pvlib-python-807",
+            "pydicom__pydicom-1048",
+            "sqlfluff__sqlfluff-2907",
+            "pylint-dev__astroid-1741",
+            "pvlib__pvlib-python-1048"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 5,
+            "expected_tasks": 5,
+            "complete": true,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 5,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 5,
+            "complete": false
+          }
+        }
+      }
+    },
+    "new15": {
+      "expected_per_condition": 15,
+      "groups": {
+        "1.5B base": {
+          "graded": 10,
+          "missing_ids": [
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 10,
+              "mean": 687.8
+            },
+            "episode_seconds": {
+              "episodes": 10,
+              "mean": 77.24552776260009
+            },
+            "decoded_tool_actions": {
+              "episodes": 10,
+              "mean": 6.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 10,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 10,
+              "mean": 0
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 10,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "1.5B adapter": {
+          "graded": 10,
+          "missing_ids": [
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 2,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 4,
+          "episodes_with_package_edit": 2,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 10,
+              "mean": 1686.9
+            },
+            "episode_seconds": {
+              "episodes": 10,
+              "mean": 157.23953230210014
+            },
+            "decoded_tool_actions": {
+              "episodes": 10,
+              "mean": 20.2
+            },
+            "malformed_tool_observations": {
+              "episodes": 10,
+              "mean": 0
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 10,
+              "mean": 0.2
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 2,
+              "mean": 5.5
+            },
+            "regression_retention": {
+              "episodes": 10,
+              "mean": 1.0
+            },
+            "supplemental_grade": {
+              "episodes": 1,
+              "mean": 0
+            }
+          },
+          "mean_observed_functional_grade": 0
+        },
+        "3B base": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        },
+        "3B adapter": {
+          "graded": 0,
+          "missing_ids": [
+            "marshmallow-code__marshmallow-1359",
+            "marshmallow-code__marshmallow-1229",
+            "pvlib__pvlib-python-1782",
+            "pvlib__pvlib-python-1739",
+            "pydicom__pydicom-811",
+            "pydicom__pydicom-1033",
+            "pydicom__pydicom-938",
+            "pylint-dev__astroid-1903",
+            "pylint-dev__astroid-983",
+            "pyvista__pyvista-4417",
+            "pyvista__pyvista-4406",
+            "pyvista__pyvista-4329",
+            "sqlfluff__sqlfluff-4151",
+            "sqlfluff__sqlfluff-2625",
+            "sqlfluff__sqlfluff-4997"
+          ],
+          "official_resolved": 0,
+          "nonempty": 0,
+          "episodes_with_test_runner_command": 0,
+          "episodes_with_reproduction_command": 0,
+          "episodes_with_package_edit": 0,
+          "collection_errors": 0,
+          "verified_budget_stops": 0,
+          "diagnostic_means": {
+            "generated_tokens": {
+              "episodes": 0,
+              "mean": null
+            },
+            "episode_seconds": {
+              "episodes": 0,
+              "mean": null
+            },
+            "decoded_tool_actions": {
+              "episodes": 0,
+              "mean": null
+            },
+            "malformed_tool_observations": {
+              "episodes": 0,
+              "mean": null
+            },
+            "confirmed_repository_editor_writes": {
+              "episodes": 0,
+              "mean": null
+            },
+            "first_confirmed_editor_write_turn": {
+              "episodes": 0,
+              "mean": null
+            },
+            "regression_retention": {
+              "episodes": 0,
+              "mean": null
+            },
+            "supplemental_grade": {
+              "episodes": 0,
+              "mean": null
+            }
+          },
+          "mean_observed_functional_grade": null
+        }
+      },
+      "paired": {
+        "1.5B adapter minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 10,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 10,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          },
+          "official_resolved": {
+            "paired_tasks": 10,
+            "expected_tasks": 15,
+            "complete": false,
+            "mean_delta": 0,
+            "wins": 0,
+            "ties": 10,
+            "losses": 0,
+            "paired_task_bootstrap_95": [
+              0,
+              0
+            ]
+          }
+        },
+        "3B adapter minus 3B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B base minus 1.5B base": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        },
+        "3B adapter minus 1.5B adapter": {
+          "functional_grade": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          },
+          "official_resolved": {
+            "paired_tasks": 0,
+            "expected_tasks": 15,
+            "complete": false
+          }
+        }
+      }
+    }
+  }
+}

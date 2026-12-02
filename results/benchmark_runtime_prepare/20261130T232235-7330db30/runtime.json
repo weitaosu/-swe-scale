@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "instance_id": "pyvista__pyvista-4329",
+  "base_image": "cs6158/pyvista__pyvista-4329-vtk-9.2.6",
+  "runtime_image": "cs6158/runtime:oh_v0.13.1_rt6epm0jpli62wws_y766p9z6jyxsud5c",
+  "runtime_image_id": "sha256:0eefcbc6df62552413c9e1efe6bc5ba31075824c3b2fa71559f3914ee8e2f67a",
+  "tool_execution": "view/edit/test/patch passed",
+  "workspace_directory_view": "starting-symlink listing passed",
+  "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit"
+}

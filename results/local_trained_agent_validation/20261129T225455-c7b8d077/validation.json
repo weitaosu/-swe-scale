@@ -1,0 +1,25 @@
+{
+  "integration_passed": true,
+  "scope": "One paired first-frozen-task diagnostic",
+  "episodes": {
+    "base": {
+      "status": "graded",
+      "resolved": false,
+      "agent_error": "Agent got stuck in a loop",
+      "agent_run": "results/benchmark_agent/20261129T230009-f2c88db9",
+      "patch_characters": 0
+    },
+    "adapter": {
+      "status": "graded",
+      "resolved": false,
+      "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "agent_run": "results/benchmark_agent/20261129T230137-b099ad74",
+      "patch_characters": 0
+    }
+  },
+  "server_run": "results/local_trained_adapter_server/20261129T225511-23c36e3a",
+  "server_completions": 37,
+  "windowed_requests": 28,
+  "peak_model_allocated_bytes": 3020992512,
+  "limitation": "A working integration does not imply task resolution; only one of five frozen tasks was sampled"
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "file_count": 101360,
+  "logical_file_bytes": 38878763553,
+  "scan_seconds": 3.037,
+  "scope": "Native file inventory after GPU job; excludes own run and Git databases"
+}

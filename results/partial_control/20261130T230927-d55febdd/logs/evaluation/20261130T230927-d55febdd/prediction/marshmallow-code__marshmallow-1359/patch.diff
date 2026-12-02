@@ -1,0 +1,26 @@
+diff --git a/src/marshmallow/fields.py b/src/marshmallow/fields.py
+index 0b18e7dd..b18d689f 100644
+--- a/src/marshmallow/fields.py
++++ b/src/marshmallow/fields.py
+@@ -1111,12 +1111,15 @@ class DateTime(Field):
+         self.format = format
+ 
+     def _bind_to_schema(self, field_name, schema):
+-        super()._bind_to_schema(field_name, schema)
+-        self.format = (
+-            self.format
+-            or getattr(schema.opts, self.SCHEMA_OPTS_VAR_NAME)
+-            or self.DEFAULT_FORMAT
+-        )
++        if isinstance(schema, SchemaABC):
++            super()._bind_to_schema(field_name, schema)
++            self.format = (
++                self.format
++                or getattr(schema.opts, self.SCHEMA_OPTS_VAR_NAME)
++                or self.DEFAULT_FORMAT
++            )
++        else:
++            self.format = self.DEFAULT_FORMAT
+ 
+     def _serialize(self, value, attr, obj, **kwargs):
+         if value is None:

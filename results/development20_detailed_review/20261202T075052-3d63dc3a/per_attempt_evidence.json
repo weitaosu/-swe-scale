@@ -1,0 +1,5550 @@
+[
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 12
+    },
+    "tokens": 2201,
+    "model_calls": 5,
+    "seconds": 121.79262737099998,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T194038-b9cdd7cf",
+    "original_grader": "results/benchmark_grade/20261201T194746-c8473f41",
+    "replay_evidence": "results/partial_control/20261130T220446-be738e21/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/scaling.py"
+    ],
+    "reference_overlap": [
+      "pvlib/scaling.py"
+    ],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      25,
+      35,
+      45,
+      55
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "command": "python /workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "action_id": 11,
+        "observation_id": 12,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "command": "python /workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "action_id": 17,
+        "observation_id": 18,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "command": "python /workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "action_id": 23,
+        "observation_id": 24,
+        "exit_code": 1
+      }
+    ],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "command": "python /workspace/pvlib__pvlib-python__0.6/reproduce_error.py",
+        "action_id": 59,
+        "observation_id": 60,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [
+      "python /workspace/pvlib__pvlib-python__0.6/reproduce_error.py"
+    ],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> FAILED": 12
+    },
+    "tokens": 4815,
+    "model_calls": 30,
+    "seconds": 318.68927583999994,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T194236-a42993c8",
+    "original_grader": "results/benchmark_grade/20261201T194809-fd71fd4a",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 228,
+    "model_calls": 5,
+    "seconds": 59.231467817000066,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T194854-611a1da9",
+    "original_grader": "results/benchmark_grade/20261201T195110-8465a745",
+    "replay_evidence": "results/partial_control/20261130T220447-e222f0db/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": false,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 490,
+    "model_calls": 9,
+    "seconds": 77.06358759899967,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T194951-63928873",
+    "original_grader": "results/benchmark_grade/20261201T195131-b8ac5d95",
+    "replay_evidence": "results/partial_control/20261130T220447-e222f0db/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": false,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 544,
+    "model_calls": 5,
+    "seconds": 72.67422581099981,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T195200-e8c37679",
+    "original_grader": "results/benchmark_grade/20261201T195623-c7eb7e28",
+    "replay_evidence": "results/partial_control/20261130T220517-008c140e/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/core/templaters/jinja.py": 27
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2378,
+    "model_calls": 20,
+    "seconds": 195.868496177,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T195311-6b765a72",
+    "original_grader": "results/benchmark_grade/20261201T195643-c1ff5ba6",
+    "replay_evidence": "results/partial_control/20261130T220517-008c140e/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 265,
+    "model_calls": 6,
+    "seconds": 61.50088455000014,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T195712-b0e2d4f2",
+    "original_grader": "results/benchmark_grade/20261201T200146-19080bce",
+    "replay_evidence": "results/partial_control/20261130T220516-388fc89c/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/inference.py",
+      "astroid/inference_private.py"
+    ],
+    "reference_overlap": [
+      "astroid/inference.py"
+    ],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/inference.py": 5
+    },
+    "source_edit_ids": [
+      29,
+      31
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 35,
+        "observation_id": 36,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 39,
+        "observation_id": 40,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 43,
+        "observation_id": 44,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 47,
+        "observation_id": 48,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 51,
+        "observation_id": 52,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 55,
+        "observation_id": 56,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 2561,
+    "model_calls": 28,
+    "seconds": 217.6356768380001,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T195813-9dd3c1a5",
+    "original_grader": "results/benchmark_grade/20261201T200206-93087dc6",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 144,
+    "model_calls": 4,
+    "seconds": 79.84622366399981,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T193105-ae1582ea",
+    "original_grader": "results/benchmark_grade/20261201T193656-c1efaf54",
+    "replay_evidence": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/ivtools/utility.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      23,
+      39
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_warning.py",
+        "command": "python3 /workspace/reproduce_warning.py",
+        "action_id": 9,
+        "observation_id": 10,
+        "exit_code": 1
+      }
+    ],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_warning.py",
+        "command": "python /workspace/reproduce_warning.py",
+        "action_id": 41,
+        "observation_id": 42,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 3570,
+    "model_calls": 29,
+    "seconds": 277.74182024899983,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T193223-cb43373c",
+    "original_grader": "results/benchmark_grade/20261201T193718-4d5c22a5",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1048/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 76
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2249,
+    "model_calls": 6,
+    "seconds": 137.13059335899993,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T191740-c824720b",
+    "original_grader": "results/benchmark_grade/20261201T192310-171dd2c1",
+    "replay_evidence": "results/partial_control/20261130T221330-958e3d85/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 76
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2157,
+    "model_calls": 30,
+    "seconds": 195.55667750299995,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T191954-11133681",
+    "original_grader": "results/benchmark_grade/20261201T192343-e4f41108",
+    "replay_evidence": "results/partial_control/20261130T221330-958e3d85/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 219,
+    "model_calls": 4,
+    "seconds": 72.58740466500012,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T192428-6e137f90",
+    "original_grader": "results/benchmark_grade/20261201T192821-15953423",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/marshmallow/fields.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 1774,
+    "model_calls": 30,
+    "seconds": 163.09704696300014,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T192540-4d891b63",
+    "original_grader": "results/benchmark_grade/20261201T192841-8858c2da",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pvlib/singlediode.py": 7
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "PASSED": 32
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2260,
+    "model_calls": 6,
+    "seconds": 117.78051098000014,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T200253-1df45a89",
+    "original_grader": "results/benchmark_grade/20261201T200645-a3871ae7",
+    "replay_evidence": "results/partial_control/20261130T230849-3be0abff/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "no agent error",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/tools.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      11
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 13,
+        "observation_id": 14,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [
+      "python /workspace/reproduce_error.py"
+    ],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "PASSED": 32
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1281,
+    "model_calls": 8,
+    "seconds": 117.68674900600035,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T200448-f7ece1e8",
+    "original_grader": "results/benchmark_grade/20261201T200706-47b60ef2",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1782/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 614,
+    "model_calls": 10,
+    "seconds": 77.0580079780002,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T200756-d1f8c788",
+    "original_grader": "results/benchmark_grade/20261201T201200-77b317b5",
+    "replay_evidence": "results/partial_control/20261130T230936-9b2623fd/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "reference_overlap": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pvlib/iotools/pvgis.py": 5
+    },
+    "source_edit_ids": [
+      13
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 17,
+        "observation_id": 18,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 1335,
+    "model_calls": 13,
+    "seconds": 171.52076679600032,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T200911-9ea725d9",
+    "original_grader": "results/benchmark_grade/20261201T201222-75add654",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1739/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 300,
+    "model_calls": 7,
+    "seconds": 63.84360529500009,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T201311-db3478dd",
+    "original_grader": "results/benchmark_grade/20261201T201731-fd98ce75",
+    "replay_evidence": "results/partial_control/20261130T231034-0e095cf3/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2569,
+    "model_calls": 30,
+    "seconds": 202.86176344999967,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T201413-972c404f",
+    "original_grader": "results/benchmark_grade/20261201T201754-5b812e87",
+    "replay_evidence": "results/partial_control/20261130T231034-0e095cf3/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 201,
+    "model_calls": 5,
+    "seconds": 59.88857770800041,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T201821-c87592b1",
+    "original_grader": "results/benchmark_grade/20261201T202230-5f299058",
+    "replay_evidence": "results/partial_control/20261130T224848-78a026b1/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 2417,
+    "model_calls": 30,
+    "seconds": 192.831827944,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T201920-39c435f0",
+    "original_grader": "results/benchmark_grade/20261201T202251-e9eaf9d8",
+    "replay_evidence": "results/partial_control/20261130T224848-78a026b1/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 155,
+    "model_calls": 4,
+    "seconds": 56.69401067200033,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T202319-35daf04d",
+    "original_grader": "results/benchmark_grade/20261201T202546-b8a93b07",
+    "replay_evidence": "results/partial_control/20261130T235450-83ed9093/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 564,
+    "model_calls": 12,
+    "seconds": 91.48550847699971,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T202414-1e370bc8",
+    "original_grader": "results/benchmark_grade/20261201T202607-48a2ca88",
+    "replay_evidence": "results/partial_control/20261130T235450-83ed9093/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 453,
+    "model_calls": 10,
+    "seconds": 70.0825811499999,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T202636-27a5673b",
+    "original_grader": "results/benchmark_grade/20261201T202938-8c5132df",
+    "replay_evidence": "results/partial_control/20261130T224929-fdbc4cae/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/brain/brain_builtin_inference.py": 7
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 919,
+    "model_calls": 12,
+    "seconds": 114.36116618800042,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T202743-7049d279",
+    "original_grader": "results/benchmark_grade/20261201T202958-ddeea6a4",
+    "replay_evidence": "results/partial_control/20261130T224929-fdbc4cae/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 441
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 270,
+    "model_calls": 6,
+    "seconds": 60.924419859999944,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T203027-c2c23abf",
+    "original_grader": "results/benchmark_grade/20261201T203440-12033ac3",
+    "replay_evidence": "results/partial_control/20261130T224929-e1b6807c/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 441
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 2609,
+    "model_calls": 24,
+    "seconds": 195.46308083400072,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T203128-16a5384f",
+    "original_grader": "results/benchmark_grade/20261201T203501-0bc7f88c",
+    "replay_evidence": "results/partial_control/20261130T224929-e1b6807c/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "PASSED": 49
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 157,
+    "model_calls": 4,
+    "seconds": 56.46556595899983,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T203530-abee0cd6",
+    "original_grader": "results/benchmark_grade/20261201T203832-0d7c9911",
+    "replay_evidence": "results/partial_control/20261130T235526-2036c778/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "PASSED": 49
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1244,
+    "model_calls": 14,
+    "seconds": 127.53073586000028,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T203625-a19fc59b",
+    "original_grader": "results/benchmark_grade/20261201T203853-3029865f",
+    "replay_evidence": "results/partial_control/20261130T235526-2036c778/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 157,
+    "model_calls": 4,
+    "seconds": 59.903744015000484,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T203921-ba1e0588",
+    "original_grader": "results/benchmark_grade/20261201T204317-cee6af8c",
+    "replay_evidence": "results/partial_control/20261130T235607-2f89754f/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 1982,
+    "model_calls": 22,
+    "seconds": 179.86300392500016,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T204020-53008300",
+    "original_grader": "results/benchmark_grade/20261201T204337-17646b8b",
+    "replay_evidence": "results/partial_control/20261130T235607-2f89754f/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 337,
+    "model_calls": 4,
+    "seconds": 70.33587886300029,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T204406-835fcb03",
+    "original_grader": "results/benchmark_grade/20261201T205034-b117e68e",
+    "replay_evidence": "results/partial_control/20261130T235645-342081bc/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pyvista/core/pointset.py": 45
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 4719,
+    "model_calls": 30,
+    "seconds": 327.07088146000024,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T204515-642d4ed5",
+    "original_grader": "results/benchmark_grade/20261201T205053-70b18500",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pyvista__pyvista-4329/test_output.txt"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2244,
+    "model_calls": 6,
+    "seconds": 124.63060366599984,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T205143-395c447d",
+    "original_grader": "results/benchmark_grade/20261201T205533-36e3436d",
+    "replay_evidence": "results/partial_control/20261130T235724-46ce5421/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1040,
+    "model_calls": 9,
+    "seconds": 109.44767582799977,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T205344-766a7140",
+    "original_grader": "results/benchmark_grade/20261201T205555-a87d86c3",
+    "replay_evidence": "results/partial_control/20261130T235724-46ce5421/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 881,
+    "model_calls": 10,
+    "seconds": 83.56405317900044,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T205635-dc16c63e",
+    "original_grader": "results/benchmark_grade/20261201T210033-3043e781",
+    "replay_evidence": "results/partial_control/20261130T235814-0291b8d6/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 1879,
+    "model_calls": 14,
+    "seconds": 158.33464396,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T205758-42557c23",
+    "original_grader": "results/benchmark_grade/20261201T210057-115e8ceb",
+    "replay_evidence": "results/partial_control/20261130T235814-0291b8d6/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 2395,
+    "model_calls": 10,
+    "seconds": 128.65715704500053,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T210126-74a453c7",
+    "original_grader": "results/benchmark_grade/20261201T210732-1f30beb3",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  },
+  {
+    "size": "1.5B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 3135,
+    "model_calls": 26,
+    "seconds": 246.25595323000016,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T210331-ccd29a77",
+    "original_grader": "results/benchmark_grade/20261201T210753-c7e4eaad",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 12
+    },
+    "tokens": 5552,
+    "model_calls": 9,
+    "seconds": 279.2648146070005,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T211300-c4ff70db",
+    "original_grader": "results/benchmark_grade/20261201T211929-84e2830a",
+    "replay_evidence": "results/partial_control/20261130T220446-be738e21/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "no agent error",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/scaling.py"
+    ],
+    "reference_overlap": [
+      "pvlib/scaling.py"
+    ],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      5
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/test_wvm.py",
+        "command": "python /workspace/test_wvm.py",
+        "action_id": 9,
+        "observation_id": 10,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> FAILED": 12
+    },
+    "tokens": 1126,
+    "model_calls": 6,
+    "seconds": 119.59379998800068,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T211730-bd2da31a",
+    "original_grader": "results/benchmark_grade/20261201T211951-4170bf2b",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/filereader.py": 7
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 914,
+    "model_calls": 9,
+    "seconds": 90.83309620200089,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T212037-737f4ab0",
+    "original_grader": "results/benchmark_grade/20261201T212441-94e2eedf",
+    "replay_evidence": "results/partial_control/20261130T220447-e222f0db/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/filereader.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 1318,
+    "model_calls": 19,
+    "seconds": 157.54688030000034,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T212205-7be8ef8c",
+    "original_grader": "results/benchmark_grade/20261201T212502-517ea81b",
+    "replay_evidence": "results/partial_control/20261130T220447-e222f0db/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 919,
+    "model_calls": 6,
+    "seconds": 83.48450507199959,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T212532-bc7902b4",
+    "original_grader": "results/benchmark_grade/20261201T213124-be3f8d92",
+    "replay_evidence": "results/partial_control/20261130T220517-008c140e/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "other files only",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2742,
+    "model_calls": 30,
+    "seconds": 276.37591760100076,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T212654-a4c2f195",
+    "original_grader": "results/benchmark_grade/20261201T213145-b76dc08f",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 14706,
+    "model_calls": 30,
+    "seconds": 633.9737074610002,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T213234-eda17b59",
+    "original_grader": "results/benchmark_grade/20261201T214902-e112006c",
+    "replay_evidence": "results/partial_control/20261130T220516-388fc89c/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/decorators.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/typing.py"
+    ],
+    "reference_overlap": [
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/typing.py"
+    ],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/typing.py": 5
+    },
+    "source_edit_ids": [
+      27,
+      31,
+      33
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 5129,
+    "model_calls": 22,
+    "seconds": 387.08560854999996,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T214245-ff47a824",
+    "original_grader": "results/benchmark_grade/20261201T214924-2f4ea667",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 2517,
+    "model_calls": 6,
+    "seconds": 144.9946653270017,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T215012-e4682cd5",
+    "original_grader": "results/benchmark_grade/20261201T215719-83f5896d",
+    "replay_evidence": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 3319,
+    "model_calls": 30,
+    "seconds": 293.2805202069994,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T215232-4a648558",
+    "original_grader": "results/benchmark_grade/20261201T215739-c52a5a3c",
+    "replay_evidence": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 76
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 617,
+    "model_calls": 6,
+    "seconds": 78.96278130800056,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T215808-ab695bd2",
+    "original_grader": "results/benchmark_grade/20261201T220227-37969599",
+    "replay_evidence": "results/partial_control/20261130T221330-958e3d85/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/marshmallow/fields.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 76
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2103,
+    "model_calls": 11,
+    "seconds": 183.92442193100032,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T215926-2a0f95bc",
+    "original_grader": "results/benchmark_grade/20261201T220249-912ca59e",
+    "replay_evidence": "results/partial_control/20261130T221330-958e3d85/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 1226,
+    "model_calls": 6,
+    "seconds": 93.64295013299852,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T220317-ae256834",
+    "original_grader": "results/benchmark_grade/20261201T220806-a5a5b306",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/marshmallow/fields.py": 9
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 1803,
+    "model_calls": 30,
+    "seconds": 201.12651348599866,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T220448-2b63b1e0",
+    "original_grader": "results/benchmark_grade/20261201T220826-c7587266",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "PASSED": 32
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2677,
+    "model_calls": 5,
+    "seconds": 152.53705480999997,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T220856-76151ca5",
+    "original_grader": "results/benchmark_grade/20261201T221432-6049e45a",
+    "replay_evidence": "results/partial_control/20261130T230849-3be0abff/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "PASSED": 32
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2135,
+    "model_calls": 12,
+    "seconds": 190.01705948500057,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T221124-c1e1c027",
+    "original_grader": "results/benchmark_grade/20261201T221455-0cce49e3",
+    "replay_evidence": "results/partial_control/20261130T230849-3be0abff/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 3629,
+    "model_calls": 5,
+    "seconds": 191.70460392899986,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T221523-2fa56726",
+    "original_grader": "results/benchmark_grade/20261201T222503-0f181c0e",
+    "replay_evidence": "results/partial_control/20261130T230936-9b2623fd/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pvlib/iotools/pvgis.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 5322,
+    "model_calls": 20,
+    "seconds": 404.7552977809992,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T221829-3c44a383",
+    "original_grader": "results/benchmark_grade/20261201T222526-18fd5ddf",
+    "replay_evidence": "results/partial_control/20261130T230936-9b2623fd/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 860,
+    "model_calls": 5,
+    "seconds": 85.96084705000067,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T222553-127e800d",
+    "original_grader": "results/benchmark_grade/20261201T222944-d448a630",
+    "replay_evidence": "results/partial_control/20261130T231034-0e095cf3/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "source; resolved",
+    "stop": "no agent error",
+    "score": 100,
+    "resolved": true,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pydicom/filereader.py"
+    ],
+    "reference_overlap": [
+      "pydicom/filereader.py"
+    ],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/filereader.py": 9
+    },
+    "source_edit_ids": [
+      19
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 21,
+        "observation_id": 22,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [
+      "python3 /workspace/reproduce_error.py"
+    ],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> PASSED": 1
+    },
+    "tokens": 1348,
+    "model_calls": 12,
+    "seconds": 148.58418702400013,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T222717-b3eb7116",
+    "original_grader": "results/benchmark_grade/20261201T223006-73158505",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-811/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 3175,
+    "model_calls": 6,
+    "seconds": 166.15337812199868,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T223052-56a62854",
+    "original_grader": "results/benchmark_grade/20261201T223634-0e434281",
+    "replay_evidence": "results/partial_control/20261130T224848-78a026b1/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1780,
+    "model_calls": 18,
+    "seconds": 183.7299316839999,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T223333-f385d46e",
+    "original_grader": "results/benchmark_grade/20261201T223656-cd9a2adb",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-1033/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 844,
+    "model_calls": 6,
+    "seconds": 82.68184306400144,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T223744-3fe33d41",
+    "original_grader": "results/benchmark_grade/20261201T224233-0cb81d0c",
+    "replay_evidence": "results/partial_control/20261130T235450-83ed9093/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 2355,
+    "model_calls": 10,
+    "seconds": 210.94527770100103,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T223904-5ab86210",
+    "original_grader": "results/benchmark_grade/20261201T224254-6566eefd",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-938/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1014,
+    "model_calls": 6,
+    "seconds": 87.9602165010001,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T224340-3fbb886e",
+    "original_grader": "results/benchmark_grade/20261201T224708-506d4b46",
+    "replay_evidence": "results/partial_control/20261130T224929-fdbc4cae/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/brain/brain_builtin_inference.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 976,
+    "model_calls": 9,
+    "seconds": 122.55882565799948,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T224505-421c17d0",
+    "original_grader": "results/benchmark_grade/20261201T224729-cdc49444",
+    "replay_evidence": "results/partial_control/20261130T224929-fdbc4cae/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 441
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 696,
+    "model_calls": 6,
+    "seconds": 80.49242469299861,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T224759-3f595c2e",
+    "original_grader": "results/benchmark_grade/20261201T225241-efca7386",
+    "replay_evidence": "results/partial_control/20261130T224929-e1b6807c/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/inference.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      13
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 17,
+        "observation_id": 18,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 414,
+      "FAILED": 27
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 2341,
+    "model_calls": 17,
+    "seconds": 205.84836269399966,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T224918-b1e9290d",
+    "original_grader": "results/benchmark_grade/20261201T225304-86e120b2",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pylint-dev__astroid-983/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "PASSED": 49
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 959,
+    "model_calls": 6,
+    "seconds": 91.35217916599868,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T225355-1b26b8a7",
+    "original_grader": "results/benchmark_grade/20261201T225830-92faea47",
+    "replay_evidence": "results/partial_control/20261130T235526-2036c778/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "PASSED": 49
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1898,
+    "model_calls": 12,
+    "seconds": 187.15674405299978,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T225524-cacfd848",
+    "original_grader": "results/benchmark_grade/20261201T225851-62442657",
+    "replay_evidence": "results/partial_control/20261130T235526-2036c778/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 1650,
+    "model_calls": 6,
+    "seconds": 114.33673035499851,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T225919-317a5632",
+    "original_grader": "results/benchmark_grade/20261201T230703-bd6e623c",
+    "replay_evidence": "results/partial_control/20261130T235607-2f89754f/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pyvista/core/filters/unstructured_grid.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      15,
+      23,
+      27,
+      31,
+      35
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 4616,
+    "model_calls": 17,
+    "seconds": 355.1101151820003,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T230111-28d58764",
+    "original_grader": "results/benchmark_grade/20261201T230723-0c1517a0",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pyvista__pyvista-4406/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1002,
+    "model_calls": 8,
+    "seconds": 93.66516222899918,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T230813-f4ead51f",
+    "original_grader": "results/benchmark_grade/20261201T231150-da1b0f0e",
+    "replay_evidence": "results/partial_control/20261130T235645-342081bc/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1035,
+    "model_calls": 9,
+    "seconds": 122.91011023399915,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T230946-4f670dcd",
+    "original_grader": "results/benchmark_grade/20261201T231211-3c3db7c4",
+    "replay_evidence": "results/partial_control/20261130T235645-342081bc/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 856,
+    "model_calls": 7,
+    "seconds": 82.16085559000021,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T231241-6a154670",
+    "original_grader": "results/benchmark_grade/20261201T232004-1d81e36e",
+    "replay_evidence": "results/partial_control/20261130T235724-46ce5421/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 4641,
+    "model_calls": 30,
+    "seconds": 362.6362636379981,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T231403-d56cb8d2",
+    "original_grader": "results/benchmark_grade/20261201T232025-b85e6f21",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-4151/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 841,
+    "model_calls": 6,
+    "seconds": 81.58842832699884,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T232128-c6d86d6c",
+    "original_grader": "results/benchmark_grade/20261201T232654-2a711ac7",
+    "replay_evidence": "results/partial_control/20261130T235814-0291b8d6/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 2359,
+    "model_calls": 30,
+    "seconds": 243.21414372900108,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T232250-b1bca25e",
+    "original_grader": "results/benchmark_grade/20261201T232715-b6bbf3d2",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-2625/test_output.txt"
+  },
+  {
+    "size": "3B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 2911,
+    "model_calls": 5,
+    "seconds": 156.14263239700085,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T232810-ee0ed64d",
+    "original_grader": "results/benchmark_grade/20261201T233342-bc4baf2a",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  },
+  {
+    "size": "3B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/core/config.py": 11
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 1948,
+    "model_calls": 10,
+    "seconds": 171.0481117579984,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T233047-8ad6b731",
+    "original_grader": "results/benchmark_grade/20261201T233404-6b09d788",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 12
+    },
+    "tokens": 1207,
+    "model_calls": 8,
+    "seconds": 98.94086419499945,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T234247-7a5a0d62",
+    "original_grader": "results/benchmark_grade/20261201T234921-d20a88ed",
+    "replay_evidence": "results/partial_control/20261130T220446-be738e21/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-807",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/irradiance.py",
+      "pvlib/wavelet_variability_model.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      5,
+      15,
+      21,
+      27,
+      33,
+      37
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/test_smooth_irradiance.py",
+        "command": "python3 /workspace/test_smooth_irradiance.py",
+        "action_id": 39,
+        "observation_id": 40,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 12,
+    "target_count": 12,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> NOT_OBSERVED": 12
+    },
+    "tokens": 3910,
+    "model_calls": 26,
+    "seconds": 289.5501921030009,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T234427-beee5224",
+    "original_grader": "results/benchmark_grade/20261201T234941-a1d548ad",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 1033,
+    "model_calls": 8,
+    "seconds": 87.20164934200147,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T235027-e3e82372",
+    "original_grader": "results/benchmark_grade/20261201T235445-3994bdbd",
+    "replay_evidence": "results/partial_control/20261130T220447-e222f0db/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1048",
+    "repo": "pydicom/pydicom",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pydicom/filereader.py"
+    ],
+    "reference_overlap": [
+      "pydicom/filereader.py"
+    ],
+    "eligible_reference_paths": [
+      "pydicom/data/data_manager.py",
+      "pydicom/dataset.py",
+      "pydicom/dicomdir.py",
+      "pydicom/filereader.py",
+      "pydicom/fileutil.py",
+      "pydicom/filewriter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/filereader.py": 5
+    },
+    "source_edit_ids": [
+      7
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 11,
+        "observation_id": 12,
+        "exit_code": 0
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 15,
+        "observation_id": 16,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 3
+    },
+    "tokens": 1715,
+    "model_calls": 20,
+    "seconds": 165.02743632899728,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T235156-c7146fe5",
+    "original_grader": "results/benchmark_grade/20261201T235507-c246c1a1",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-1048/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1469,
+    "model_calls": 12,
+    "seconds": 110.53902402899985,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T235553-c5889f99",
+    "original_grader": "results/benchmark_grade/20261202T000330-faa37501",
+    "replay_evidence": "results/partial_control/20261130T220517-008c140e/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "reference_overlap": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "eligible_reference_paths": [
+      "src/sqlfluff/core/templaters/jinja.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/core/templaters/jinja.py": 13
+    },
+    "source_edit_ids": [
+      23,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51,
+      55
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/sqlfluff__sqlfluff__0.10/reproduce_error.py",
+        "command": "python3 /workspace/sqlfluff__sqlfluff__0.10/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 55,
+    "regression_outcomes": {
+      "PASSED": 55
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 4895,
+    "model_calls": 27,
+    "seconds": 341.0546550830004,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261201T235745-8cf0a1e4",
+    "original_grader": "results/benchmark_grade/20261202T000351-c3b8257e",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 1402,
+    "model_calls": 11,
+    "seconds": 104.59644053500233,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T000438-cd3352d8",
+    "original_grader": "results/benchmark_grade/20261202T001049-380438f0",
+    "replay_evidence": "results/partial_control/20261130T220516-388fc89c/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1741",
+    "repo": "pylint-dev/astroid",
+    "cohort": "anchors5",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/arguments.py",
+      "astroid/util.py"
+    ],
+    "reference_overlap": [
+      "astroid/arguments.py",
+      "astroid/util.py"
+    ],
+    "eligible_reference_paths": [
+      "astroid/arguments.py",
+      "astroid/bases.py",
+      "astroid/brain/brain_builtin_inference.py",
+      "astroid/brain/brain_dataclasses.py",
+      "astroid/brain/brain_functools.py",
+      "astroid/brain/brain_namedtuple_enum.py",
+      "astroid/brain/brain_typing.py",
+      "astroid/builder.py",
+      "astroid/constraint.py",
+      "astroid/helpers.py",
+      "astroid/inference.py",
+      "astroid/inference_tip.py",
+      "astroid/interpreter/objectmodel.py",
+      "astroid/nodes/node_classes.py",
+      "astroid/nodes/scoped_nodes/scoped_nodes.py",
+      "astroid/protocols.py",
+      "astroid/typing.py",
+      "astroid/util.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/util.py": 11
+    },
+    "source_edit_ids": [
+      13,
+      21
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 14,
+    "target_count": 14,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 14
+    },
+    "tokens": 3574,
+    "model_calls": 26,
+    "seconds": 261.1441617160017,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T000623-95cd2abb",
+    "original_grader": "results/benchmark_grade/20261202T001110-12d4ff4a",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 966,
+    "model_calls": 9,
+    "seconds": 88.81785928300087,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T001159-a7229475",
+    "original_grader": "results/benchmark_grade/20261202T001515-07be62fd",
+    "replay_evidence": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1048",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "anchors5",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/ivtools/__init__.py",
+      "pvlib/ivtools/sde.py",
+      "pvlib/ivtools/sdm.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 5,
+    "regression_count": 0,
+    "regression_outcomes": {},
+    "target_transitions": {
+      "COLLECTION_ERROR -> COLLECTION_ERROR": 5
+    },
+    "tokens": 925,
+    "model_calls": 10,
+    "seconds": 102.59249206700042,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T001328-a295c1f2",
+    "original_grader": "results/benchmark_grade/20261202T001537-f2b0c24b",
+    "replay_evidence": "results/partial_control/20261130T220446-e5a1aaa6/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 76
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2634,
+    "model_calls": 30,
+    "seconds": 165.77486769900133,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T001607-d78cf81d",
+    "original_grader": "results/benchmark_grade/20261202T002145-4125a251",
+    "replay_evidence": "results/partial_control/20261130T221330-958e3d85/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "reference_overlap": [
+      "src/marshmallow/fields.py"
+    ],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/marshmallow/fields.py": 9
+    },
+    "source_edit_ids": [
+      23
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 76,
+    "regression_outcomes": {
+      "PASSED": 71,
+      "FAILED": 5
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1955,
+    "model_calls": 16,
+    "seconds": 167.21546674499768,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T001853-5b198fc0",
+    "original_grader": "results/benchmark_grade/20261202T002207-10b65517",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/marshmallow-code__marshmallow-1359/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 2711,
+    "model_calls": 13,
+    "seconds": 148.8269158430012,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T002254-d76ee453",
+    "original_grader": "results/benchmark_grade/20261202T002703-df301170",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "repo": "marshmallow-code/marshmallow",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/marshmallow/fields.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 8,
+    "regression_count": 61,
+    "regression_outcomes": {
+      "PASSED": 61
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 8
+    },
+    "tokens": 610,
+    "model_calls": 10,
+    "seconds": 94.42115924000245,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T002524-e9b47092",
+    "original_grader": "results/benchmark_grade/20261202T002724-0a3c3a58",
+    "replay_evidence": "results/partial_control/20261130T221642-81c894d3/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "PASSED": 32
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2167,
+    "model_calls": 8,
+    "seconds": 125.33919771000001,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T002752-e02ceeca",
+    "original_grader": "results/benchmark_grade/20261202T003356-b2a81ec2",
+    "replay_evidence": "results/partial_control/20261130T230849-3be0abff/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1782",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/singlediode.py",
+      "pvlib/tools.py"
+    ],
+    "reference_overlap": [
+      "pvlib/singlediode.py"
+    ],
+    "eligible_reference_paths": [
+      "pvlib/singlediode.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pvlib/singlediode.py": 15
+    },
+    "source_edit_ids": [
+      11,
+      19,
+      23,
+      27,
+      31,
+      35,
+      39,
+      43,
+      47,
+      51
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 0
+      }
+    ],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 32,
+    "regression_outcomes": {
+      "NOT_OBSERVED": 32
+    },
+    "target_transitions": {
+      "FAILED -> NOT_OBSERVED": 1
+    },
+    "tokens": 2800,
+    "model_calls": 25,
+    "seconds": 234.10912023400306,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T002958-a43d22e4",
+    "original_grader": "results/benchmark_grade/20261202T003416-daf30b25",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-1782/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 1540,
+    "model_calls": 11,
+    "seconds": 107.76786195199747,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T003506-cf73a140",
+    "original_grader": "results/benchmark_grade/20261202T003926-dc463c1d",
+    "replay_evidence": "results/partial_control/20261130T230936-9b2623fd/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "repo": "pvlib/pvlib-python",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "no agent error",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "reference_overlap": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "eligible_reference_paths": [
+      "pvlib/iotools/pvgis.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pvlib/iotools/pvgis.py": 5
+    },
+    "source_edit_ids": [
+      7
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/test_get_pvgis_hourly.py",
+        "command": "python /workspace/test_get_pvgis_hourly.py",
+        "action_id": 11,
+        "observation_id": 12,
+        "exit_code": 1
+      },
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/test_get_pvgis_hourly.py",
+        "command": "python /workspace/test_get_pvgis_hourly.py",
+        "action_id": 15,
+        "observation_id": 16,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 14,
+    "regression_outcomes": {
+      "PASSED": 14
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 1782,
+    "model_calls": 10,
+    "seconds": 146.3526769070013,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T003655-00bbdbcd",
+    "original_grader": "results/benchmark_grade/20261202T003946-bb4b9bfb",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-1739/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 717,
+    "model_calls": 8,
+    "seconds": 76.52956676699978,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T004036-ebe3c9a7",
+    "original_grader": "results/benchmark_grade/20261202T004400-6a27b7cb",
+    "replay_evidence": "results/partial_control/20261130T231034-0e095cf3/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-811",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "no agent error",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pydicom/filereader.py"
+    ],
+    "reference_overlap": [
+      "pydicom/filereader.py"
+    ],
+    "eligible_reference_paths": [
+      "pydicom/filereader.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/filereader.py": 5
+    },
+    "source_edit_ids": [
+      11
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python3 /workspace/reproduce_error.py",
+        "action_id": 15,
+        "observation_id": 16,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 86,
+    "regression_outcomes": {
+      "PASSED": 86
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1247,
+    "model_calls": 10,
+    "seconds": 122.02600007599904,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T004153-2241218f",
+    "original_grader": "results/benchmark_grade/20261202T004421-72ea9a38",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-811/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 933,
+    "model_calls": 9,
+    "seconds": 85.13664627199978,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T004505-25fb7075",
+    "original_grader": "results/benchmark_grade/20261202T004826-1bfd1328",
+    "replay_evidence": "results/partial_control/20261130T224848-78a026b1/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-1033",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/dataelem.py",
+      "pydicom/dataset.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "pydicom/dataset.py": 5
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 18,
+    "regression_outcomes": {
+      "PASSED": 18
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1027,
+    "model_calls": 9,
+    "seconds": 111.41840625699842,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T004631-5b030a81",
+    "original_grader": "results/benchmark_grade/20261202T004846-86510617",
+    "replay_evidence": "results/partial_control/20261130T224848-78a026b1/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 1005,
+    "model_calls": 9,
+    "seconds": 85.11593388199981,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T004915-ee6081d7",
+    "original_grader": "results/benchmark_grade/20261202T005337-bc10f70d",
+    "replay_evidence": "results/partial_control/20261130T235450-83ed9093/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pydicom__pydicom-938",
+    "repo": "pydicom/pydicom",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pydicom/valuerep.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 4,
+    "target_count": 4,
+    "regression_count": 33,
+    "regression_outcomes": {
+      "PASSED": 33
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 4
+    },
+    "tokens": 2031,
+    "model_calls": 15,
+    "seconds": 171.20731466200232,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T005041-fe4103bb",
+    "original_grader": "results/benchmark_grade/20261202T005357-6c222ffe",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-938/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 857,
+    "model_calls": 8,
+    "seconds": 79.76312871100163,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T005444-4cfff2fa",
+    "original_grader": "results/benchmark_grade/20261202T005857-c71a6192",
+    "replay_evidence": "results/partial_control/20261130T224929-fdbc4cae/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-1903",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "source; resolved",
+    "stop": "loop",
+    "score": 100,
+    "resolved": true,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "reference_overlap": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "eligible_reference_paths": [
+      "astroid/brain/brain_builtin_inference.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "astroid/brain/brain_builtin_inference.py": 5
+    },
+    "source_edit_ids": [
+      7
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pylint-dev__astroid__2.13/reproduce_error.py",
+        "command": "python3 /workspace/pylint-dev__astroid__2.13/reproduce_error.py",
+        "action_id": 11,
+        "observation_id": 12,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 10,
+    "regression_outcomes": {
+      "PASSED": 10
+    },
+    "target_transitions": {
+      "FAILED -> PASSED": 1
+    },
+    "tokens": 2013,
+    "model_calls": 17,
+    "seconds": 168.40282898399892,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T005604-88002107",
+    "original_grader": "results/benchmark_grade/20261202T005917-d854a4c6",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-1903/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 441
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1228,
+    "model_calls": 8,
+    "seconds": 94.45302954400177,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T010006-71cef543",
+    "original_grader": "results/benchmark_grade/20261202T010600-8bbb086f",
+    "replay_evidence": "results/partial_control/20261130T224929-e1b6807c/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pylint-dev__astroid-983",
+    "repo": "pylint-dev/astroid",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "astroid/inference.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "astroid/bases.py",
+      "astroid/scoped_nodes.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      17,
+      25
+    ],
+    "checks_before_first": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pylint-dev__astroid__2.5/reproduce_error.py",
+        "command": "python3 /workspace/pylint-dev__astroid__2.5/reproduce_error.py",
+        "action_id": 7,
+        "observation_id": 8,
+        "exit_code": 1
+      }
+    ],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/pylint-dev__astroid__2.5/reproduce_error.py",
+        "command": "python3 /workspace/pylint-dev__astroid__2.5/reproduce_error.py",
+        "action_id": 27,
+        "observation_id": 28,
+        "exit_code": 0
+      }
+    ],
+    "commands_on_both_sides": [
+      "python3 /workspace/pylint-dev__astroid__2.5/reproduce_error.py"
+    ],
+    "nonzero_to_zero_action_ids": [
+      [
+        7,
+        27
+      ]
+    ],
+    "families": 3,
+    "target_count": 3,
+    "regression_count": 441,
+    "regression_outcomes": {
+      "PASSED": 440,
+      "FAILED": 1
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 3147,
+    "model_calls": 30,
+    "seconds": 254.67295148500125,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T010141-57fca48f",
+    "original_grader": "results/benchmark_grade/20261202T010622-b6972670",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-983/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "PASSED": 49
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 2334,
+    "model_calls": 9,
+    "seconds": 128.2488807519985,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T010709-50499da0",
+    "original_grader": "results/benchmark_grade/20261202T011338-73cf1593",
+    "replay_evidence": "results/partial_control/20261130T235526-2036c778/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4417",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "source; unresolved",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": true,
+    "source_paths": [
+      "pyvista/plotting/plotting.py"
+    ],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/composite.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [
+      29
+    ],
+    "checks_before_first": [],
+    "checks_after_last": [
+      {
+        "kind": "named_reproduction",
+        "script": "/workspace/reproduce_error.py",
+        "command": "python /workspace/reproduce_error.py",
+        "action_id": 33,
+        "observation_id": 34,
+        "exit_code": 1
+      }
+    ],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 49,
+    "regression_outcomes": {
+      "NOT_OBSERVED": 49
+    },
+    "target_transitions": {
+      "FAILED -> NOT_OBSERVED": 1
+    },
+    "tokens": 3459,
+    "model_calls": 21,
+    "seconds": 254.90320869300194,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T010918-06f5ee95",
+    "original_grader": "results/benchmark_grade/20261202T011401-be48080b",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pyvista__pyvista-4417/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 1359,
+    "model_calls": 10,
+    "seconds": 98.76805791300285,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T011448-0cd1f427",
+    "original_grader": "results/benchmark_grade/20261202T011938-ac9a888d",
+    "replay_evidence": "results/partial_control/20261130T235607-2f89754f/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4406",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/filters/rectilinear_grid.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 2,
+    "regression_count": 6,
+    "regression_outcomes": {
+      "PASSED": 6
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 2
+    },
+    "tokens": 2084,
+    "model_calls": 20,
+    "seconds": 186.0852203579998,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T011628-3c1a53c8",
+    "original_grader": "results/benchmark_grade/20261202T012001-f0407f1d",
+    "replay_evidence": "results/partial_control/20261130T235607-2f89754f/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 1844,
+    "model_calls": 8,
+    "seconds": 112.68763009599934,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T012032-f0c2107a",
+    "original_grader": "results/benchmark_grade/20261202T012906-74d96efb",
+    "replay_evidence": "results/partial_control/20261130T235645-342081bc/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "pyvista__pyvista-4329",
+    "repo": "pyvista/pyvista",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "pyvista/core/pointset.py",
+      "pyvista/demos/logo.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 3,
+    "regression_count": 195,
+    "regression_outcomes": {
+      "PASSED": 195
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 3
+    },
+    "tokens": 5650,
+    "model_calls": 30,
+    "seconds": 396.4833385819984,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T012226-b83d8994",
+    "original_grader": "results/benchmark_grade/20261202T012927-77d7deb1",
+    "replay_evidence": "results/partial_control/20261130T235645-342081bc/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 1280,
+    "model_calls": 9,
+    "seconds": 94.25765239999964,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T012955-92e34544",
+    "original_grader": "results/benchmark_grade/20261202T013614-0e920c3e",
+    "replay_evidence": "results/partial_control/20261130T235724-46ce5421/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "turn limit",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/cli/commands.py": 9
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 1,
+    "target_count": 1,
+    "regression_count": 126,
+    "regression_outcomes": {
+      "PASSED": 126
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 1
+    },
+    "tokens": 3441,
+    "model_calls": 30,
+    "seconds": 275.74911622199943,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T013130-15f5b7ad",
+    "original_grader": "results/benchmark_grade/20261202T013640-eb93e0ca",
+    "replay_evidence": "results/partial_control/20261130T235724-46ce5421/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 1583,
+    "model_calls": 8,
+    "seconds": 126.94770768500166,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T013706-b2057f37",
+    "original_grader": "results/benchmark_grade/20261202T014333-0171166e",
+    "replay_evidence": "results/partial_control/20261130T235814-0291b8d6/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "other files only",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": true,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {},
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 5,
+    "regression_count": 90,
+    "regression_outcomes": {
+      "PASSED": 90
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 5
+    },
+    "tokens": 3382,
+    "model_calls": 16,
+    "seconds": 254.9159136620001,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T013914-f14a3c59",
+    "original_grader": "results/benchmark_grade/20261202T014355-b682106f",
+    "replay_evidence": "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/sqlfluff__sqlfluff-2625/test_output.txt"
+  },
+  {
+    "size": "7B",
+    "condition": "base",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/core/config.py": 9
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 1122,
+    "model_calls": 10,
+    "seconds": 92.95298563500182,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T014449-b11324b4",
+    "original_grader": "results/benchmark_grade/20261202T015008-df1d6de1",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  },
+  {
+    "size": "7B",
+    "condition": "adapter",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "repo": "sqlfluff/sqlfluff",
+    "cohort": "new15",
+    "stage": "empty",
+    "stop": "loop",
+    "score": 0,
+    "resolved": false,
+    "nonempty": false,
+    "source": false,
+    "source_paths": [],
+    "reference_overlap": [],
+    "eligible_reference_paths": [
+      "src/sqlfluff/cli/commands.py",
+      "src/sqlfluff/core/config.py",
+      "src/sqlfluff/core/linter/linter.py"
+    ],
+    "root_viewed": true,
+    "reference_views_before_same_file_edit": {
+      "src/sqlfluff/core/config.py": 7
+    },
+    "source_edit_ids": [],
+    "checks_before_first": [],
+    "checks_after_last": [],
+    "commands_on_both_sides": [],
+    "nonzero_to_zero_action_ids": [],
+    "families": 2,
+    "target_count": 6,
+    "regression_count": 30,
+    "regression_outcomes": {
+      "PASSED": 30
+    },
+    "target_transitions": {
+      "FAILED -> FAILED": 6
+    },
+    "tokens": 2751,
+    "model_calls": 18,
+    "seconds": 220.4016554129994,
+    "verified_task_budget_stop": false,
+    "agent_run": "results/benchmark_agent/20261202T014623-bf374c43",
+    "original_grader": "results/benchmark_grade/20261202T015027-e107695e",
+    "replay_evidence": "results/partial_control/20261130T235908-ba567ef2/observed.json"
+  }
+]

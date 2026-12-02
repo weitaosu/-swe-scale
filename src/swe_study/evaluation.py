@@ -98,6 +98,8 @@ def validate_grader_report(report,wanted,control=None):
 def grade(run,predictions=None,control=None,python=None,instance_id=None,smoke=False):
     if control not in {None,"gold","blank"}: raise ValueError("Unknown grader control")
     task_ids=development_task_ids()
+    if instance_id and control and instance_id not in task_ids:
+        task_ids=read_json("manifests/development20_v1.json")["instance_ids"]
     if smoke and (control or instance_id): raise ValueError("Smoke grading cannot select a control or another task")
     if instance_id and (not control or instance_id not in task_ids): raise ValueError("Control task must belong to the frozen development manifest")
     wanted={instance_id} if instance_id else set(task_ids[:1] if control or smoke else task_ids)
@@ -147,7 +149,8 @@ def rollout(run,model_name,python=None,smoke=False):
     if {r["instance_id"] for r in rows}!=set(ids): raise ValueError("Development metadata missing")
     public_path=run.path/"agent_tasks.jsonl";write_jsonl(public_path,rows)
     # Dedicated project configs are written only if no conflicting file is present.
-    config='[llm.cs6158]\nmodel = '+json.dumps('openai/'+model_name)+'\nbase_url = '+json.dumps(cfg['base_url'])+'\napi_key = "local-only"\ntemperature = 0.0\nlog_completions = true\nmax_input_tokens = 6144\nmax_output_tokens = 2048\n'
+    from .agent_protocol import agent_config_toml
+    config=agent_config_toml(cfg,model_name,cfg['base_url'])
     target=run.path/"config.toml"
     if target.exists() and target.read_text()!=config: raise ValueError("Existing OpenHands config differs and was preserved")
     target.write_text(config,encoding="utf-8")

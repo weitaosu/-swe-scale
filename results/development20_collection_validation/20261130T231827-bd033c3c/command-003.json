@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/validate_evaluation_installer.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_collection_validation/20261130T231827-bd033c3c/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_collection_validation/20261130T231827-bd033c3c/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 13.772331435000524
+}

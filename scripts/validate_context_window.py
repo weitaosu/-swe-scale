@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """CPU checks using real Qwen tokenizers, pinned prompts and mocked SDK errors."""
 import ast
+import atexit
 from copy import deepcopy
 import json
 import os
 from pathlib import Path
 import sys
+import tomllib
 from types import SimpleNamespace
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -15,31 +17,112 @@ from swe_study.common import setup_environment,write_json,write_jsonl
 from swe_study.context_window import fit_history
 
 
+def check_editor_round_trip(run):
+    from litellm import ModelResponse
+    from openhands.agenthub.codeact_agent.function_calling import get_tools, response_to_actions
+    from openhands.llm import fn_call_converter as converter
+    from openhands.core.exceptions import FunctionCallValidationError
+    from openhands_aci.editor.editor import OHEditor
+    from swe_study.agent_protocol import configure_editor_arguments
+
+    tools=get_tools(codeact_enable_browsing=False,codeact_enable_jupyter=False,codeact_enable_llm_editor=False)
+    path=run.path/'editor_fixture.py'
+    original='def add(a, b):\n    value = a - b\n    return value\n'
+    path.write_text(original)
+    args={'command':'str_replace','path':str(path),
+          'old_str':'    value = a - b\n    return value\n',
+          'new_str':'    value = a + b\n    return value\n'}
+
+    def convert(arguments):
+        call={'id':'fixture','type':'function','function':{'name':'str_replace_editor',
+              'arguments':json.dumps(arguments)}}
+        xml=converter.convert_tool_call_to_string(call)
+        # The serving endpoint omits the matched stop, as in real rollouts.
+        message,=converter.convert_non_fncall_messages_to_fncall_messages(
+            [{'role':'assistant','content':xml.removesuffix('</function>')}],tools)
+        return message
+
+    before=json.loads(convert(args)['tool_calls'][0]['function']['arguments'])
+    assert before['old_str']!=args['old_str'] and not before['old_str'].startswith('    ')
+    configure_editor_arguments(converter)
+    converted=convert(args)
+    assert json.loads(converted['tool_calls'][0]['function']['arguments'])==args
+    action,=response_to_actions(ModelResponse(choices=[{'index':0,'message':converted,'finish_reason':'tool_calls'}]))
+    # Only execute the known fixture's decoded kwargs in the real editor.
+    call=ast.parse(action.code).body[0].value.args[0]
+    assert call.func.id=='file_editor'
+    editor_args=ast.literal_eval(call.keywords[0].value)
+    OHEditor().str_replace(path,editor_args['old_str'],editor_args['new_str'])
+    assert path.read_text()==original.replace('a - b','a + b')
+    for other in ({'command':'create','path':str(path),'file_text':'  leading and trailing  '},
+                  {'command':'insert','path':str(path),'insert_line':2,'new_str':'\n    statement\n\n'},
+                  {'command':'view','path':str(path),'view_range':[1,2]}):
+        assert json.loads(convert(other)['tool_calls'][0]['function']['arguments'])==other
+    try:convert({'command':'view'})
+    except FunctionCallValidationError:pass
+    else:raise AssertionError('Missing editor path unexpectedly accepted')
+
+
 def main():
     setup_environment();os.environ.update(USE_HINT_TEXT='false',USE_INSTANCE_IMAGE='true',RUN_WITH_BROWSING='false')
     with Run('context_window_validation') as run:
         from transformers import AutoTokenizer
         import yaml
-        from evaluation.swe_bench.run_infer import get_instruction
-        from openhands.utils.prompt import PromptManager
-        from openhands.agenthub.codeact_agent.function_calling import get_tools
+        import pandas as pd
+        from evaluation.swe_bench import run_infer
+        from openhands.agenthub.codeact_agent.codeact_agent import CodeActAgent
+        from openhands.events.action import MessageAction
+        from openhands.events.event import EventSource
         from openhands.llm.fn_call_converter import convert_fncall_messages_to_non_fncall_messages
-        folder=ROOT/'vendor/swe-bench-tasks/tasks/pvlib__pvlib-python-807'
-        task=yaml.safe_load((folder/'task.yaml').read_text());issue=(folder/'problem_statement.md').read_text()
-        instance=SimpleNamespace(repo=task['repo'],version=task['version'],problem_statement=issue)
-        manager=PromptManager(str(ROOT/'vendor/SWE-Gym-OpenHands/openhands/agenthub/codeact_agent/prompts'))
-        instruction=manager.get_example_user_message()+'\n'+get_instruction(instance,SimpleNamespace(agent_class='CodeActAgent'))
-        rows=convert_fncall_messages_to_non_fncall_messages(
-            [{'role':'system','content':manager.get_system_message()},{'role':'user','content':instruction}],
-            get_tools(codeact_enable_browsing=False,codeact_enable_jupyter=False,codeact_enable_llm_editor=False))
-        # Convert text blocks exactly as the serving path does.
+        from openhands.runtime.impl.eventstream.eventstream_runtime import remove_all_runtime_containers
+        from swe_study.agent_protocol import agent_config_toml, configure_evaluator
         from swe_study.data import text_content
-        rows=[{**m,'content':text_content(m.get('content'))} for m in rows]
+        from swe_study.benchmark import suite_rows
+        from swe_study.evaluation import public_instance
+        atexit.unregister(remove_all_runtime_containers)
+        public_tasks=[public_instance(task) for task in suite_rows('development')]
+        issue=public_tasks[0]['problem_statement'];task_id=public_tasks[0]['instance_id']
+        cfg=yaml.safe_load((ROOT/'configs/agent.yaml').read_text())
+        target=run.path/'config.toml'
+        target.write_text(agent_config_toml(cfg,'cs6158-diagnostic',cfg['base_url']))
+        llm_config=run_infer.get_llm_config_arg('llm.cs6158',str(target))
+        metadata=SimpleNamespace(agent_class='CodeActAgent',llm_config=llm_config,
+                                 max_iterations=cfg['max_steps'],eval_output_dir=str(run.path))
+        def initial_messages(task, example):
+            instance=pd.Series(task)
+            config=run_infer.get_config(instance,metadata)
+            llm_config=config.get_llm_config_from_agent(metadata.agent_class)
+            agent=CodeActAgent(SimpleNamespace(config=llm_config,reset=lambda:None,is_function_calling_active=lambda:False,
+                                               is_caching_prompt_active=lambda:False,vision_is_active=lambda:False),
+                               config.get_agent_config(metadata.agent_class))
+            instruction=run_infer.get_instruction(instance,metadata)
+            user=MessageAction(content=instruction);user._source=EventSource.USER
+            messages=[m.model_dump() for m in agent._get_messages(SimpleNamespace(history=[user]))]
+            converted=convert_fncall_messages_to_non_fncall_messages(messages,agent.tools,
+                        add_in_context_learning_example=example)
+            converted=[{**m,'content':text_content(m.get('content'))} for m in converted]
+            return converted,instruction
+        original_prompts={task['instance_id']:initial_messages(task,True)[0] for task in public_tasks}
+        configure_evaluator(run_infer,use_microagents=tomllib.loads(target.read_text())['agent']['use_microagents'],
+                            output_dir=run.path)
+        corrected_prompts={}
+        for task in public_tasks:
+            rows,instruction=initial_messages(task,llm_config.nonfncall_mode_add_in_context_learning_example)
+            assert [m['role'] for m in rows]==['system','user'] and rows[1]['content']==instruction
+            assert task['problem_statement'] in instruction and instruction.startswith('<uploaded_files>')
+            assert 'START OF EXAMPLE' not in instruction and '<extra_info>' not in instruction
+            assert 'str_replace_editor' in rows[0]['content'] and 'execute_bash' in rows[0]['content']
+            corrected_prompts[task['instance_id']]=rows
+        rows=corrected_prompts[task_id]
+        check_editor_round_trip(run)
         results={};replay_events=[]
         for size in ('1.5B','3B','7B'):
             tokenizer=AutoTokenizer.from_pretrained(ROOT/'models'/('Qwen2.5-Coder-'+size+'-Instruct'),local_files_only=True)
             def count(value):return len(tokenizer.encode(tokenizer.apply_chat_template(value,tools=None,tokenize=False,add_generation_prompt=True),add_special_tokens=False))
             initial=count(rows)
+            initial_by_task={key:{'original':count(original_prompts[key]),'corrected':count(value)}
+                             for key,value in corrected_prompts.items()}
+            assert all(item['corrected']<item['original']<=6144 for item in initial_by_task.values())
             if initial>6144:raise AssertionError('Protected initial prompt exceeds the frozen input budget')
             history=deepcopy(rows)
             for i in range(20):
@@ -74,7 +157,7 @@ def main():
                         json.dumps({'event':'context_window','request_id':request_id,
                                     'effective_messages':legacy if old['changed'] else None,**old}),
                         json.dumps({'event':'completion','request_id':request_id,
-                                    'task_id':folder.name,'condition':'adapter',
+                                     'task_id':task_id,'condition':'adapter',
                                     'request':{'messages':rereads}})])
                 continuity.append({'turn':turn+1,'prompt_tokens':count(effective),
                                    'original_prompt_tokens':current['original_prompt_tokens'],
@@ -82,13 +165,13 @@ def main():
                                    'retained_exchanges':current['retained_exchange_count'],
                                    'dropped_message_indices':current['dropped_message_indices'],
                                    'clipped_messages':current['clipped_messages']})
-            results[size]={'initial_prompt_tokens':initial,'windowed_tokens':count(fitted),
+            results[size]={'initial_prompt_tokens':initial,'initial_prompt_tokens_by_task':initial_by_task,'windowed_tokens':count(fitted),
                            'dropped_messages':len(audit['dropped_message_indices']),'clipped_observation_prompt_tokens':count(clipped),
                            'read_grep_read_continuity':continuity}
         fixture=ROOT/'.cache/tmp'/('context-replay-'+run.id)
         fixture.mkdir(parents=True)
         task_file=fixture/'tasks.jsonl'
-        write_jsonl(task_file,[{'instance_id':folder.name,'problem_statement':issue}])
+        write_jsonl(task_file,[{'instance_id':task_id,'problem_statement':issue}])
         write_json(fixture/'run.json',{'config':{'size':'1.5B','task_budget_file':str(task_file)}})
         (fixture/'events.jsonl').write_text('\n'.join(replay_events)+'\n')
         before=sorted((path.name,path.read_bytes()) for path in fixture.iterdir())
@@ -127,6 +210,7 @@ def main():
         except RuntimeError:pass
         assert len(attempts)==1
         report={'passed':True,'policy':'history-window-v2','real_local_tokenizers':results,'pinned_mock_tool_prompt':True,
+                'public_issue_without_example_or_microagents':True,'xml_editor_argument_round_trip':True,
                 'read_only_replay_fixture':replay_report['summary'],
                 'sdk_requests_on_413':len(calls),'openhands_attempts':len(attempts),'synthetic_histories':True,
                 'limitation':'CPU tokenization and mocked API errors; no GPU performance or agent-resolution claim'}

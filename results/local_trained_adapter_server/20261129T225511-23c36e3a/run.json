@@ -1,0 +1,29 @@
+{
+  "run_id": "20261129T225511-23c36e3a",
+  "stage": "local_trained_adapter_server",
+  "started_at": "2026-11-29T22:55:11.717450+00:00",
+  "status": "passed",
+  "config": {
+    "model": "models/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "context_policy": "history-window-v2",
+    "max_context": 8192,
+    "max_new_tokens": 2048,
+    "task_token_budget": 32768
+  },
+  "config_sha256": "26bb24451819392f67d80d005830c71579406b4dfd0ce148c04e9fbad308e294",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.cache/tmp/serve_local_context.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 96399,
+  "parent_pid": 96374,
+  "condition_id": null,
+  "source_snapshot_sha256": "030c37dfab2f0e529ef18da7a29219058df2b1b52a79300ea6dd8397fb58428b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T23:05:05.786327+00:00",
+  "elapsed_seconds": 591.199210589999
+}

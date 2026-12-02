@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/validate_evaluation_installer.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_grader_delivery/20261202T052853-7eb7f371/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_grader_delivery/20261202T052853-7eb7f371/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 12.625018396000087
+}

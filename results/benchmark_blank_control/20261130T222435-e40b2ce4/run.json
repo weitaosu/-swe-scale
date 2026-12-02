@@ -1,0 +1,34 @@
+{
+  "run_id": "20261130T222435-e40b2ce4",
+  "stage": "benchmark_blank_control",
+  "started_at": "2026-11-30T22:24:35.840907+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pydicom__pydicom-938",
+    "suite": "development20"
+  },
+  "config_sha256": "a82e37565145dbf38ce77ce0ff7c110853658d9f5ce7f37c84b73e71d404ae96",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pydicom__pydicom-938"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 136167,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "d3c6b4ea414cddd68726a71e6ffbaa8f5a8c94c6e07d0626aa20d6b8c0531d09",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:25:05.153336+00:00",
+  "elapsed_seconds": 27.33583273000113
+}

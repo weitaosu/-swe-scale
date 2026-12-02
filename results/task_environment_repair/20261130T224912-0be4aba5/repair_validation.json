@@ -1,0 +1,40 @@
+{
+  "base_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739:latest",
+  "base_image_id": "sha256:f8ed1fddc332726418d1e202be4f51d82e4173a2a143c3e660fa932aa3f8ab8f",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739@sha256:029f2b53eb193117647b1de84c3b2bc91c7c1df5c29f97912f028cf27e24ef85"
+  ],
+  "parent_image": "swebench/sweb.eval.x86_64.pvlib_1776_pvlib-python-1739:latest",
+  "parent_image_id": "sha256:f8ed1fddc332726418d1e202be4f51d82e4173a2a143c3e660fa932aa3f8ab8f",
+  "image": "cs6158/pvlib__pvlib-python-1739-numpy-1.26.4",
+  "image_id": "sha256:8e933d8f46458fc73414820325acd5a2c2f4261af3b3593b88ce7274a7a662ea",
+  "dependency_pins": {
+    "numpy": "1.26.4"
+  },
+  "versions_before": {
+    "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "8.3.5",
+      "numpy": "2.0.2"
+    }
+  },
+  "versions_after": {
+    "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "8.3.5",
+      "numpy": "1.26.4"
+    }
+  },
+  "reason": "Historical task dependency compatibility; testbed pins: numpy==1.26.4",
+  "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+  "status": "gold_and_blank_controls_passed",
+  "failed_control": "results/benchmark_gold_control/20261130T221637-d4b709a1",
+  "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224912-0be4aba5",
+  "controls": {
+    "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T224921-4dfbb961/grade_validation.json",
+    "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T225010-7a090dc2/grade_validation.json",
+    "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+  }
+}

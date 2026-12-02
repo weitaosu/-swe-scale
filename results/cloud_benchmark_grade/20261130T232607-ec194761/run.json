@@ -1,0 +1,39 @@
+{
+  "run_id": "20261130T232607-ec194761",
+  "stage": "cloud_benchmark_grade",
+  "started_at": "2026-11-30T23:26:07.012733+00:00",
+  "status": "passed",
+  "config": {
+    "command": "grade",
+    "suite": "development20",
+    "state": "results/partial_eval_v1_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "pvlib__pvlib-python-1739",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "2d71a78ba9461727d6cb7d307ce12f40c21196f00a2dbf4d581b22325c9c5a4c",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "grade",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_v1_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pvlib__pvlib-python-1739"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 225322,
+  "parent_pid": 196330,
+  "condition_id": null,
+  "source_snapshot_sha256": "b483b7909cdfb8668d0ac8a086fd442b5049b0d4036cd360b6fe98e93b3c1a8b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:27:14.679379+00:00",
+  "elapsed_seconds": 66.6730384750008
+}

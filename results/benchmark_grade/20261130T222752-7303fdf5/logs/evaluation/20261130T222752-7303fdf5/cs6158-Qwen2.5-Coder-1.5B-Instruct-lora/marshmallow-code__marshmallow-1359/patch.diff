@@ -1,0 +1,29 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..863c6c69
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,6 @@
++from marshmallow import fields, Schema
++
++class MySchema(Schema):
++    times = fields.List(fields.DateTime())
++
++s = MySchema()
+\ No newline at end of file
+diff --git a/src/marshmallow/schema.py b/src/marshmallow/schema.py
+index 520ffb44..bbc480e2 100644
+--- a/src/marshmallow/schema.py
++++ b/src/marshmallow/schema.py
+@@ -966,7 +966,10 @@ class BaseSchema(base.SchemaABC):
+                 field_obj.load_only = True
+             if field_name in self.dump_only:
+                 field_obj.dump_only = True
+-            field_obj._bind_to_schema(field_name, self)
++            if isinstance(field_obj, base.FieldABC):
++    field_obj._bind_to_schema(field_name, self)
++else:
++    print(f"Skipping bind for non-schema field {field_name}")
+             self.on_bind_field(field_name, field_obj)
+         except TypeError as error:
+             # field declared as a class, not an instance

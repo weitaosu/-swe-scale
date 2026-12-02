@@ -1,0 +1,18 @@
+{
+  "args": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+    "/opt/miniconda3/envs/testbed/bin/python",
+    "-c",
+    "import sys,importlib.metadata as m; print(sys.version); print({k:m.version(k) for k in [\"numpy\",\"vtk\",\"pyvista\"]})"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_vtk_diagnostic/20261130T224336-dab4d73e/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_vtk_diagnostic/20261130T224336-dab4d73e/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.5070297530000971
+}

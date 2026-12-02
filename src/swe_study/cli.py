@@ -14,8 +14,11 @@ def main():
     tokenize=sub.add_parser("tokenize");tokenize.add_argument("--model",required=True);tokenize.add_argument("--max-length",type=int,default=4096)
     train=sub.add_parser("train");train.add_argument("--config",default="configs/qlora_pilot.yaml");train.add_argument("--resume")
     val=sub.add_parser("validate-checkpoint");val.add_argument("--adapter",required=True)
-    serve=sub.add_parser("serve");serve.add_argument("--model",required=True);serve.add_argument("--adapter");serve.add_argument("--port",type=int,default=8615);serve.add_argument("--max-context",type=int,default=8192)
-    serve.add_argument("--task-budget-file",default="data/metadata/dev_task_budgets.jsonl");serve.add_argument("--task-token-budget",type=int,default=32768)
+    from .context_window import POLICIES
+    serve=sub.add_parser("serve");serve.add_argument("--model",required=True);serve.add_argument("--adapter");serve.add_argument("--port",type=int,default=8615);serve.add_argument("--max-context",type=int)
+    serve.add_argument("--task-budget-file",default="data/metadata/dev_task_budgets.jsonl");serve.add_argument("--task-token-budget",type=int)
+    serve.add_argument("--max-new-tokens",type=int)
+    serve.add_argument("--context-policy",choices=("reject",*POLICIES))
     rollout=sub.add_parser("rollout");rollout.add_argument("--model-name",required=True);rollout.add_argument("--python")
     export=sub.add_parser("export");export.add_argument("--input",required=True);export.add_argument("--output",required=True);export.add_argument("--model-name",required=True)
     grade=sub.add_parser("grade");grade.add_argument("--predictions");grade.add_argument("--control",choices=["gold","blank"]);grade.add_argument("--python");grade.add_argument("--instance-id")
@@ -53,8 +56,15 @@ def main():
             from .training import validate_checkpoint
             validate_checkpoint(run,args.adapter)
         elif args.command=="serve":
+            import yaml
             from .serving import serve
-            serve(run,args.model,args.adapter,args.port,args.max_context,task_file=args.task_budget_file,task_token_budget=args.task_token_budget)
+            cfg=yaml.safe_load(local_path("configs/agent.yaml").read_text())
+            serve(run,args.model,args.adapter,args.port,
+                  max_context=cfg["max_context_tokens"] if args.max_context is None else args.max_context,
+                  max_new_tokens=cfg["max_new_tokens"] if args.max_new_tokens is None else args.max_new_tokens,
+                  task_file=args.task_budget_file,
+                  task_token_budget=cfg["max_generated_tokens_per_task"] if args.task_token_budget is None else args.task_token_budget,
+                  context_policy=args.context_policy or cfg["context_policy"])
         elif args.command=="rollout":
             from .evaluation import rollout
             rollout(run,args.model_name,args.python,args.smoke)

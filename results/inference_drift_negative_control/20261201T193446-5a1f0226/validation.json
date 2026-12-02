@@ -1,0 +1,5 @@
+{
+  "wrong_runtime_id": "Prepared runtime image tag changed; expected 'sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa', observed 'sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3'",
+  "stale_preparation_tag": "Active runtime mapping differs from the prepared task: pvlib__pvlib-python-1048",
+  "wrong_base_id": "Prepared base image tag changed; expected 'sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3', observed 'sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa'"
+}

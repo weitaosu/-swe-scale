@@ -1,0 +1,10 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pydicom_s_pydicom-938": "cs6158/pydicom__pydicom-938-pytest-7.4.4-utf8-python-3.8"
+  },
+  "runtime_images": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pydicom_s_pydicom-938": "cs6158/runtime:oh_v0.13.1_zq9r4zsmc10scbff_y766p9z6jyxsud5c"
+  },
+  "container_prefix": "openhands-runtime-cs6158-20261201T223904-5ab86210",
+  "gold_material_exposed": false
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "20261201T193848-f41746b1",
+  "stage": "benchmark_preparation_reuse",
+  "started_at": "2026-12-01T19:38:48.265808+00:00",
+  "status": "passed",
+  "config": {
+    "from_state": "results/partial_v1_15b",
+    "state": "results/partial_eval_tool_guide_v2_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "suite": "development20",
+    "instance_id": "pyvista__pyvista-4417",
+    "max_tasks": 1
+  },
+  "config_sha256": "af1f0fc7807c5d4c9f5ad15163039bcacaced09d13a661cd4fb5652de6e11b3d",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/reuse_task_preparation.py",
+    "--from-state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pyvista__pyvista-4417"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 24926,
+  "parent_pid": 23626,
+  "condition_id": null,
+  "source_snapshot_sha256": "7ed032ffbf0be09e1131e724d16ff9801c2438d22c504a44c2c99234a2ca186b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T19:38:50.137798+00:00",
+  "elapsed_seconds": 0.9169554490003975
+}

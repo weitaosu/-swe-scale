@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "archive_part_sha256": "f853199e302e237c5b2f0d70672c48e7d8de55827495d41cdf6fb1d4b2f96515",
+  "files": [
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/README.md",
+      "bytes": 5294,
+      "sha256": "4fa47eb16f4f3977c3b19806cdeb18ad4ea540452959614b16d211436ee6935c"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/adapter_config.json",
+      "bytes": 1101,
+      "sha256": "4870a4ee1afa676996520d89d84cd985b21fcdf7bec1a5da8a73244ab35f110e"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/adapter_model.safetensors",
+      "bytes": 73911112,
+      "sha256": "bb291c3a3fbbabaeba7e8f862f58a5865937738b1b97324a9a82c49225acdf2f"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/chat_template.jinja",
+      "bytes": 2507,
+      "sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/experiment.json",
+      "bytes": 29983,
+      "sha256": "741c38b3d95320da6a38e3b62cede4b6f2a96fd445fee6a784cad8937f35e60a"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/reload_reference.pt",
+      "bytes": 609832,
+      "sha256": "8d0151593864f91bb37d22fd76eef06c909b933cda3b2ee414c115542589bbcc"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/tokenizer.json",
+      "bytes": 11421892,
+      "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/tokenizer_config.json",
+      "bytes": 663,
+      "sha256": "423948d48cf1eeaed92cd7bc2aa4675dea7a8b520d2379f42e92de055e0170ff"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/trainer_state.json",
+      "bytes": 27502,
+      "sha256": "fc47397ddde631e6423002054d098522a77efd81ac962bbbe7228568796eba01"
+    },
+    {
+      "path": "checkpoints/cloud/qwen-1.5b-32k-61871419/training_args.bin",
+      "bytes": 5329,
+      "sha256": "dee18e132c7d73f342ba49ff3ca55c21bf2987d8a1fc0431e2f487bdd848aacf"
+    }
+  ],
+  "scope": "Only top-level final 1.5B adapter files restored; base model is the existing pinned local snapshot"
+}

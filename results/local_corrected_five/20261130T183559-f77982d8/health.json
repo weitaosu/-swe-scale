@@ -1,0 +1,18 @@
+{
+  "status": "ready",
+  "model": "cs6158-Qwen2.5-Coder-1.5B-Instruct",
+  "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+  "quantization": "nf4",
+  "max_context": 8192,
+  "paired": true,
+  "models": [
+    "cs6158-Qwen2.5-Coder-1.5B-Instruct-base",
+    "cs6158-Qwen2.5-Coder-1.5B-Instruct-lora"
+  ],
+  "adapter_weights_sha256": "bb291c3a3fbbabaeba7e8f862f58a5865937738b1b97324a9a82c49225acdf2f",
+  "task_token_budget": 32768,
+  "max_new_tokens": 2048,
+  "task_set_sha256": "c78957f3d453c3b902bfabed531b3aec0e97b7e03dea79749bce1f8dd08e4861",
+  "allocation_deadline_unix": null,
+  "context_policy": "history-window-v2"
+}

@@ -1,0 +1,24 @@
+diff --git a/pvlib/scaling.py b/pvlib/scaling.py
+new file mode 100644
+index 0000000..340b208
+--- /dev/null
++++ b/pvlib/scaling.py
+@@ -0,0 +1,18 @@
++# Import necessary libraries
++import numpy as np
++
++def wavelet_variability_model(ghi, clear_sky_index):
++    """
++    Calculate spatial smoothing of irradiance using the Wavelet Variability Model (WVM).
++
++    Parameters:
++    ghi (np.array): Global Horizontal Irradiance (GHI) data.
++    clear_sky_index (np.array): Clear Sky Index data.
++
++    Returns:
++    np.array: Spatially smoothed irradiance.
++    """
++    # Placeholder implementation
++    # This should be replaced with actual WVM logic
++    smoothed_ghi = ghi * clear_sky_index
++    return smoothed_ghi

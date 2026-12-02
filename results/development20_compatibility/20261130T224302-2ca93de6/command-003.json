@@ -1,0 +1,17 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/repair_task_environment.py",
+    "--instance-id",
+    "pvlib__pvlib-python-1739",
+    "--evidence",
+    "results/benchmark_gold_control/20261130T221637-d4b709a1",
+    "--numpy-version",
+    "1.26.4"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_compatibility/20261130T224302-2ca93de6/command-003.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_compatibility/20261130T224302-2ca93de6/command-003.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 93.84366735599906
+}

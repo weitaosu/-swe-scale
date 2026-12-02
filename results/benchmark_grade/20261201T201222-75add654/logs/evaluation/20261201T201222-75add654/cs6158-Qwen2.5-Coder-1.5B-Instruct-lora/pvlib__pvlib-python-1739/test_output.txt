@@ -1,0 +1,817 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pvlib/iotools/pvgis.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit ae52a229e033fcd4dccbc4c615ad28f863f6054a
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:27:40 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 909f86dc67eddc88154c9e7bff73fd9d6bfe2e4d
+diff --git a/pvlib/iotools/pvgis.py b/pvlib/iotools/pvgis.py
+index edfb28c..18c75b3 100644
+--- a/pvlib/iotools/pvgis.py
++++ b/pvlib/iotools/pvgis.py
+@@ -76,7 +76,7 @@ def get_pvgis_hourly(latitude, longitude, start=None, end=None,
+         Otherwise only global irradiance is returned.
+     surface_tilt: float, default: 0
+         Tilt angle from horizontal plane. Ignored for two-axis tracking.
+-    surface_azimuth: float, default: 0
++    surface_azimuth: float, default: 180
+         Orientation (azimuth angle) of the (fixed) plane. 0=south, 90=west,
+         -90: east. Ignored for tracking systems.
+     usehorizon: bool, default: True
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e '.[all]'
+Obtaining file:///testbed
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: numpy>=1.16.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.26.4)
+Requirement already satisfied: pandas>=0.25.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.2.3)
+Requirement already satisfied: pytz in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (2024.1)
+Requirement already satisfied: requests in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.32.3)
+Requirement already satisfied: scipy>=1.4.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.13.1)
+Requirement already satisfied: h5py in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.13.0)
+Requirement already satisfied: cftime>=1.1.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.6.4.post1)
+Requirement already satisfied: cython in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.0.12)
+Requirement already satisfied: docutils==0.15.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.15.2)
+Requirement already satisfied: ephem in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.2)
+Requirement already satisfied: ipython in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (8.18.1)
+Requirement already satisfied: matplotlib in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.9.4)
+Requirement already satisfied: netcdf4 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.7.2)
+Requirement already satisfied: nrel-pysam in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (7.0.0)
+Requirement already satisfied: numba in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.60.0)
+Requirement already satisfied: pillow in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (11.2.1)
+Requirement already satisfied: pvfactors in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.5.2)
+Requirement already satisfied: pydata-sphinx-theme==0.8.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.8.1)
+Requirement already satisfied: pytest in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (8.3.5)
+Requirement already satisfied: pytest-cov in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (6.1.1)
+Requirement already satisfied: pytest-mock in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.14.0)
+Requirement already satisfied: pytest-remotedata in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.4.1)
+Requirement already satisfied: pytest-rerunfailures in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (15.0)
+Requirement already satisfied: pytest-timeout in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.4.0)
+Requirement already satisfied: requests-mock in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.12.1)
+Requirement already satisfied: siphon in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.9)
+Requirement already satisfied: sphinx==4.5.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.5.0)
+Requirement already satisfied: sphinx-gallery in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.16.0)
+Requirement already satisfied: sphinx-toggleprompt>=0.0.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.5.2)
+Requirement already satisfied: statsmodels in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.14.4)
+Requirement already satisfied: beautifulsoup4 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pydata-sphinx-theme==0.8.1->pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.13.4)
+Requirement already satisfied: packaging in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pydata-sphinx-theme==0.8.1->pvlib==0.9.6.dev11+gae52a229e.d20261201) (25.0)
+Requirement already satisfied: sphinxcontrib-applehelp in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.0.0)
+Requirement already satisfied: sphinxcontrib-devhelp in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.0.0)
+Requirement already satisfied: sphinxcontrib-jsmath in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.0.1)
+Requirement already satisfied: sphinxcontrib-htmlhelp>=2.0.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.1.0)
+Requirement already satisfied: sphinxcontrib-serializinghtml>=1.1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.0.0)
+Requirement already satisfied: sphinxcontrib-qthelp in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.0.0)
+Requirement already satisfied: Jinja2>=2.3 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.1.6)
+Requirement already satisfied: Pygments>=2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.19.1)
+Requirement already satisfied: snowballstemmer>=1.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.2.0)
+Requirement already satisfied: babel>=1.3 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.17.0)
+Requirement already satisfied: alabaster<0.8,>=0.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.7.16)
+Requirement already satisfied: imagesize in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.4.1)
+Requirement already satisfied: importlib-metadata>=4.4 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (8.7.0)
+Requirement already satisfied: zipp>=3.20 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from importlib-metadata>=4.4->sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.21.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from Jinja2>=2.3->sphinx==4.5.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.0.2)
+Requirement already satisfied: python-dateutil>=2.8.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pandas>=0.25.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.9.0.post0)
+Requirement already satisfied: tzdata>=2022.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pandas>=0.25.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2025.2)
+Requirement already satisfied: six>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from python-dateutil>=2.8.2->pandas>=0.25.0->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.17.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.4.2)
+Requirement already satisfied: idna<4,>=2.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.4.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from requests->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2025.4.26)
+Requirement already satisfied: soupsieve>1.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from beautifulsoup4->pydata-sphinx-theme==0.8.1->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.7)
+Requirement already satisfied: typing-extensions>=4.0.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from beautifulsoup4->pydata-sphinx-theme==0.8.1->pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.13.2)
+Requirement already satisfied: decorator in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (5.2.1)
+Requirement already satisfied: jedi>=0.16 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.19.2)
+Requirement already satisfied: matplotlib-inline in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.1.7)
+Requirement already satisfied: prompt-toolkit<3.1.0,>=3.0.41 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.0.51)
+Requirement already satisfied: stack-data in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.6.3)
+Requirement already satisfied: traitlets>=5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (5.14.3)
+Requirement already satisfied: exceptiongroup in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.2.2)
+Requirement already satisfied: pexpect>4.3 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.9.0)
+Requirement already satisfied: wcwidth in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from prompt-toolkit<3.1.0,>=3.0.41->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.2.13)
+Requirement already satisfied: parso<0.9.0,>=0.8.4 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from jedi>=0.16->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.8.4)
+Requirement already satisfied: ptyprocess>=0.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pexpect>4.3->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.7.0)
+Requirement already satisfied: contourpy>=1.0.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.3.0)
+Requirement already satisfied: cycler>=0.10 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.12.1)
+Requirement already satisfied: fonttools>=4.22.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (4.57.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.4.7)
+Requirement already satisfied: pyparsing>=2.3.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.2.3)
+Requirement already satisfied: importlib-resources>=3.2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from matplotlib->pvlib==0.9.6.dev11+gae52a229e.d20261201) (6.5.2)
+Requirement already satisfied: llvmlite<0.44,>=0.43.0dev0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from numba->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.43.0)
+Requirement already satisfied: shapely<2,>=1.6.4.post2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvfactors->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.8.5.post1)
+Requirement already satisfied: future in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pvfactors->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.0.0)
+Requirement already satisfied: iniconfig in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.1.0)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.5.0)
+Requirement already satisfied: tomli>=1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.2.1)
+Requirement already satisfied: coverage>=7.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from coverage[toml]>=7.5->pytest-cov->pvlib==0.9.6.dev11+gae52a229e.d20261201) (7.8.0)
+Requirement already satisfied: protobuf>=3.0.0a3 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from siphon->pvlib==0.9.6.dev11+gae52a229e.d20261201) (6.31.0rc2)
+Requirement already satisfied: executing>=1.2.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from stack-data->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (2.2.0)
+Requirement already satisfied: asttokens>=2.1.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from stack-data->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (3.0.0)
+Requirement already satisfied: pure-eval in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from stack-data->ipython->pvlib==0.9.6.dev11+gae52a229e.d20261201) (0.2.3)
+Requirement already satisfied: patsy>=0.5.6 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from statsmodels->pvlib==0.9.6.dev11+gae52a229e.d20261201) (1.0.1)
+Building wheels for collected packages: pvlib
+  Building editable for pvlib (pyproject.toml): started
+  Building editable for pvlib (pyproject.toml): finished with status 'done'
+  Created wheel for pvlib: filename=pvlib-0.9.6.dev11+gae52a229e.d20261201-0.editable-py3-none-any.whl size=6201 sha256=96be5d0f807fd2f93ee7961c1a1fde9864bc3c88e903d47347b3501032fd8526
+  Stored in directory: /tmp/pip-ephem-wheel-cache-98wj5ghc/wheels/7d/66/67/70d1ee2124ccf21d601c352e25cdca10f611f7c8b3f9ffb9e4
+Successfully built pvlib
+Installing collected packages: pvlib
+  Attempting uninstall: pvlib
+    Found existing installation: pvlib 0.9.6.dev10+g909f86d
+    Uninstalling pvlib-0.9.6.dev10+g909f86d:
+      Successfully uninstalled pvlib-0.9.6.dev10+g909f86d
+Successfully installed pvlib-0.9.6.dev11+gae52a229e.d20261201
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 909f86dc67eddc88154c9e7bff73fd9d6bfe2e4d pvlib/tests/iotools/test_pvgis.py
+Updated 0 paths from a1f14b5
++ git apply -v -
+Checking patch pvlib/tests/iotools/test_pvgis.py...
+Applied patch pvlib/tests/iotools/test_pvgis.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA pvlib/tests/iotools/test_pvgis.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-8.3.5, pluggy-1.5.0
+rootdir: /testbed
+configfile: pyproject.toml
+plugins: anyio-4.9.0, remotedata-0.4.1, rerunfailures-15.0, timeout-2.4.0, requests-mock-1.12.1, cov-6.1.1, mock-3.14.0
+collected 27 items
+
+pvlib/tests/iotools/test_pvgis.py .....FFFFF...ssssssss......            [100%]
+
+=================================== FAILURES ===================================
+_ test_get_pvgis_hourly[testfile0-expected_radiation_csv-args0-False-https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016] _
+
+requests_mock = <requests_mock.mocker.Mocker object at 0x7f848b82f850>
+testfile = PosixPath('/testbed/pvlib/data/pvgis_hourly_Timeseries_45.000_8.000_SA_30deg_0deg_2016_2016.csv')
+expected_name = 'expected_radiation_csv'
+args = {'components': True, 'end': 2016, 'outputformat': 'csv', 'pvcalculation': False, ...}
+map_variables = False
+url_test = 'https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016'
+request = <FixtureRequest for <Function test_get_pvgis_hourly[testfile0-expected_radiation_csv-args0-False-https://re.jrc.ec.eur...echchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016]>>
+
+    @pytest.mark.parametrize('testfile,expected_name,args,map_variables,url_test', [  # noqa: E501
+        (testfile_radiation_csv, 'expected_radiation_csv',
+         args_radiation_csv, False, url_hourly_radiation_csv),
+        (testfile_radiation_csv, 'expected_radiation_csv_mapped',
+         args_radiation_csv, True, url_hourly_radiation_csv),
+        (testfile_pv_json, 'expected_pv_json', args_pv_json, False, url_pv_json),
+        (testfile_pv_json, 'expected_pv_json_mapped', args_pv_json, True,
+         url_pv_json)])
+    def test_get_pvgis_hourly(requests_mock, testfile, expected_name, args,
+                              map_variables, url_test, request):
+        """Test that get_pvgis_hourly generates the correct URI request and that
+        _parse_pvgis_hourly_json and _parse_pvgis_hourly_csv is called correctly"""
+        # Open local test file containing McClear monthly data
+        with open(testfile, 'r') as test_file:
+            mock_response = test_file.read()
+        # Specify the full URI of a specific example, this ensures that all of the
+        # inputs are passing on correctly
+        requests_mock.get(url_test, text=mock_response)
+        # Make API call - an error is raised if requested URI does not match
+>       out, inputs, metadata = get_pvgis_hourly(
+            latitude=45, longitude=8, map_variables=map_variables, **args)
+
+pvlib/tests/iotools/test_pvgis.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pvlib/iotools/pvgis.py:214: in get_pvgis_hourly
+    res = requests.get(url + 'seriescalc', params=params, timeout=timeout)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:73: in get
+    return request("get", url, params=params, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:59: in request
+    return session.request(method=method, url=url, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:589: in request
+    resp = self.send(prep, **send_kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/mocker.py:185: in _fake_send
+    return _original_send(session, request, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:703: in send
+    r = adapter.send(request, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <requests_mock.adapter.Adapter object at 0x7f848b82ffd0>
+request = <requests_mock.request._RequestObjectProxy object at 0x7f848b8676a0>
+kwargs = {'cert': None, 'proxies': OrderedDict(), 'stream': False, 'timeout': 30, ...}
+matcher = <requests_mock.adapter._Matcher object at 0x7f848b867ac0>, resp = None
+
+    def send(self, request, **kwargs):
+        request = _RequestObjectProxy(request,
+                                      case_sensitive=self._case_sensitive,
+                                      **kwargs)
+        self._add_to_history(request)
+    
+        for matcher in reversed(self._matchers):
+            try:
+                resp = matcher(request)
+            except Exception:
+                request._matcher = weakref.ref(matcher)
+                raise
+    
+            if resp is not None:
+                request._matcher = weakref.ref(matcher)
+                resp.connection = self
+                logger.debug('{} {} {}'.format(request._request.method,
+                                               request._request.url,
+                                               resp.status_code))
+                return resp
+    
+>       raise exceptions.NoMockAddress(request)
+E       requests_mock.exceptions.NoMockAddress: No mock address: GET https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=180&pvcalculation=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&usehorizon=0&optimalangles=0&optimalinclination=0&loss=0&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016
+
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/adapter.py:261: NoMockAddress
+_ test_get_pvgis_hourly[testfile1-expected_radiation_csv_mapped-args1-True-https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016] _
+
+requests_mock = <requests_mock.mocker.Mocker object at 0x7f8487136d60>
+testfile = PosixPath('/testbed/pvlib/data/pvgis_hourly_Timeseries_45.000_8.000_SA_30deg_0deg_2016_2016.csv')
+expected_name = 'expected_radiation_csv_mapped'
+args = {'components': True, 'end': 2016, 'outputformat': 'csv', 'pvcalculation': False, ...}
+map_variables = True
+url_test = 'https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016'
+request = <FixtureRequest for <Function test_get_pvgis_hourly[testfile1-expected_radiation_csv_mapped-args1-True-https://re.jrc....echchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016]>>
+
+    @pytest.mark.parametrize('testfile,expected_name,args,map_variables,url_test', [  # noqa: E501
+        (testfile_radiation_csv, 'expected_radiation_csv',
+         args_radiation_csv, False, url_hourly_radiation_csv),
+        (testfile_radiation_csv, 'expected_radiation_csv_mapped',
+         args_radiation_csv, True, url_hourly_radiation_csv),
+        (testfile_pv_json, 'expected_pv_json', args_pv_json, False, url_pv_json),
+        (testfile_pv_json, 'expected_pv_json_mapped', args_pv_json, True,
+         url_pv_json)])
+    def test_get_pvgis_hourly(requests_mock, testfile, expected_name, args,
+                              map_variables, url_test, request):
+        """Test that get_pvgis_hourly generates the correct URI request and that
+        _parse_pvgis_hourly_json and _parse_pvgis_hourly_csv is called correctly"""
+        # Open local test file containing McClear monthly data
+        with open(testfile, 'r') as test_file:
+            mock_response = test_file.read()
+        # Specify the full URI of a specific example, this ensures that all of the
+        # inputs are passing on correctly
+        requests_mock.get(url_test, text=mock_response)
+        # Make API call - an error is raised if requested URI does not match
+>       out, inputs, metadata = get_pvgis_hourly(
+            latitude=45, longitude=8, map_variables=map_variables, **args)
+
+pvlib/tests/iotools/test_pvgis.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pvlib/iotools/pvgis.py:214: in get_pvgis_hourly
+    res = requests.get(url + 'seriescalc', params=params, timeout=timeout)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:73: in get
+    return request("get", url, params=params, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:59: in request
+    return session.request(method=method, url=url, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:589: in request
+    resp = self.send(prep, **send_kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/mocker.py:185: in _fake_send
+    return _original_send(session, request, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:703: in send
+    r = adapter.send(request, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <requests_mock.adapter.Adapter object at 0x7f8487136e20>
+request = <requests_mock.request._RequestObjectProxy object at 0x7f84871364f0>
+kwargs = {'cert': None, 'proxies': OrderedDict(), 'stream': False, 'timeout': 30, ...}
+matcher = <requests_mock.adapter._Matcher object at 0x7f8487136d90>, resp = None
+
+    def send(self, request, **kwargs):
+        request = _RequestObjectProxy(request,
+                                      case_sensitive=self._case_sensitive,
+                                      **kwargs)
+        self._add_to_history(request)
+    
+        for matcher in reversed(self._matchers):
+            try:
+                resp = matcher(request)
+            except Exception:
+                request._matcher = weakref.ref(matcher)
+                raise
+    
+            if resp is not None:
+                request._matcher = weakref.ref(matcher)
+                resp.connection = self
+                logger.debug('{} {} {}'.format(request._request.method,
+                                               request._request.url,
+                                               resp.status_code))
+                return resp
+    
+>       raise exceptions.NoMockAddress(request)
+E       requests_mock.exceptions.NoMockAddress: No mock address: GET https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=180&pvcalculation=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&usehorizon=0&optimalangles=0&optimalinclination=0&loss=0&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016
+
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/adapter.py:261: NoMockAddress
+_ test_get_pvgis_hourly[testfile2-expected_pv_json-args2-False-https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1] _
+
+requests_mock = <requests_mock.mocker.Mocker object at 0x7f8486dc0790>
+testfile = PosixPath('/testbed/pvlib/data/pvgis_hourly_Timeseries_45.000_8.000_SA2_10kWp_CIS_5_2a_2013_2014.json')
+expected_name = 'expected_pv_json'
+args = {'components': False, 'end': Timestamp('2014-05-01 00:00:00'), 'loss': 5, 'optimalangles': True, ...}
+map_variables = False
+url_test = 'https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mou...&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1'
+request = <FixtureRequest for <Function test_get_pvgis_hourly[testfile2-expected_pv_json-args2-False-https://re.jrc.ec.europa.eu...sehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1]>>
+
+    @pytest.mark.parametrize('testfile,expected_name,args,map_variables,url_test', [  # noqa: E501
+        (testfile_radiation_csv, 'expected_radiation_csv',
+         args_radiation_csv, False, url_hourly_radiation_csv),
+        (testfile_radiation_csv, 'expected_radiation_csv_mapped',
+         args_radiation_csv, True, url_hourly_radiation_csv),
+        (testfile_pv_json, 'expected_pv_json', args_pv_json, False, url_pv_json),
+        (testfile_pv_json, 'expected_pv_json_mapped', args_pv_json, True,
+         url_pv_json)])
+    def test_get_pvgis_hourly(requests_mock, testfile, expected_name, args,
+                              map_variables, url_test, request):
+        """Test that get_pvgis_hourly generates the correct URI request and that
+        _parse_pvgis_hourly_json and _parse_pvgis_hourly_csv is called correctly"""
+        # Open local test file containing McClear monthly data
+        with open(testfile, 'r') as test_file:
+            mock_response = test_file.read()
+        # Specify the full URI of a specific example, this ensures that all of the
+        # inputs are passing on correctly
+        requests_mock.get(url_test, text=mock_response)
+        # Make API call - an error is raised if requested URI does not match
+>       out, inputs, metadata = get_pvgis_hourly(
+            latitude=45, longitude=8, map_variables=map_variables, **args)
+
+pvlib/tests/iotools/test_pvgis.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pvlib/iotools/pvgis.py:214: in get_pvgis_hourly
+    res = requests.get(url + 'seriescalc', params=params, timeout=timeout)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:73: in get
+    return request("get", url, params=params, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:59: in request
+    return session.request(method=method, url=url, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:589: in request
+    resp = self.send(prep, **send_kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/mocker.py:185: in _fake_send
+    return _original_send(session, request, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:703: in send
+    r = adapter.send(request, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <requests_mock.adapter.Adapter object at 0x7f8486dc07f0>
+request = <requests_mock.request._RequestObjectProxy object at 0x7f8486dc0f10>
+kwargs = {'cert': None, 'proxies': OrderedDict(), 'stream': False, 'timeout': 30, ...}
+matcher = <requests_mock.adapter._Matcher object at 0x7f8486dc0760>, resp = None
+
+    def send(self, request, **kwargs):
+        request = _RequestObjectProxy(request,
+                                      case_sensitive=self._case_sensitive,
+                                      **kwargs)
+        self._add_to_history(request)
+    
+        for matcher in reversed(self._matchers):
+            try:
+                resp = matcher(request)
+            except Exception:
+                request._matcher = weakref.ref(matcher)
+                raise
+    
+            if resp is not None:
+                request._matcher = weakref.ref(matcher)
+                resp.connection = self
+                logger.debug('{} {} {}'.format(request._request.method,
+                                               request._request.url,
+                                               resp.status_code))
+                return resp
+    
+>       raise exceptions.NoMockAddress(request)
+E       requests_mock.exceptions.NoMockAddress: No mock address: GET https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=180&pvcalculation=1&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&optimalangles=1&optimalinclination=0&loss=5&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&peakpower=10
+
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/adapter.py:261: NoMockAddress
+_ test_get_pvgis_hourly[testfile3-expected_pv_json_mapped-args3-True-https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1] _
+
+requests_mock = <requests_mock.mocker.Mocker object at 0x7f84870bed30>
+testfile = PosixPath('/testbed/pvlib/data/pvgis_hourly_Timeseries_45.000_8.000_SA2_10kWp_CIS_5_2a_2013_2014.json')
+expected_name = 'expected_pv_json_mapped'
+args = {'components': False, 'end': Timestamp('2014-05-01 00:00:00'), 'loss': 5, 'optimalangles': True, ...}
+map_variables = True
+url_test = 'https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mou...&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1'
+request = <FixtureRequest for <Function test_get_pvgis_hourly[testfile3-expected_pv_json_mapped-args3-True-https://re.jrc.ec.eur...sehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1]>>
+
+    @pytest.mark.parametrize('testfile,expected_name,args,map_variables,url_test', [  # noqa: E501
+        (testfile_radiation_csv, 'expected_radiation_csv',
+         args_radiation_csv, False, url_hourly_radiation_csv),
+        (testfile_radiation_csv, 'expected_radiation_csv_mapped',
+         args_radiation_csv, True, url_hourly_radiation_csv),
+        (testfile_pv_json, 'expected_pv_json', args_pv_json, False, url_pv_json),
+        (testfile_pv_json, 'expected_pv_json_mapped', args_pv_json, True,
+         url_pv_json)])
+    def test_get_pvgis_hourly(requests_mock, testfile, expected_name, args,
+                              map_variables, url_test, request):
+        """Test that get_pvgis_hourly generates the correct URI request and that
+        _parse_pvgis_hourly_json and _parse_pvgis_hourly_csv is called correctly"""
+        # Open local test file containing McClear monthly data
+        with open(testfile, 'r') as test_file:
+            mock_response = test_file.read()
+        # Specify the full URI of a specific example, this ensures that all of the
+        # inputs are passing on correctly
+        requests_mock.get(url_test, text=mock_response)
+        # Make API call - an error is raised if requested URI does not match
+>       out, inputs, metadata = get_pvgis_hourly(
+            latitude=45, longitude=8, map_variables=map_variables, **args)
+
+pvlib/tests/iotools/test_pvgis.py:245: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pvlib/iotools/pvgis.py:214: in get_pvgis_hourly
+    res = requests.get(url + 'seriescalc', params=params, timeout=timeout)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:73: in get
+    return request("get", url, params=params, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:59: in request
+    return session.request(method=method, url=url, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:589: in request
+    resp = self.send(prep, **send_kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/mocker.py:185: in _fake_send
+    return _original_send(session, request, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:703: in send
+    r = adapter.send(request, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <requests_mock.adapter.Adapter object at 0x7f84870bed00>
+request = <requests_mock.request._RequestObjectProxy object at 0x7f84870be970>
+kwargs = {'cert': None, 'proxies': OrderedDict(), 'stream': False, 'timeout': 30, ...}
+matcher = <requests_mock.adapter._Matcher object at 0x7f84870be610>, resp = None
+
+    def send(self, request, **kwargs):
+        request = _RequestObjectProxy(request,
+                                      case_sensitive=self._case_sensitive,
+                                      **kwargs)
+        self._add_to_history(request)
+    
+        for matcher in reversed(self._matchers):
+            try:
+                resp = matcher(request)
+            except Exception:
+                request._matcher = weakref.ref(matcher)
+                raise
+    
+            if resp is not None:
+                request._matcher = weakref.ref(matcher)
+                resp.connection = self
+                logger.debug('{} {} {}'.format(request._request.method,
+                                               request._request.url,
+                                               resp.status_code))
+                return resp
+    
+>       raise exceptions.NoMockAddress(request)
+E       requests_mock.exceptions.NoMockAddress: No mock address: GET https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=180&pvcalculation=1&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&optimalangles=1&optimalinclination=0&loss=5&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&peakpower=10
+
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/adapter.py:261: NoMockAddress
+____________________ test_get_pvgis_hourly_bad_status_code _____________________
+
+requests_mock = <requests_mock.mocker.Mocker object at 0x7f84877c7b20>
+
+    def test_get_pvgis_hourly_bad_status_code(requests_mock):
+        # Test if a HTTPError is raised if a bad request is returned
+        requests_mock.get(url_pv_json, status_code=400)
+        with pytest.raises(requests.HTTPError):
+>           get_pvgis_hourly(latitude=45, longitude=8, **args_pv_json)
+
+pvlib/tests/iotools/test_pvgis.py:257: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pvlib/iotools/pvgis.py:214: in get_pvgis_hourly
+    res = requests.get(url + 'seriescalc', params=params, timeout=timeout)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:73: in get
+    return request("get", url, params=params, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/api.py:59: in request
+    return session.request(method=method, url=url, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:589: in request
+    resp = self.send(prep, **send_kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/mocker.py:185: in _fake_send
+    return _original_send(session, request, **kwargs)
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests/sessions.py:703: in send
+    r = adapter.send(request, **kwargs)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <requests_mock.adapter.Adapter object at 0x7f84877c7b50>
+request = <requests_mock.request._RequestObjectProxy object at 0x7f84877c7340>
+kwargs = {'cert': None, 'proxies': OrderedDict(), 'stream': False, 'timeout': 30, ...}
+matcher = <requests_mock.adapter._Matcher object at 0x7f84877c7d60>, resp = None
+
+    def send(self, request, **kwargs):
+        request = _RequestObjectProxy(request,
+                                      case_sensitive=self._case_sensitive,
+                                      **kwargs)
+        self._add_to_history(request)
+    
+        for matcher in reversed(self._matchers):
+            try:
+                resp = matcher(request)
+            except Exception:
+                request._matcher = weakref.ref(matcher)
+                raise
+    
+            if resp is not None:
+                request._matcher = weakref.ref(matcher)
+                resp.connection = self
+                logger.debug('{} {} {}'.format(request._request.method,
+                                               request._request.url,
+                                               resp.status_code))
+                return resp
+    
+>       raise exceptions.NoMockAddress(request)
+E       requests_mock.exceptions.NoMockAddress: No mock address: GET https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=180&pvcalculation=1&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&optimalangles=1&optimalinclination=0&loss=5&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&peakpower=10
+
+/opt/miniconda3/envs/testbed/lib/python3.9/site-packages/requests_mock/adapter.py:261: NoMockAddress
+=============================== warnings summary ===============================
+pvlib/tests/conftest.py:7
+  /testbed/pvlib/tests/conftest.py:7: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+    from pkg_resources import parse_version
+
+../opt/miniconda3/envs/testbed/lib/python3.9/site-packages/pkg_resources/__init__.py:3144
+  /opt/miniconda3/envs/testbed/lib/python3.9/site-packages/pkg_resources/__init__.py:3144: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('sphinxcontrib')`.
+  Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+    declare_namespace(pkg)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly[testfile0-expected_radiation_csv-metadata_exp0-inputs_exp0-False-None]
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly[testfile1-expected_radiation_csv_mapped-metadata_exp1-inputs_exp1-True-csv]
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly[testfile2-expected_pv_json-metadata_exp2-inputs_exp2-False-None]
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly[testfile3-expected_pv_json_mapped-metadata_exp3-inputs_exp3-True-json]
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly_bad_extension
+PASSED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly_bad_outputformat
+PASSED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly_additional_inputs
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_hourly_empty_file
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_map_variables
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_json
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_epw
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_csv
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_basic
+PASSED pvlib/tests/iotools/test_pvgis.py::test_read_pvgis_tmy_exception
+SKIPPED [8] ../opt/miniconda3/envs/testbed/lib/python3.9/site-packages/pytest_remotedata/plugin.py:81: need --remote-data option to run
+FAILED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly[testfile0-expected_radiation_csv-args0-False-https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016]
+FAILED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly[testfile1-expected_radiation_csv_mapped-args1-True-https://re.jrc.ec.europa.eu/api/seriescalc?lat=45&lon=8&outputformat=csv&angle=30&aspect=0&usehorizon=0&pvtechchoice=crystSi&mountingplace=free&trackingtype=0&components=1&raddatabase=PVGIS-SARAH&startyear=2016&endyear=2016]
+FAILED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly[testfile2-expected_pv_json-args2-False-https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1]
+FAILED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly[testfile3-expected_pv_json_mapped-args3-True-https://re.jrc.ec.europa.eu/api/v5_2/seriescalc?lat=45&lon=8&outputformat=json&angle=30&aspect=0&pvtechchoice=CIS&mountingplace=free&trackingtype=2&components=0&usehorizon=1&raddatabase=PVGIS-SARAH2&startyear=2013&endyear=2014&pvcalculation=1&peakpower=10&loss=5&optimalangles=1]
+FAILED pvlib/tests/iotools/test_pvgis.py::test_get_pvgis_hourly_bad_status_code
+============= 5 failed, 14 passed, 8 skipped, 2 warnings in 0.48s ==============
+>>>>> Test Exit Code: 1
++ SWEBENCH_TEST_EXIT_CODE=1
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 1'
++ git checkout 909f86dc67eddc88154c9e7bff73fd9d6bfe2e4d pvlib/tests/iotools/test_pvgis.py
+Updated 1 path from a1f14b5

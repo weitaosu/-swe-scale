@@ -1,0 +1,24 @@
+{
+  "run_id": "20261202T080950-d7ad9f99",
+  "stage": "development20_review_checks",
+  "started_at": "2026-12-02T08:09:50.406153+00:00",
+  "status": "passed",
+  "config": {
+    "report": "results/development20_detailed_review/20261202T075052-3d63dc3a/report.md"
+  },
+  "config_sha256": "f5d672642197f2e8a708786ee931b1953aca09f27336b8ee322a62611917a4f4",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "-"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 358493,
+  "parent_pid": 358492,
+  "condition_id": null,
+  "source_snapshot_sha256": "9b21f4f76f9351cb99af33cec0a33389fa0d4e4999ba41cd62fbcb233984e412",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T08:09:51.598953+00:00",
+  "elapsed_seconds": 0.2864430440022261
+}

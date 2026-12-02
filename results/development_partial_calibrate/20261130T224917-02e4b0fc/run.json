@@ -1,0 +1,29 @@
+{
+  "run_id": "20261130T224917-02e4b0fc",
+  "stage": "development_partial_calibrate",
+  "started_at": "2026-11-30T22:49:17.727073+00:00",
+  "status": "passed",
+  "config": {
+    "command": "calibrate",
+    "prepared": "results/partial_v1_15b/development20/tasks/pylint-dev__astroid-1903/prepared.json",
+    "baseline": null
+  },
+  "config_sha256": "c30097febf0067eafa2e438b77562a7a659cf68b8677f5e49f3fa40ad84363bd",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/partial_report.py",
+    "calibrate",
+    "--prepared",
+    "results/partial_v1_15b/development20/tasks/pylint-dev__astroid-1903/prepared.json"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 174820,
+  "parent_pid": 173116,
+  "condition_id": null,
+  "source_snapshot_sha256": "758f65c22349914a38139a00895805b2405580b6bd44398318d2218a885066d7",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:49:56.753576+00:00",
+  "elapsed_seconds": 37.46401125200282
+}

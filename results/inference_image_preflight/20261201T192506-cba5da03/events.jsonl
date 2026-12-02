@@ -1,0 +1,2 @@
+{"time": "2026-12-01T19:25:07.759468+00:00", "event": "run_started", "config": {"suite": "development20"}}
+{"time": "2026-12-01T19:25:08.237148+00:00", "event": "run_finished", "status": "failed", "error": {"type": "ValueError", "message": "Active runtime mapping differs from the prepared task: pvlib__pvlib-python-1048"}}

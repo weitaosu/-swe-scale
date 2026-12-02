@@ -1,0 +1,1 @@
+[{"instance_id": "example", "FAIL_TO_PASS": ["test_brain.py::test_uninferable[\\n", "test_config.py::test_inline[--"], "PASS_TO_PASS": ["test_brain.py::test_ok"]}]

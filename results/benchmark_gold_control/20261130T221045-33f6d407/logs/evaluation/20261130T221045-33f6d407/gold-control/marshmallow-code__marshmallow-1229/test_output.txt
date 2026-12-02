@@ -1,0 +1,545 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch dev
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/marshmallow/fields.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit 3c056707d9d78ce9b3cda1883213a912548f071a
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:07:46 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 456bacbbead4fa30a1a82892c9446ac9efb8055b
+diff --git a/src/marshmallow/fields.py b/src/marshmallow/fields.py
+index 2eec1256..103f5892 100644
+--- a/src/marshmallow/fields.py
++++ b/src/marshmallow/fields.py
+@@ -576,12 +576,18 @@ class List(Field):
+                 'The list elements must be a subclass or instance of '
+                 'marshmallow.base.FieldABC.',
+             )
++        if isinstance(self.container, Nested):
++            self.only = self.container.only
++            self.exclude = self.container.exclude
+ 
+     def _bind_to_schema(self, field_name, schema):
+         super()._bind_to_schema(field_name, schema)
+         self.container = copy.deepcopy(self.container)
+         self.container.parent = self
+         self.container.name = field_name
++        if isinstance(self.container, Nested):
++            self.container.only = self.only
++            self.container.exclude = self.exclude
+ 
+     def _serialize(self, value, attr, obj, **kwargs):
+         if value is None:
+@@ -656,10 +662,11 @@ class Tuple(Field):
+         super()._bind_to_schema(field_name, schema)
+         new_tuple_fields = []
+         for container in self.tuple_fields:
+-            new_container = copy.deepcopy(container)
+-            new_container.parent = self
+-            new_container.name = field_name
+-            new_tuple_fields.append(new_container)
++            container = copy.deepcopy(container)
++            container.parent = self
++            container.name = field_name
++            new_tuple_fields.append(container)
++
+         self.tuple_fields = new_tuple_fields
+ 
+     def _serialize(self, value, attr, obj, **kwargs):
+@@ -1288,6 +1295,9 @@ class Mapping(Field):
+                     '"values" must be a subclass or instance of '
+                     'marshmallow.base.FieldABC.',
+                 )
++            if isinstance(self.value_container, Nested):
++                self.only = self.value_container.only
++                self.exclude = self.value_container.exclude
+ 
+     def _bind_to_schema(self, field_name, schema):
+         super()._bind_to_schema(field_name, schema)
+@@ -1295,6 +1305,9 @@ class Mapping(Field):
+             self.value_container = copy.deepcopy(self.value_container)
+             self.value_container.parent = self
+             self.value_container.name = field_name
++        if isinstance(self.value_container, Nested):
++            self.value_container.only = self.only
++            self.value_container.exclude = self.exclude
+         if self.key_container:
+             self.key_container = copy.deepcopy(self.key_container)
+             self.key_container.parent = self
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e '.[dev]'
+Obtaining file:///testbed
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: python-dateutil>=2.7.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (2.9.0.post0)
+Requirement already satisfied: simplejson in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (3.20.1)
+Requirement already satisfied: pytest in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (8.3.5)
+Requirement already satisfied: pytz in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (2025.2)
+Requirement already satisfied: flake8==3.7.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (3.7.7)
+Requirement already satisfied: pre-commit==1.17.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (1.17.0)
+Requirement already satisfied: tox in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from marshmallow==3.0.0rc6) (4.25.0)
+Requirement already satisfied: entrypoints<0.4.0,>=0.3.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from flake8==3.7.7->marshmallow==3.0.0rc6) (0.3)
+Requirement already satisfied: pyflakes<2.2.0,>=2.1.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from flake8==3.7.7->marshmallow==3.0.0rc6) (2.1.1)
+Requirement already satisfied: pycodestyle<2.6.0,>=2.5.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from flake8==3.7.7->marshmallow==3.0.0rc6) (2.5.0)
+Requirement already satisfied: mccabe<0.7.0,>=0.6.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from flake8==3.7.7->marshmallow==3.0.0rc6) (0.6.1)
+Requirement already satisfied: aspy.yaml in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (1.3.0)
+Requirement already satisfied: cfgv>=2.0.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (3.4.0)
+Requirement already satisfied: identify>=1.0.0 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (2.6.10)
+Requirement already satisfied: importlib-metadata in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (8.7.0)
+Requirement already satisfied: nodeenv>=0.11.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (1.9.1)
+Requirement already satisfied: pyyaml in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (6.0.2)
+Requirement already satisfied: six in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (1.17.0)
+Requirement already satisfied: toml in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (0.10.2)
+Requirement already satisfied: virtualenv>=15.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pre-commit==1.17.0->marshmallow==3.0.0rc6) (20.31.1)
+Requirement already satisfied: distlib<1,>=0.3.7 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from virtualenv>=15.2->pre-commit==1.17.0->marshmallow==3.0.0rc6) (0.3.9)
+Requirement already satisfied: filelock<4,>=3.12.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from virtualenv>=15.2->pre-commit==1.17.0->marshmallow==3.0.0rc6) (3.18.0)
+Requirement already satisfied: platformdirs<5,>=3.9.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from virtualenv>=15.2->pre-commit==1.17.0->marshmallow==3.0.0rc6) (4.3.7)
+Requirement already satisfied: zipp>=3.20 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from importlib-metadata->pre-commit==1.17.0->marshmallow==3.0.0rc6) (3.21.0)
+Requirement already satisfied: exceptiongroup>=1.0.0rc8 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->marshmallow==3.0.0rc6) (1.2.2)
+Requirement already satisfied: iniconfig in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->marshmallow==3.0.0rc6) (2.1.0)
+Requirement already satisfied: packaging in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->marshmallow==3.0.0rc6) (25.0)
+Requirement already satisfied: pluggy<2,>=1.5 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->marshmallow==3.0.0rc6) (1.5.0)
+Requirement already satisfied: tomli>=1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from pytest->marshmallow==3.0.0rc6) (2.2.1)
+Requirement already satisfied: cachetools>=5.5.1 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from tox->marshmallow==3.0.0rc6) (5.5.2)
+Requirement already satisfied: chardet>=5.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from tox->marshmallow==3.0.0rc6) (5.2.0)
+Requirement already satisfied: colorama>=0.4.6 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from tox->marshmallow==3.0.0rc6) (0.4.6)
+Requirement already satisfied: pyproject-api>=1.8 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from tox->marshmallow==3.0.0rc6) (1.9.0)
+Requirement already satisfied: typing-extensions>=4.12.2 in /opt/miniconda3/envs/testbed/lib/python3.9/site-packages (from tox->marshmallow==3.0.0rc6) (4.13.2)
+Installing collected packages: marshmallow
+  Attempting uninstall: marshmallow
+    Found existing installation: marshmallow 3.0.0rc6
+    Uninstalling marshmallow-3.0.0rc6:
+      Successfully uninstalled marshmallow-3.0.0rc6
+  DEPRECATION: Legacy editable install of marshmallow[dev]==3.0.0rc6 from file:///testbed (setup.py develop) is deprecated. pip 25.3 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for marshmallow
+Successfully installed marshmallow
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 456bacbbead4fa30a1a82892c9446ac9efb8055b tests/test_fields.py
+Updated 0 paths from b0a5e91c
++ git apply -v -
+Checking patch tests/test_fields.py...
+Applied patch tests/test_fields.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA tests/test_fields.py
+============================= test session starts ==============================
+platform linux -- Python 3.9.21, pytest-8.3.5, pluggy-1.5.0 -- /opt/miniconda3/envs/testbed/bin/python
+cachedir: .pytest_cache
+rootdir: /testbed
+configfile: setup.cfg
+collecting ... collected 69 items
+
+tests/test_fields.py::test_field_aliases[Integer-Integer] PASSED         [  1%]
+tests/test_fields.py::test_field_aliases[String-String] PASSED           [  2%]
+tests/test_fields.py::test_field_aliases[Boolean-Boolean] PASSED         [  4%]
+tests/test_fields.py::test_field_aliases[Url-Url] PASSED                 [  5%]
+tests/test_fields.py::TestField::test_repr PASSED                        [  7%]
+tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed PASSED [  8%]
+tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field PASSED [ 10%]
+tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj PASSED [ 11%]
+tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set PASSED [ 13%]
+tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set PASSED [ 14%]
+tests/test_fields.py::TestField::test_number_fields_prohbits_boolean PASSED [ 15%]
+tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name PASSED [ 17%]
+tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none PASSED [ 18%]
+tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name PASSED [ 20%]
+tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name PASSED [ 21%]
+tests/test_fields.py::TestParentAndName::test_simple_field_root PASSED   [ 23%]
+tests/test_fields.py::TestParentAndName::test_list_field_inner_root PASSED [ 24%]
+tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root PASSED [ 26%]
+tests/test_fields.py::TestParentAndName::test_list_root_inheritance PASSED [ 27%]
+tests/test_fields.py::TestParentAndName::test_dict_root_inheritance PASSED [ 28%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String] PASSED [ 30%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer] PASSED [ 31%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean] PASSED [ 33%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float] PASSED [ 34%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number] PASSED [ 36%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime] PASSED [ 37%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[LocalDateTime] PASSED [ 39%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time] PASSED [ 40%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date] PASSED [ 42%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta] PASSED [ 43%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict] PASSED [ 44%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url] PASSED [ 46%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email] PASSED [ 47%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID] PASSED [ 49%]
+tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal] PASSED [ 50%]
+tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg PASSED [ 52%]
+tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages PASSED [ 53%]
+tests/test_fields.py::TestErrorMessages::test_fail PASSED                [ 55%]
+tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only] PASSED [ 56%]
+tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude] PASSED [ 57%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude] PASSED [ 59%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include] PASSED [ 60%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise] PASSED [ 62%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude] PASSED [ 63%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include] PASSED [ 65%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise] PASSED [ 66%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude] PASSED [ 68%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include] PASSED [ 69%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise] PASSED [ 71%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude] PASSED [ 72%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include] PASSED [ 73%]
+tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise] PASSED [ 75%]
+tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only] PASSED [ 76%]
+tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude] PASSED [ 78%]
+tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only] PASSED [ 79%]
+tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only] PASSED [ 81%]
+tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0] PASSED [ 82%]
+tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1] PASSED [ 84%]
+tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested PASSED [ 85%]
+tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only] PASSED [ 86%]
+tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only] PASSED [ 88%]
+tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested PASSED [ 89%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only] PASSED [ 91%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude] PASSED [ 92%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only] PASSED [ 94%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only] PASSED [ 95%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0] PASSED [ 97%]
+tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1] PASSED [ 98%]
+tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested PASSED [100%]
+
+=============================== warnings summary ===============================
+src/marshmallow/__init__.py:12
+  /testbed/src/marshmallow/__init__.py:12: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+    __version_info__ = tuple(LooseVersion(__version__).version)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_fields.py::test_field_aliases[Integer-Integer]
+PASSED tests/test_fields.py::test_field_aliases[String-String]
+PASSED tests/test_fields.py::test_field_aliases[Boolean-Boolean]
+PASSED tests/test_fields.py::test_field_aliases[Url-Url]
+PASSED tests/test_fields.py::TestField::test_repr
+PASSED tests/test_fields.py::TestField::test_error_raised_if_uncallable_validator_passed
+PASSED tests/test_fields.py::TestField::test_error_raised_if_missing_is_set_on_required_field
+PASSED tests/test_fields.py::TestField::test_custom_field_receives_attr_and_obj
+PASSED tests/test_fields.py::TestField::test_custom_field_receives_data_key_if_set
+PASSED tests/test_fields.py::TestField::test_custom_field_follows_data_key_if_set
+PASSED tests/test_fields.py::TestField::test_number_fields_prohbits_boolean
+PASSED tests/test_fields.py::TestParentAndName::test_simple_field_parent_and_name
+PASSED tests/test_fields.py::TestParentAndName::test_unbound_field_root_returns_none
+PASSED tests/test_fields.py::TestParentAndName::test_list_field_inner_parent_and_name
+PASSED tests/test_fields.py::TestParentAndName::test_tuple_field_inner_parent_and_name
+PASSED tests/test_fields.py::TestParentAndName::test_simple_field_root
+PASSED tests/test_fields.py::TestParentAndName::test_list_field_inner_root
+PASSED tests/test_fields.py::TestParentAndName::test_tuple_field_inner_root
+PASSED tests/test_fields.py::TestParentAndName::test_list_root_inheritance
+PASSED tests/test_fields.py::TestParentAndName::test_dict_root_inheritance
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[String]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Integer]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Boolean]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Float]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Number]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[DateTime]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[LocalDateTime]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Time]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Date]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[TimeDelta]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Dict]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Url]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Email]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[UUID]
+PASSED tests/test_fields.py::TestMetadata::test_extra_metadata_may_be_added_to_field[Decimal]
+PASSED tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages_cstm_msg
+PASSED tests/test_fields.py::TestErrorMessages::test_default_error_messages_get_merged_with_parent_error_messages
+PASSED tests/test_fields.py::TestErrorMessages::test_fail
+PASSED tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[only]
+PASSED tests/test_fields.py::TestNestedField::test_nested_only_and_exclude_as_string[exclude]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-exclude]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-include]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[None-raise]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-exclude]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-include]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[exclude-raise]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-exclude]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-include]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[include-raise]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-exclude]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-include]
+PASSED tests/test_fields.py::TestNestedField::test_nested_unknown_override[raise-raise]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[only-expected0]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_only_and_exclude_merged_with_nested[exclude-expected1]
+PASSED tests/test_fields.py::TestListNested::test_list_nested_partial_propagated_to_nested
+PASSED tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]
+PASSED tests/test_fields.py::TestTupleNested::test_tuple_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]
+PASSED tests/test_fields.py::TestTupleNested::test_tuple_nested_partial_propagated_to_nested
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[only]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[exclude]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[dump_only]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_exclude_dump_only_load_only_propagated_to_nested[load_only]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[only-expected0]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_only_and_exclude_merged_with_nested[exclude-expected1]
+PASSED tests/test_fields.py::TestDictNested::test_dict_nested_partial_propagated_to_nested
+======================== 69 passed, 1 warning in 0.07s =========================
+>>>>> Test Exit Code: 0
++ SWEBENCH_TEST_EXIT_CODE=0
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 0'
++ git checkout 456bacbbead4fa30a1a82892c9446ac9efb8055b tests/test_fields.py
+Updated 1 path from b0a5e91c

@@ -1,0 +1,9 @@
+{
+  "images": [
+    "cs6158/pydicom__pydicom-1048-pytest-7.4.4"
+  ],
+  "all_cached": true,
+  "reserve_bytes": 2000000000,
+  "returncode": 0,
+  "stderr": ""
+}

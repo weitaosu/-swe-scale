@@ -134,3 +134,64 @@ unchanged. These are synthetic histories and CPU tokenization, not generated
 solutions. `scripts/replay_context_window.py` additionally audits original
 saved server requests on NERSC without inference or ledger changes. Live model
 behavior and improved task resolution still require a separate NERSC run.
+
+## November 30: local 1.5B zero-score investigation
+
+The [completed local comparison](results/local_full_behavior_audit/20261129T235937-6a0a3dac/report.md)
+graded all ten episodes with the final NERSC 1.5B adapter and the corrected
+directory listing and history window. Both conditions resolved 0/5. All five
+gold controls passed; 158 model requests were recorded without an API error.
+Eight predictions were empty. The adapter emitted 104 editor views and no
+editor writes. Some base writes succeeded outside the repository and therefore
+could not appear in a prediction.
+
+* **Prompt mismatch:** All 439 processed training and 50 validation histories
+  start the user turn at `<uploaded_files>`. None includes the Flask demonstration
+  or GitHub microagent text. All five local inference prompts included the
+  demonstration; four also included instructions about GitHub credentials and
+  opening pull requests. In `configs/agent.yaml` these two upstream defaults
+  are now off for both conditions. The actual CodeAct tool descriptions and
+  public issue are retained, with an explicit path to the graded repository.
+* **Edit transport:** The pinned XML converter called `.strip()` on every
+  parameter, including the text to find, insert or replace. Its own serializer
+  could not round-trip an indented Python edit. The agent adapter now preserves
+  literal code and removes only the serializer's framing newline at each end
+  of a multiline value. The pinned schema validation still runs. This matters
+  when a write is attempted; it cannot explain a trajectory containing only reads.
+* **Patch attribution:** The [SQLFluff control](results/benchmark_runtime_prepare/20261130T180512-f11bd472/checkout.json)
+  found 2,532 committed mode-only differences between the image's setup and
+  the frozen base. The pinned exporter compared against the latter, so a model
+  that only read files appeared to produce a 388 KB patch. Fresh task containers
+  now check tracked contents, index and untracked files before agent actions,
+  switch from a chmod-only setup commit to the frozen commit when needed, and
+  require an exact starting tree after `git add -A`. No post-hoc filtering is
+  applied to model patches. The real runtime control exported only its test edit.
+* **Local serving:** `scripts/study.py serve` now honors the same configured
+  context policy and token caps as local rollout. The older single-model entry
+  point defaulted to rejecting long histories; the completed local paired run
+  already used v2, so this was not the cause of that run's zeros.
+
+The [training audit](results/zero_score_training_audit/20261130T000159-39ad04bf/validation.json)
+reproduced the target counts, including 1,156 labeled `str_replace` commands
+in 400 retained histories. [Weight and generation diagnostics](results/zero_score_model_diagnostic/20261130T000415-1e14aa32/)
+show active adapter weights and lower reference losses on edit transitions.
+The old diagnostic's example-construction code looked for `START OF NEW TASK
+DESCRIPTION`; the actual delimiter is `NEW TASK DESCRIPTION`. Its numerical
+example ablation also included extra issue text and does not isolate the effect
+of the example. The new prompt check uses the pinned evaluator and converter
+directly. No change to training or to the official grader was indicated by these
+findings.
+
+The [pinned prompt and editor check](results/context_window_validation/20261130T183510-a3a0268a/validation.json)
+measured all five initial prompts. Removing the unrelated text and adding the
+checkout instruction saved 1,581–1,923 tokens per task. The exact indented edit
+survived serialization, stop removal, action decoding and execution. All
+[253 CPU regression tests passed](results/pipeline_regression/20261130T181536-b3d9333d/command-001.stdout.log).
+
+The [first corrected pair](results/benchmark_local_15b_checkout_prompt_v1/development/tasks/pydicom__pydicom-1048/)
+ran on the local 4090. Both patches were empty. Over 11 base requests the model
+repeatedly produced malformed editor calls; over 10 LoRA requests it viewed the
+correct directory first, then repeatedly used `pydicam` where the directory was
+named `pydicom`. Both hit the loop detector. The official gold patch passed in
+the same task image; the official grader recorded both empty predictions as
+unresolved without running tests. Neither model was retried.

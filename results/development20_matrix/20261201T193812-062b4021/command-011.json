@@ -1,0 +1,21 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/reuse_task_preparation.py",
+    "--from-state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pylint-dev__astroid-983"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T193812-062b4021/command-011.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_matrix/20261201T193812-062b4021/command-011.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 2.8362002779999784
+}

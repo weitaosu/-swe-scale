@@ -1,0 +1,34 @@
+[
+  [
+    "marshmallow-code__marshmallow-1229",
+    "adapter",
+    false,
+    30,
+    0,
+    "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+  ],
+  [
+    "marshmallow-code__marshmallow-1229",
+    "base",
+    false,
+    4,
+    0,
+    "Agent got stuck in a loop"
+  ],
+  [
+    "marshmallow-code__marshmallow-1359",
+    "adapter",
+    false,
+    30,
+    0,
+    "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+  ],
+  [
+    "marshmallow-code__marshmallow-1359",
+    "base",
+    false,
+    6,
+    0,
+    "Agent got stuck in a loop"
+  ]
+]

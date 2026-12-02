@@ -1,0 +1,13 @@
+{
+  "args": [
+    "docker",
+    "image",
+    "inspect",
+    "sha256:f8ed1fddc332726418d1e202be4f51d82e4173a2a143c3e660fa932aa3f8ab8f"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224912-0be4aba5/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T224912-0be4aba5/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 0.26112258799912524
+}

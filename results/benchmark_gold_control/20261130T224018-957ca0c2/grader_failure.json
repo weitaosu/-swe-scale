@@ -1,0 +1,55 @@
+{
+  "reason": "Gold reference control did not resolve the selected task",
+  "official_summary": {
+    "total_instances": 1,
+    "submitted_instances": 1,
+    "completed_instances": 1,
+    "resolved_instances": 0,
+    "unresolved_instances": 1,
+    "infra_failure_instances": 0,
+    "ambiguous_failure_instances": 0,
+    "empty_patch_instances": 0,
+    "error_instances": 0,
+    "completed_ids": [
+      "pyvista__pyvista-4406"
+    ],
+    "incomplete_ids": [],
+    "empty_patch_ids": [],
+    "submitted_ids": [
+      "pyvista__pyvista-4406"
+    ],
+    "resolved_ids": [],
+    "unresolved_ids": [
+      "pyvista__pyvista-4406"
+    ],
+    "infra_failure_ids": [],
+    "ambiguous_failure_ids": [],
+    "failure_reasons": {},
+    "error_ids": [],
+    "schema_version": 2,
+    "unstopped_instances": 0,
+    "unstopped_containers": [],
+    "unremoved_images": [
+      "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4406:latest"
+    ]
+  },
+  "log_tails": [
+    {
+      "path": "logs/evaluation/20261130T224018-957ca0c2/gold-control/pyvista__pyvista-4406/run_instance.log",
+      "tail": "+            Deprecated keyword argument ``pass_cell_data``.\n+\n         Returns\n         -------\n         pyvista.UnstructuredGrid\n@@ -87,8 +95,17 @@ class RectilinearGridFilters:\n         >>> tet_grid.explode(factor=0.5).plot(show_edges=True)\n \n         \"\"\"\n+        # Note remove this section when deprecation is done\n+        pass_cell_data = kwargs.pop(\"pass_cell_data\", None)\n+        assert_empty_kwargs(**kwargs)\n+        if pass_cell_data is not None:\n+            warnings.warn(\n+                \"pass_cell_data is a deprecated option, use pass_data\", PyVistaDeprecationWarning\n+            )\n+            pass_data = pass_cell_data\n+\n         alg = _vtk.vtkRectilinearGridToTetrahedra()\n-        alg.SetRememberVoxelId(pass_cell_ids or pass_cell_data)\n+        alg.SetRememberVoxelId(pass_cell_ids or pass_data)\n         if mixed is not False:\n             if isinstance(mixed, str):\n                 self.cell_data.active_scalars_name = mixed\n@@ -116,16 +133,27 @@ class RectilinearGridFilters:\n         alg.SetInputData(self)\n         _update_alg(alg, progress_bar, 'Converting to tetrahedra')\n         out = _get_output(alg)\n-        if pass_cell_data:\n+\n+        if pass_data:\n             # algorithm stores original cell ids in active scalars\n+            # this does not preserve active scalars, but we need to\n+            # keep active scalars until they are renamed\n             for name in self.cell_data:  # type: ignore\n                 if name != out.cell_data.active_scalars_name:\n                     out[name] = self.cell_data[name][out.cell_data.active_scalars]  # type: ignore\n \n+            for name in self.point_data:  # type: ignore\n+                out[name] = self.point_data[name]  # type: ignore\n+\n         if alg.GetRememberVoxelId():\n             # original cell_ids are not named and are the active scalars\n             out.cell_data.set_array(\n                 out.cell_data.pop(out.cell_data.active_scalars_name), 'vtkOriginalCellIds'\n             )\n \n+        if pass_data:\n+            # Now reset active scalars in cast the original mesh had data with active scalars\n+            association, name = self.active_scalars_info  # type: ignore\n+            out.set_active_scalars(name, preference=association)\n+\n         return out\n2026-11-30 17:40:45,830 - INFO - Grading answer for pyvista__pyvista-4406...\n2026-11-30 17:40:45,832 - INFO - report: {'pyvista__pyvista-4406': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'infra_failure': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_ids', 'tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_data']}, 'PASS_TO_PASS': {'success': ['tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_raise'], 'failure': ['tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[5]', 'tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[6]', 'tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[12]', 'tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed', 'tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case']}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}\nResult for pyvista__pyvista-4406: resolved: False\n2026-11-30 17:40:45,834 - INFO - Attempting to stop container sweb.eval.pyvista__pyvista-4406.20261130T224018-957ca0c2...\n2026-11-30 17:41:01,191 - INFO - Container sweb.eval.pyvista__pyvista-4406.20261130T224018-957ca0c2 stopped successfully.\n2026-11-30 17:41:01,193 - INFO - Attempting to remove container sweb.eval.pyvista__pyvista-4406.20261130T224018-957ca0c2...\n2026-11-30 17:41:01,212 - INFO - Container sweb.eval.pyvista__pyvista-4406.20261130T224018-957ca0c2 removed successfully."
+    },
+    {
+      "path": "logs/evaluation/20261130T224018-957ca0c2/gold-control/pyvista__pyvista-4406/test_output.txt",
+      "tail": "  X Bounds:     0.000e+00, 3.000e+00\n  Y Bounds:     0.000e+00, 3.000e+00\n  Z Bounds:     0.000e+00, 3.000e+00\n  Dimensions:   4, 5, 6\n  N Arrays:     2\n\n\n    def test_to_tetrahedral_pass_cell_data(tiny_rectilinear):\n        # test that data isn't passed\n        tiny_rectilinear[\"cell_data\"] = np.ones(tiny_rectilinear.n_cells)\n        tiny_rectilinear[\"point_data\"] = np.arange(tiny_rectilinear.n_points)\n>       tiny_rectilinear.set_active_scalars(\"cell_data\")\n\ntests/filters/test_rectilinear_grid.py:63: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \npyvista/core/dataset.py:623: in set_active_scalars\n    self._last_active_scalars_name = self.active_scalars_info.name\npyvista/core/dataset.py:132: in __getattr__\n    return super().__getattribute__(item)\npyvista/core/dataset.py:166: in active_scalars_info\n    field, name = self._active_scalars_info\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = RectilinearGrid (0x7fbd8c189e20)\n  N Cells:      60\n  N Points:     120\n  X Bounds:     0.000e+00, 3.000e+00\n  Y Bounds:     0.000e+00, 3.000e+00\n  Z Bounds:     0.000e+00, 3.000e+00\n  Dimensions:   4, 5, 6\n  N Arrays:     2\n\nitem = '_active_scalars_info'\n\n    def __getattr__(self, item) -> Any:\n        \"\"\"Get attribute from base class if not found.\"\"\"\n>       return super().__getattribute__(item)\nE       AttributeError: 'RectilinearGrid' object has no attribute '_active_scalars_info'\n\npyvista/core/dataset.py:132: AttributeError\n==================================== PASSES ====================================\n========================= memory consumption estimates =========================\ntests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed      - 4.2 MB\ntests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case  - 504.0 KB\n=========================== short test summary info ============================\nPASSED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_raise\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[5] - Attri...\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[6] - Attri...\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral[12] - Attr...\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_mixed - At...\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_edge_case\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_ids\nFAILED tests/filters/test_rectilinear_grid.py::test_to_tetrahedral_pass_cell_data\n========================= 7 failed, 1 passed in 0.18s ==========================\n>>>>> Test Exit Code: 1\n+ SWEBENCH_TEST_EXIT_CODE=1\n+ : '>>>>> End Test Output'\n+ echo '>>>>> Test Exit Code: 1'\n+ git checkout 461bb5ed5be8c9dda6e9ed765fab3224149d9c62 tests/filters/test_rectilinear_grid.py\nUpdated 1 path from a38a07ac"
+    },
+    {
+      "path": "command-001.stderr.log",
+      "tail": "\n  0%|          | 0/1 [00:00<?, ?it/s]\n100%|██████████| 1/1 [00:21<00:00, 21.44s/it]\n1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:21<00:00, 21.44s/it]\n1 ran successfully, 0 failed: 100%|██████████| 1/1 [00:21<00:00, 21.44s/it]"
+    },
+    {
+      "path": "command-001.stdout.log",
+      "tail": "Running 1 instances...\nAll instances run.\nTotal instances: 1\nInstances submitted: 1\nInstances completed: 1\nInstances incomplete: 0\nInstances resolved: 0\nInstances unresolved: 1\nInstances with likely infrastructure failures: 0\nInstances with ambiguous failures: 0\nInstances with empty patches: 0\nInstances with errors: 0\nUnstopped containers: 0\nUnremoved images: 1\nReport written to logs/evaluation/20261130T224018-957ca0c2/results.json"
+    }
+  ],
+  "scope": "Grader diagnostics only; no retries or changes to scoring"
+}

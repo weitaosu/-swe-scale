@@ -1,0 +1,2123 @@
+[
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 30,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 1307,
+    "episode_seconds": 104.1689798540001,
+    "agent_run": "results/benchmark_agent/20261130T184449-5eda4573",
+    "grader": "results/benchmark_grade/20261130T193500-a2735587",
+    "calibration": "results/partial_control/20261130T220446-be738e21/observed.json",
+    "functional_grade": 0,
+    "target_count": 12,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series": 0,
+      "pvlib/test/test_scaling.py::test_wvm_array": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": 0,
+      "pvlib/test/test_scaling.py::test_wvm_invalid": 0
+    },
+    "targets": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 12,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": true,
+      "characters": 1109,
+      "files": {
+        "scaling.py": "other",
+        "test_wvm.py": "test_or_reproduction"
+      },
+      "applied": true
+    },
+    "trace": {
+      "observed_agent_turns": 28,
+      "decoded_tool_actions": 28,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 4,
+      "first_confirmed_editor_write_turn": 2,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 2644,
+    "episode_seconds": 223.62053050899976,
+    "agent_run": "results/benchmark_agent/20261130T184634-abe90f6b",
+    "grader": "results/benchmark_grade/20261130T193522-30b30300",
+    "calibration": "results/partial_control/20261130T220446-be738e21/observed.json",
+    "official_log": "results/benchmark_grade/20261130T193522-30b30300/logs/evaluation/20261130T193522-30b30300/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt",
+    "functional_grade": 0,
+    "target_count": 12,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series": 0,
+      "pvlib/test/test_scaling.py::test_wvm_array": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": 0,
+      "pvlib/test/test_scaling.py::test_wvm_invalid": 0
+    },
+    "targets": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "collection error",
+    "declared_targets": 12,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 11,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 7,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 3412,
+    "episode_seconds": 151.36112492700067,
+    "agent_run": "results/benchmark_agent/20261130T181848-582a4584",
+    "grader": "results/benchmark_grade/20261130T182249-ce244044",
+    "calibration": "results/partial_control/20261130T220447-e222f0db/observed.json",
+    "functional_grade": 0,
+    "target_count": 3,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": 0
+    },
+    "targets": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 258,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 10,
+      "decoded_tool_actions": 10,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 593,
+    "episode_seconds": 83.19035071500002,
+    "agent_run": "results/benchmark_agent/20261130T182120-63a62164",
+    "grader": "results/benchmark_grade/20261130T182309-ee2087b8",
+    "calibration": "results/partial_control/20261130T220447-e222f0db/observed.json",
+    "functional_grade": 0,
+    "target_count": 3,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": 0
+    },
+    "targets": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 258,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 30,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 2904,
+    "episode_seconds": 144.36325464499987,
+    "agent_run": "results/benchmark_agent/20261130T185019-7f74af75",
+    "grader": "results/benchmark_grade/20261130T193602-6c0c15a9",
+    "calibration": "results/partial_control/20261130T220517-008c140e/observed.json",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": 0
+    },
+    "targets": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 45
+    },
+    "regression_cases": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja[simple]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja[unboundlocal_bugfix]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_left_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_right_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_comment]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[union_all_loop1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test_templater_set_block_handling": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_variable": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_syntax": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_catastrophic": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_macro_path_does_not_exist": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_lint_empty": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_a/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_b/jinja-False-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/dbt_builtins-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/var_default-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_e/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_f/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_g_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_h_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag_2-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_j_libraries/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_k_config_override_path_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/001-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/002-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_m_libraries_module/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_n_nested_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[-None-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[foo-None-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{{": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT\\n": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%-": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[select\\n": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 1,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": true,
+      "characters": 422,
+      "files": {
+        "src/sqlfluff/core/templaters/jinja.py": "package_source"
+      },
+      "applied": true
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 2,
+      "first_confirmed_editor_write_turn": 20,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 3523,
+    "episode_seconds": 241.75828082000044,
+    "agent_run": "results/benchmark_agent/20261130T185244-e998e643",
+    "grader": "results/benchmark_grade/20261130T193623-bad8d578",
+    "calibration": "results/partial_control/20261130T220517-008c140e/observed.json",
+    "official_log": "results/benchmark_grade/20261130T193623-bad8d578/logs/evaluation/20261130T193623-bad8d578/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": 0
+    },
+    "targets": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 45
+    },
+    "regression_cases": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja[simple]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja[unboundlocal_bugfix]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_left_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_right_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_comment]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[union_all_loop1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test_templater_set_block_handling": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_variable": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_syntax": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_catastrophic": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_macro_path_does_not_exist": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_lint_empty": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_a/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_b/jinja-False-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/dbt_builtins-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/var_default-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_e/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_f/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_g_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_h_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag_2-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_j_libraries/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_k_config_override_path_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/001-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/002-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_m_libraries_module/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_n_nested_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[-None-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[foo-None-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{{": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT\\n": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%-": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[select\\n": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "tests executed",
+    "declared_targets": 1,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 25,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 25,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}",
+    "verified_token_limit": true,
+    "tokens_generated": 32768,
+    "episode_seconds": 993.9894711400002,
+    "agent_run": "results/benchmark_agent/20261130T185647-cbaef6e7",
+    "grader": "results/benchmark_grade/20261130T193703-f930e143",
+    "calibration": "results/partial_control/20261130T220516-388fc89c/observed.json",
+    "functional_grade": 0,
+    "target_count": 14,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": 0,
+      "tests/unittest_protocols.py::test_named_expr_inference": 0
+    },
+    "targets": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::test_named_expr_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 14,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 16,
+      "decoded_tool_actions": 16,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 1679,
+    "episode_seconds": 143.06325910600026,
+    "agent_run": "results/benchmark_agent/20261130T191322-d025c216",
+    "grader": "results/benchmark_grade/20261130T193724-d83d15e8",
+    "calibration": "results/partial_control/20261130T220516-388fc89c/observed.json",
+    "functional_grade": 0,
+    "target_count": 14,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": 0,
+      "tests/unittest_protocols.py::test_named_expr_inference": 0
+    },
+    "targets": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::test_named_expr_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 14,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 18,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 18,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}",
+    "verified_token_limit": true,
+    "tokens_generated": 32768,
+    "episode_seconds": 1000.4489831829997,
+    "agent_run": "results/benchmark_agent/20261130T191546-fd8e803b",
+    "grader": "results/benchmark_grade/20261130T193747-1c5f3dba",
+    "calibration": "results/partial_control/20261130T220446-e5a1aaa6/observed.json",
+    "functional_grade": 0,
+    "target_count": 5,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": 0,
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": 0,
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline": 0
+    },
+    "targets": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 5,
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 25,
+      "decoded_tool_actions": 25,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 1441,
+    "episode_seconds": 144.99768854500144,
+    "agent_run": "results/benchmark_agent/20261130T193227-b4ed8a52",
+    "grader": "results/benchmark_grade/20261130T193806-8ed711c8",
+    "calibration": "results/partial_control/20261130T220446-e5a1aaa6/observed.json",
+    "functional_grade": 0,
+    "target_count": 5,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": 0,
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": 0,
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline": 0
+    },
+    "targets": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 5,
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "1.5B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 28,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 23,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 5507,
+    "episode_seconds": 255.00367262100008,
+    "agent_run": "results/benchmark_agent/20261130T194819-ae339254",
+    "grader": "results/benchmark_grade/20261130T202759-53217b09",
+    "calibration": "results/partial_control/20261130T220446-be738e21/observed.json",
+    "functional_grade": 0,
+    "target_count": 12,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series": 0,
+      "pvlib/test/test_scaling.py::test_wvm_array": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": 0,
+      "pvlib/test/test_scaling.py::test_wvm_invalid": 0
+    },
+    "targets": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 12,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-807",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": true,
+      "characters": 1154,
+      "files": {
+        "pvlib/scaling.py": "package_source"
+      },
+      "applied": true
+    },
+    "trace": {
+      "observed_agent_turns": 19,
+      "decoded_tool_actions": 19,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 9,
+      "first_confirmed_editor_write_turn": 2,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 2014,
+    "episode_seconds": 193.67335943500075,
+    "agent_run": "results/benchmark_agent/20261130T195235-575d8403",
+    "grader": "results/benchmark_grade/20261130T202820-b1c06032",
+    "calibration": "results/partial_control/20261130T220446-be738e21/observed.json",
+    "official_log": "results/benchmark_grade/20261130T202820-b1c06032/logs/evaluation/20261130T202820-b1c06032/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt",
+    "functional_grade": 0,
+    "target_count": 12,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": 0,
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": 0,
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series": 0,
+      "pvlib/test/test_scaling.py::test_wvm_array": 0,
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": 0,
+      "pvlib/test/test_scaling.py::test_wvm_invalid": 0
+    },
+    "targets": {
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_zero": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_single": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_latlon_to_xy_list": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_series_numindex": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_compute_wavelet_array_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_array": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_series_xyaslist": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/test/test_scaling.py::test_wvm_invalid": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "collection error",
+    "declared_targets": 12,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 14,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 9,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 7760,
+    "episode_seconds": 340.6140422839999,
+    "agent_run": "results/benchmark_agent/20261130T195550-fbeec1ff",
+    "grader": "results/benchmark_grade/20261130T202902-9690c826",
+    "calibration": "results/partial_control/20261130T220447-e222f0db/observed.json",
+    "functional_grade": 0,
+    "target_count": 3,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": 0
+    },
+    "targets": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 258,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pydicom__pydicom-1048",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 1941,
+    "episode_seconds": 190.90606342599858,
+    "agent_run": "results/benchmark_agent/20261130T200132-96e2d6cd",
+    "grader": "results/benchmark_grade/20261130T202923-5961e02c",
+    "calibration": "results/partial_control/20261130T220447-e222f0db/observed.json",
+    "functional_grade": 0,
+    "target_count": 3,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": 0,
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": 0
+    },
+    "targets": {
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 258,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 16,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 12,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 4319,
+    "episode_seconds": 216.78217849800058,
+    "agent_run": "results/benchmark_agent/20261130T200444-0ae61cf7",
+    "grader": "results/benchmark_grade/20261130T202943-de469713",
+    "calibration": "results/partial_control/20261130T220517-008c140e/observed.json",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": 0
+    },
+    "targets": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 45
+    },
+    "regression_cases": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja[simple]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja[unboundlocal_bugfix]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_left_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_right_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_comment]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[union_all_loop1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test_templater_set_block_handling": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_variable": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_syntax": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_catastrophic": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_macro_path_does_not_exist": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_lint_empty": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_a/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_b/jinja-False-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/dbt_builtins-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/var_default-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_e/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_f/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_g_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_h_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag_2-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_j_libraries/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_k_config_override_path_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/001-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/002-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_m_libraries_module/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_n_nested_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[-None-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[foo-None-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{{": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT\\n": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%-": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[select\\n": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 1,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "sqlfluff__sqlfluff-2907",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": true,
+      "characters": 1016,
+      "files": {
+        "reproduce_error.py": "test_or_reproduction",
+        "temp.sql": "test_or_reproduction"
+      },
+      "applied": true
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 7,
+      "first_confirmed_editor_write_turn": 3,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 3889,
+    "episode_seconds": 322.78676298900064,
+    "agent_run": "results/benchmark_agent/20261130T200821-d23822ed",
+    "grader": "results/benchmark_grade/20261130T203003-a4860f68",
+    "calibration": "results/partial_control/20261130T220517-008c140e/observed.json",
+    "official_log": "results/benchmark_grade/20261130T203003-a4860f68/logs/evaluation/20261130T203003-a4860f68/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt",
+    "functional_grade": 0,
+    "target_count": 1,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": 0
+    },
+    "targets": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja_dynamic_variable_no_violations": {
+        "before": "FAILED",
+        "after": "FAILED"
+      }
+    },
+    "regression_counts": {
+      "PASSED": 45
+    },
+    "regression_cases": {
+      "test/core/templaters/jinja_test.py::test__templater_jinja[simple]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja[unboundlocal_bugfix]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_left_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_block]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[basic_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_right_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_data]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[strip_both_comment]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slices[union_all_loop1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test_templater_set_block_handling": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_variable": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_syntax": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_catastrophic": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_error_macro_path_does_not_exist": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_lint_empty": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_a/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_b/jinja-False-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/dbt_builtins-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_c_dbt/var_default-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_e/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_f/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_g_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_h_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_i_raw/raw_tag_2-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_j_libraries/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_k_config_override_path_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/001-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_l_metas/002-False-True]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_m_libraries_module/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_full[jinja_n_nested_macros/jinja-True-False]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[foo": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_template[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[-None-result0]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[foo-None-result1]": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{{": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[SELECT\\n": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[{%-": "PASSED",
+      "test/core/templaters/jinja_test.py::test__templater_jinja_slice_file[select\\n": "PASSED"
+    },
+    "regression_pass_fraction": 1.0,
+    "status": "graded",
+    "test_execution": "tests executed",
+    "declared_targets": 1,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 30,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 2712,
+    "episode_seconds": 163.5832375659993,
+    "agent_run": "results/benchmark_agent/20261130T201345-def81160",
+    "grader": "results/benchmark_grade/20261130T203044-265cc3c4",
+    "calibration": "results/partial_control/20261130T220516-388fc89c/observed.json",
+    "functional_grade": 0,
+    "target_count": 14,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": 0,
+      "tests/unittest_protocols.py::test_named_expr_inference": 0
+    },
+    "targets": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::test_named_expr_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 14,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pylint-dev__astroid-1741",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": true,
+      "characters": 525,
+      "files": {
+        "astroid/typing.py": "package_source"
+      },
+      "applied": true
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 30,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 1,
+      "first_confirmed_editor_write_turn": 7,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 3322,
+    "episode_seconds": 288.85613358499904,
+    "agent_run": "results/benchmark_agent/20261130T201630-939b2b06",
+    "grader": "results/benchmark_grade/20261130T203104-1a3e5786",
+    "calibration": "results/partial_control/20261130T220516-388fc89c/observed.json",
+    "official_log": "results/benchmark_grade/20261130T203104-1a3e5786/logs/evaluation/20261130T203104-1a3e5786/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt",
+    "functional_grade": 0,
+    "target_count": 14,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": 0,
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": 0,
+      "tests/unittest_protocols.py::test_named_expr_inference": 0
+    },
+    "targets": {
+      "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "tests/unittest_protocols.py::test_named_expr_inference": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "collection error",
+    "declared_targets": 14,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "base",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 30,
+      "decoded_tool_actions": 0,
+      "malformed_tool_observations": 28,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+    "verified_token_limit": false,
+    "tokens_generated": 3516,
+    "episode_seconds": 197.74768009699983,
+    "agent_run": "results/benchmark_agent/20261130T202120-f39148aa",
+    "grader": "results/benchmark_grade/20261130T203145-f859bc14",
+    "calibration": "results/partial_control/20261130T220446-e5a1aaa6/observed.json",
+    "functional_grade": 0,
+    "target_count": 5,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": 0,
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": 0,
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline": 0
+    },
+    "targets": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 5,
+    "size": "3B"
+  },
+  {
+    "official_resolved": false,
+    "instance_id": "pvlib__pvlib-python-1048",
+    "condition": "adapter",
+    "patch": {
+      "nonempty": false,
+      "characters": 0,
+      "files": {},
+      "applied": null
+    },
+    "trace": {
+      "observed_agent_turns": 19,
+      "decoded_tool_actions": 19,
+      "malformed_tool_observations": 0,
+      "confirmed_in_repo_editor_writes": 0,
+      "first_confirmed_editor_write_turn": null,
+      "observed_test_runner_commands": []
+    },
+    "stop": "Agent got stuck in a loop",
+    "verified_token_limit": false,
+    "tokens_generated": 2123,
+    "episode_seconds": 192.46257677300127,
+    "agent_run": "results/benchmark_agent/20261130T202439-69568157",
+    "grader": "results/benchmark_grade/20261130T203206-133c7e42",
+    "calibration": "results/partial_control/20261130T220446-e5a1aaa6/observed.json",
+    "functional_grade": 0,
+    "target_count": 5,
+    "target_passed": 0,
+    "family_pass_fractions": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": 0,
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": 0,
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline": 0
+    },
+    "targets": {
+      "pvlib/tests/ivtools/test_utils.py::test__numdiff": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test_rectify_iv_curve": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x0-y0-expected0]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x1-y1-expected1]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      },
+      "pvlib/tests/ivtools/test_utils.py::test__schmumaker_qspline[x2-y2-expected2]": {
+        "before": "COLLECTION_ERROR",
+        "after": "COLLECTION_ERROR"
+      }
+    },
+    "regression_counts": {},
+    "regression_cases": {},
+    "regression_pass_fraction": null,
+    "status": "graded",
+    "test_execution": "empty; unchanged checkout inferred from executed control",
+    "declared_targets": 5,
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1359",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "marshmallow-code__marshmallow-1229",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pvlib__pvlib-python-1739",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-811",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-1033",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pydicom__pydicom-938",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-1903",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pylint-dev__astroid-983",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4417",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4406",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "pyvista__pyvista-4329",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-2625",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "base",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  },
+  {
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "condition": "adapter",
+    "status": "incomplete",
+    "reason": "not run",
+    "size": "3B"
+  }
+]

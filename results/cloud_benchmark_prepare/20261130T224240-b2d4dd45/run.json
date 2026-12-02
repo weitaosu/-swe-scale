@@ -1,0 +1,43 @@
+{
+  "run_id": "20261130T224240-b2d4dd45",
+  "stage": "cloud_benchmark_prepare",
+  "started_at": "2026-11-30T22:42:40.144623+00:00",
+  "status": "failed",
+  "config": {
+    "command": "prepare",
+    "suite": "development20",
+    "state": "results/partial_v1_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "sqlfluff__sqlfluff-4997",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "5bf8e1ee56d64e050bc826e5f281abd95b4c16d457e4f6744eac84ec52049517",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "sqlfluff__sqlfluff-4997"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 162214,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "fd7fc3a19549762f6418a983951fdd6eceab3c70c0e9ffecb0e46994f0cc4ce1",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:42:44.642511+00:00",
+  "elapsed_seconds": 3.3561790739986463,
+  "error": {
+    "type": "RuntimeError",
+    "message": "Command failed (1): docker\nError response from daemon: pull access denied for swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-4997, repository does not exist or may require 'docker login': denied: requested access to the resource is denied\n"
+  }
+}

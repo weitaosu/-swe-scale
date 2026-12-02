@@ -1,0 +1,1 @@
+{"id": 17, "timestamp": "2026-12-01T19:17:41.366353", "source": "agent", "message": "Missing required parameters for function 'execute_bash': {'command'}", "observation": "error", "content": "Missing required parameters for function 'execute_bash': {'command'}", "extras": {"error_id": ""}}

@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/partial_report.py",
+    "report",
+    "--tool-guide-v2"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/full_tool_guide_v2_15b/20261201T193611-7bff2251/command-002.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/full_tool_guide_v2_15b/20261201T193611-7bff2251/command-002.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 13.496806429000571
+}

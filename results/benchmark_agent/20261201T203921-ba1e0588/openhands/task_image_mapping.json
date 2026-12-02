@@ -1,0 +1,10 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pyvista_s_pyvista-4406": "cs6158/pyvista__pyvista-4406-vtk-9.2.6"
+  },
+  "runtime_images": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pyvista_s_pyvista-4406": "cs6158/runtime:oh_v0.13.1_miucdl2ioiuolu5g_y766p9z6jyxsud5c"
+  },
+  "container_prefix": "openhands-runtime-cs6158-20261201T203921-ba1e0588",
+  "gold_material_exposed": false
+}

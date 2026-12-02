@@ -1,0 +1,2 @@
+{"time": "2026-12-01T19:19:17.246208+00:00", "event": "run_started", "config": {"scope": "two owned disposable Docker containers; no inference"}}
+{"time": "2026-12-01T19:19:19.865772+00:00", "event": "run_finished", "status": "passed", "error": null}

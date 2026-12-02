@@ -1,0 +1,2 @@
+{"time": "2026-12-01T20:52:51.196703+00:00", "event": "run_started", "config": {"commit": "696684ad7ce9f8d7d1dbd46bf9cc5ea9f20cd125", "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1", "source": "artifacts/nersc/nersc-20261129T014403Z"}}
+{"time": "2026-12-01T20:54:53.963152+00:00", "event": "run_finished", "status": "failed", "error": {"type": "IncompleteRead", "message": "IncompleteRead(0 bytes read, 4194304 more expected)"}}

@@ -1,0 +1,34 @@
+{
+  "run_id": "20261130T233324-ae2ffce8",
+  "stage": "benchmark_gold_control",
+  "started_at": "2026-11-30T23:33:24.347448+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "suite": "development20"
+  },
+  "config_sha256": "402352b46bb1878867c6ba929d3417ab06313bca6c5cdf311d3672c75640f41e",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "sqlfluff__sqlfluff-4151"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 234927,
+  "parent_pid": 195464,
+  "condition_id": null,
+  "source_snapshot_sha256": "4c85014fbfaf381cbe2b3807b37a49fe7667f60db210e7ea1d9049be5cb86650",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:34:27.908774+00:00",
+  "elapsed_seconds": 61.624092591999215
+}

@@ -7,12 +7,13 @@ from .evaluation import public_instance, validate_grader_report, normalize_patch
 
 
 def suite_rows(suite):
-    if suite not in {"development","final"}: raise ValueError("Unknown benchmark suite")
-    name="dev_tasks.json" if suite=="development" else "eval_100.json"
+    suites={"development":("dev_tasks.json",5),"final":("eval_100.json",100),
+            "development20":("development20_v1.json",20)}
+    if suite not in suites: raise ValueError("Unknown benchmark suite")
+    name,expected=suites[suite]
     ids=read_json("manifests/"+name)["instance_ids"]
-    expected=5 if suite=="development" else 100
     if len(ids)!=expected or len(set(ids))!=expected: raise ValueError("Frozen suite denominator changed")
-    source="dev" if suite=="development" else "verified"
+    source="verified" if suite=="final" else "dev"
     wanted=set(ids);by_id={}
     for row,_ in records("data/raw/swebench/"+source):
         if row["instance_id"] in wanted:
@@ -43,7 +44,10 @@ def protocol_identity(adapter):
             "container_options_sha256":sha256_file(local_path("src/swe_study/container_options.py")),
             "container_archives_sha256":sha256_file(local_path("src/swe_study/container_archives.py")),
             "container_cli_sha256":sha256_file(local_path("cloud/nersc/podman-bin/docker")),
-            "agent_entry_sha256":sha256_file(local_path("scripts/openhands_entry.py")),
+             "agent_entry_sha256":sha256_file(local_path("scripts/openhands_entry.py")),
+             "worker_cleanup_sha256":sha256_file(local_path("scripts/owned_runtime_entry.py")),
+            "agent_protocol_sha256":sha256_file(local_path("src/swe_study/agent_protocol.py")),
+            "task_checkout_sha256":sha256_file(local_path("src/swe_study/task_checkout.py")),
             "grader_entry_sha256":sha256_file(local_path("scripts/swebench_entry.py")),
             "attempt_policy":"one recorded agent episode per condition/task; no automatic retries",
             "paired_model_precision":"NF4 frozen weights, FP32 unquantized layers, BF16 autocast",
@@ -52,6 +56,9 @@ def protocol_identity(adapter):
 
 def initialize_study(state,adapter,suite):
     state=local_path(state);identity=protocol_identity(adapter)
+    if suite=="development20":
+        identity["frozen_development20_ids"]=read_json("manifests/development20_v1.json")["instance_ids"]
+        identity["development20_manifest_sha256"]=sha256_file(ROOT/"manifests/development20_v1.json")
     path=state/"protocol.json"
     if path.exists() and read_json(path)!=identity: raise ValueError("Study protocol changed; existing records preserved")
     if not path.exists(): write_json(path,identity)
@@ -69,6 +76,16 @@ def initialize_study(state,adapter,suite):
 
 def record_path(state,suite,task_id,condition=None):
     return local_path(state)/suite/"tasks"/task_id/(condition+".json" if condition else "prepared.json")
+
+
+def verify_worker_mapping(agent,prepared):
+    """Compare the isolated worker's launch evidence to its preparation receipt."""
+    path=local_path(agent)/'openhands/task_image_mapping.json'
+    evidence=read_json(path)
+    legacy=('docker.io/xingyaoww/sweb.eval.x86_64.'+prepared['instance_id'].replace('__','_s_')).lower()
+    if (evidence.get('mapping')!={legacy:prepared['base_image']} or
+            evidence.get('runtime_images')!={legacy:prepared['runtime_image']}):
+        raise ValueError(f'Worker selected an image mapping different from the preparation: {path}')
 
 
 def is_model_failure(error):

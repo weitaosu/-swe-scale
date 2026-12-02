@@ -1,0 +1,2 @@
+{"time": "2026-11-29T23:58:20.705812+00:00", "event": "run_started", "config": {"state": "results/benchmark_local_15b_context_v2", "server_runs": ["results/local_trained_adapter_server/20261129T225511-23c36e3a", "results/local_trained_adapter_server/20261129T233905-dcc276ee"]}}
+{"time": "2026-11-29T23:58:31.987422+00:00", "event": "run_finished", "status": "failed", "error": {"type": "TypeError", "message": "'NoneType' object is not subscriptable"}}

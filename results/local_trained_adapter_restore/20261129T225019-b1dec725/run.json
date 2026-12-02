@@ -1,0 +1,29 @@
+{
+  "run_id": "20261129T225019-b1dec725",
+  "stage": "local_trained_adapter_restore",
+  "started_at": "2026-11-29T22:50:19.660524+00:00",
+  "status": "failed",
+  "config": {
+    "snapshot": "artifacts/nersc/nersc-20261129T014403Z",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419"
+  },
+  "config_sha256": "e4f8261e81e42c24d857578c4168fa6ae5d96e0ea120c5d32b2015d2b194d0c4",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    ".cache/tmp/restore_final_adapter.py"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 94851,
+  "parent_pid": 94845,
+  "condition_id": null,
+  "source_snapshot_sha256": "030c37dfab2f0e529ef18da7a29219058df2b1b52a79300ea6dd8397fb58428b",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T22:50:23.300867+00:00",
+  "elapsed_seconds": 2.801039497000602,
+  "error": {
+    "type": "AssertionError",
+    "message": ""
+  }
+}

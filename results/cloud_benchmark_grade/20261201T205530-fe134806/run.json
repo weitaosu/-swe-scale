@@ -1,0 +1,39 @@
+{
+  "run_id": "20261201T205530-fe134806",
+  "stage": "cloud_benchmark_grade",
+  "started_at": "2026-12-01T20:55:30.736627+00:00",
+  "status": "passed",
+  "config": {
+    "command": "grade",
+    "suite": "development20",
+    "state": "results/partial_eval_tool_guide_v2_15b",
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "instance_id": "sqlfluff__sqlfluff-4151",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "58526e9f3e366e7090f1cc9527b9ac1c978922fa063a03b7af83a03fffdc9f4b",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "grade",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "sqlfluff__sqlfluff-4151"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 73495,
+  "parent_pid": 23626,
+  "condition_id": null,
+  "source_snapshot_sha256": "cb2d2b9c558060a9c4a04b04d6f4dc2523950c13171603936a7c1c3137d27fb0",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T20:56:23.055831+00:00",
+  "elapsed_seconds": 52.50797974000034
+}

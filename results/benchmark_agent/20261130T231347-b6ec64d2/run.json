@@ -1,0 +1,35 @@
+{
+  "run_id": "20261130T231347-b6ec64d2",
+  "stage": "benchmark_agent",
+  "started_at": "2026-11-30T23:13:47.097079+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pvlib__pvlib-python-1782",
+    "condition": "base",
+    "suite": "development20"
+  },
+  "config_sha256": "9ae18ca0b29041b1b08ec1f7de1c17e5bc038939d6ce053db73eca1f8efb2287",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "predict",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_v1_15b",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--instance-id",
+    "pvlib__pvlib-python-1782"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 204790,
+  "parent_pid": 196330,
+  "condition_id": null,
+  "source_snapshot_sha256": "30afe499341d4f7cc2b5c81c2979d2c5ef3b4660e7a9a5a04f66526b42b5da19",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T23:16:33.603797+00:00",
+  "elapsed_seconds": 165.42383161399994
+}

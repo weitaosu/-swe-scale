@@ -1,0 +1,38 @@
+{
+  "run_id": "20261130T223912-6e0b5bb6",
+  "stage": "benchmark_gold_control",
+  "started_at": "2026-11-30T22:39:12.496526+00:00",
+  "status": "failed",
+  "config": {
+    "instance_id": "pyvista__pyvista-4417",
+    "suite": "development20"
+  },
+  "config_sha256": "a4500e35aee4472b2a5b05f0cc4d56119d77d8214f34cfb7922a7609ae6ec2ea",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/cloud_benchmark.py",
+    "prepare",
+    "--adapter",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "--state",
+    "results/partial_v1_15b",
+    "--suite",
+    "development20",
+    "--instance-id",
+    "pyvista__pyvista-4417"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 158373,
+  "parent_pid": 111395,
+  "condition_id": null,
+  "source_snapshot_sha256": "fd7fc3a19549762f6418a983951fdd6eceab3c70c0e9ffecb0e46994f0cc4ce1",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-30T22:39:51.669088+00:00",
+  "elapsed_seconds": 38.12175368200042,
+  "error": {
+    "type": "ValueError",
+    "message": "Gold reference control did not resolve the selected task; inspect /mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_gold_control/20261130T223912-6e0b5bb6/grader_failure.json"
+  }
+}

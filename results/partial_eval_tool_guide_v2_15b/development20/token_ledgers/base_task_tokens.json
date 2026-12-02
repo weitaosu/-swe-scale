@@ -1,0 +1,26 @@
+{
+  "limit_per_task": 32768,
+  "completion_tokens_by_task": {
+    "pvlib__pvlib-python-807": 2201,
+    "pydicom__pydicom-1048": 228,
+    "sqlfluff__sqlfluff-2907": 544,
+    "pylint-dev__astroid-1741": 265,
+    "pvlib__pvlib-python-1048": 144,
+    "marshmallow-code__marshmallow-1359": 2249,
+    "marshmallow-code__marshmallow-1229": 219,
+    "pvlib__pvlib-python-1782": 2260,
+    "pvlib__pvlib-python-1739": 614,
+    "pydicom__pydicom-811": 300,
+    "pydicom__pydicom-1033": 201,
+    "pydicom__pydicom-938": 155,
+    "pylint-dev__astroid-1903": 453,
+    "pylint-dev__astroid-983": 270,
+    "pyvista__pyvista-4417": 157,
+    "pyvista__pyvista-4406": 157,
+    "pyvista__pyvista-4329": 337,
+    "sqlfluff__sqlfluff-4151": 2244,
+    "sqlfluff__sqlfluff-2625": 881,
+    "sqlfluff__sqlfluff-4997": 2395
+  },
+  "tasks_sha256": "818201c4b1d1a84fda9453b1a90b919cb5055231057c5edd3ad9256e7fcf58b1"
+}

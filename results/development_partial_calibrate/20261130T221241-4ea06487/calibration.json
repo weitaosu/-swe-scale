@@ -1,0 +1,28 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "instance_id": "pylint-dev__astroid-1741",
+  "image": "sha256:f468bd3ab5e29d52c604f7becd51f6e598346e4bc49714a59d052ea9090e07ee",
+  "targets": {
+    "tests/unittest_protocols.py::ProtocolTests::test_assign_stmts_starred_fails": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_annassignments": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_assignments": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_dict": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_nested_for_tuple": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_simple_for": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_assnames": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_for": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_inside_call": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_assigned_stmts_starred_yes": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_not_passing_uninferable_in_seq_inference": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_sequence_assigned_stmts_not_accepting_empty_node": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::ProtocolTests::test_uninferable_exponents": "COLLECTION_ERROR",
+    "tests/unittest_protocols.py::test_named_expr_inference": "COLLECTION_ERROR"
+  },
+  "maintained": [],
+  "baseline": "results/partial_control/20261130T220516-388fc89c/observed.json",
+  "gold_log": "results/benchmark_gold_control/20261130T183939-d271b918/logs/evaluation/20261130T183939-d271b918/gold-control/pylint-dev__astroid-1741/test_output.txt",
+  "gold_control": "results/benchmark_gold_control/20261130T183939-d271b918",
+  "declared_targets": 14,
+  "declared_regression_checks": 0
+}

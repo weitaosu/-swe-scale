@@ -1,0 +1,11 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/build_cloud_evaluation_patch.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/larger_model_queue_preflight/20261201T205615-468e7ca4/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/larger_model_queue_preflight/20261201T205615-468e7ca4/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 7.064597671999763
+}

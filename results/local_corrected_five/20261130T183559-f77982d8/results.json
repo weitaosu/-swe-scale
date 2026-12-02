@@ -1,0 +1,288 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "summary": {
+    "suite": "development",
+    "denominator": 5,
+    "complete": true,
+    "base": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "blocking_agent_errors": [
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}"
+        }
+      ],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "adapter": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "valid_comparison": false,
+    "note": "Coverage is complete but blocking agent/protocol errors require review; do not report this as a validated comparison."
+  },
+  "episodes": [
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {},
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T193500-a2735587"
+    },
+    {
+      "task": "pvlib__pvlib-python-807",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 1109,
+      "files": [
+        "a/scaling.py b/scaling.py",
+        "a/test_wvm.py b/test_wvm.py"
+      ],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 5,
+        "run": 23
+      },
+      "errors": [],
+      "grader": "results/benchmark_grade/20261130T193522-30b30300"
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "message": 4
+      },
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T182249-ce244044"
+    },
+    {
+      "task": "pydicom__pydicom-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 10
+      },
+      "errors": [
+        "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom/filereader.py. The path /workspace/pydicom__pydicam__1.4/pydicom/filereader.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4/pydicom. The path /workspace/pydicom__pydicam__1.4/pydicom does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pydicom__pydicam__1.4. The path /workspace/pydicom__pydicam__1.4 does not exist. Please provide a valid path."
+      ],
+      "grader": "results/benchmark_grade/20261130T182309-ee2087b8"
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {},
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}",
+        "Missing required parameters for function 'str_replace_editor': {'path', 'command'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T193602-6c0c15a9"
+    },
+    {
+      "task": "sqlfluff__sqlfluff-2907",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 422,
+      "files": [
+        "a/src/sqlfluff/core/templaters/jinja.py b/src/sqlfluff/core/templaters/jinja.py"
+      ],
+      "stop": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+      "actions": {
+        "run_ipython": 25,
+        "run": 5
+      },
+      "errors": [
+        "ERROR:\nInvalid `view_range` parameter: [0, 20]. The `view_range` parameter is not allowed when `path` points to a directory.",
+        "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `view_range` parameter: [0, 20]. The `view_range` parameter is not allowed when `path` points to a directory.",
+        "ERROR:\nInvalid `path` parameter: /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py. The path /workspace/sqlfluff__sqlfluff__0.10/src/sqlfluff/parser.py does not exist. Please provide a valid path."
+      ],
+      "grader": "results/benchmark_grade/20261130T193623-bad8d578"
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}",
+      "actions": {},
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T193703-f930e143"
+    },
+    {
+      "task": "pylint-dev__astroid-1741",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 9,
+        "run": 7
+      },
+      "errors": [],
+      "grader": "results/benchmark_grade/20261130T193724-d83d15e8"
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "base",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "litellm.RateLimitError: RateLimitError: OpenAIException - Error code: 429 - {'detail': 'Frozen task completion-token budget exhausted'}",
+      "actions": {},
+      "errors": [
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}",
+        "Missing required parameters for function 'str_replace_editor': {'command', 'path'}"
+      ],
+      "grader": "results/benchmark_grade/20261130T193747-1c5f3dba"
+    },
+    {
+      "task": "pvlib__pvlib-python-1048",
+      "condition": "adapter",
+      "resolved": false,
+      "patch_chars": 0,
+      "files": [],
+      "stop": "Agent got stuck in a loop",
+      "actions": {
+        "run_ipython": 11,
+        "run": 14
+      },
+      "errors": [
+        "ERROR:\nInvalid `path` parameter: /workspace/reproduce_warnings.py. File already exists at: /workspace/reproduce_warnings.py. Cannot overwrite files using command `create`.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib. The path /workspace/pvlib does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib. The path /workspace/pvlib does not exist. Please provide a valid path.",
+        "ERROR:\nInvalid `path` parameter: /workspace/pvlib. The path /workspace/pvlib does not exist. Please provide a valid path."
+      ],
+      "grader": "results/benchmark_grade/20261130T193806-8ed711c8"
+    }
+  ]
+}

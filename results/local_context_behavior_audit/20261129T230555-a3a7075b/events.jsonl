@@ -1,0 +1,2 @@
+{"time": "2026-11-29T23:05:56.429675+00:00", "event": "run_started", "config": {"server_run": "results/local_trained_adapter_server/20261129T225511-23c36e3a", "scope": "Real final 1.5B adapter, one paired pvlib-807 diagnostic"}}
+{"time": "2026-11-29T23:06:02.363180+00:00", "event": "run_finished", "status": "passed", "error": null}

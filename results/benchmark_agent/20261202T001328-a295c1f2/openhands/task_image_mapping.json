@@ -1,0 +1,10 @@
+{
+  "mapping": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pvlib_s_pvlib-python-1048": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4"
+  },
+  "runtime_images": {
+    "docker.io/xingyaoww/sweb.eval.x86_64.pvlib_s_pvlib-python-1048": "cs6158/runtime:oh_v0.13.1_rc8pbvwtgvzuok1k_y766p9z6jyxsud5c"
+  },
+  "container_prefix": "openhands-runtime-cs6158-20261202T001328-a295c1f2",
+  "gold_material_exposed": false
+}

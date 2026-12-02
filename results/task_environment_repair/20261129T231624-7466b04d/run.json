@@ -1,0 +1,35 @@
+{
+  "run_id": "20261129T231624-7466b04d",
+  "stage": "task_environment_repair",
+  "started_at": "2026-11-29T23:16:24.646232+00:00",
+  "status": "passed",
+  "config": {
+    "instance_id": "pydicom__pydicom-1048",
+    "numpy_version": null,
+    "pytest_version": "7.4.4",
+    "runtime_parent": null,
+    "evidence": "results/benchmark_gold_control/20261129T231519-4fb6fd68",
+    "resume_repair": null
+  },
+  "config_sha256": "651269f88f96515163bdb75b66538a9a113209eda492bac1377aa80293c2e867",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "scripts/repair_task_environment.py",
+    "--instance-id",
+    "pydicom__pydicom-1048",
+    "--pytest-version",
+    "7.4.4",
+    "--evidence",
+    "results/benchmark_gold_control/20261129T231519-4fb6fd68"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 6894,
+  "parent_pid": 6893,
+  "condition_id": null,
+  "source_snapshot_sha256": "b93aa86cedc79cdf819fd36768d04954fef05efac723115cdd5b1d390ed64379",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-11-29T23:17:36.111096+00:00",
+  "elapsed_seconds": 70.31878644899916
+}

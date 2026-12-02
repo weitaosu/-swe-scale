@@ -1,0 +1,27 @@
+{
+  "run_id": "20261130T235933-206ec4d5",
+  "stage": "development20_server",
+  "started_at": "2026-11-30T23:59:33.711743+00:00",
+  "status": "passed",
+  "config": {
+    "adapter": "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "folder": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_v1_15b/development20"
+  },
+  "config_sha256": "85b8a3ff2862205db3b4b579332333c7b9c313ce48ccf95e8854eda32f8ec5a9",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "-c",
+    "checkpoints/cloud/qwen-1.5b-32k-61871419",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_v1_15b/development20"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 264916,
+  "parent_pid": 259395,
+  "condition_id": null,
+  "source_snapshot_sha256": "625dbef038f1d75dd0a67cb6aa24845c7df320e7cb0df73ae3418d13bc122e32",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-01T01:05:55.647685+00:00",
+  "elapsed_seconds": 3930.1394315949983
+}

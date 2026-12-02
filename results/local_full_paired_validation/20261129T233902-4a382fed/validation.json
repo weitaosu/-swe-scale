@@ -1,0 +1,108 @@
+{
+  "scope": "Frozen-five paired local 1.5B comparison",
+  "server_run": "results/local_trained_adapter_server/20261129T233905-dcc276ee",
+  "errors": {},
+  "summary": {
+    "suite": "development",
+    "denominator": 5,
+    "complete": true,
+    "base": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "adapter": {
+      "completed": 5,
+      "resolved": 0,
+      "resolved_ids": [],
+      "incomplete_ids": [],
+      "agent_errors": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "model_failures": [
+        {
+          "instance_id": "pvlib__pvlib-python-807",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "pydicom__pydicom-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        },
+        {
+          "instance_id": "sqlfluff__sqlfluff-2907",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pylint-dev__astroid-1741",
+          "error": "Agent got stuck in a loop"
+        },
+        {
+          "instance_id": "pvlib__pvlib-python-1048",
+          "error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00"
+        }
+      ],
+      "blocking_agent_errors": [],
+      "resolved_percent_of_frozen_tasks": 0.0
+    },
+    "valid_comparison": true,
+    "adapter_minus_base_percentage_points": 0.0
+  }
+}

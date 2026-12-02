@@ -1,0 +1,27 @@
+{
+  "run_id": "20261201T233602-0b995a40",
+  "stage": "development20_server",
+  "started_at": "2026-12-01T23:36:02.642967+00:00",
+  "status": "passed",
+  "config": {
+    "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "folder": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_tool_guide_v2_7b/development20"
+  },
+  "config_sha256": "ba3cb0534c071664829a61dcbb1d4c7b9407a62cd4d8aee27147f5c6cec040d7",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/train/bin/python",
+  "argv": [
+    "-c",
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/partial_eval_tool_guide_v2_7b/development20"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 160317,
+  "parent_pid": 157961,
+  "condition_id": null,
+  "source_snapshot_sha256": "49a799828ee92a1d84984117ef9feaf37b111dab489dd9ebf19288472b2aed23",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T01:50:47.721528+00:00",
+  "elapsed_seconds": 8084.266069917998
+}

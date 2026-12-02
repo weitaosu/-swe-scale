@@ -1,0 +1,42 @@
+diff --git a/pvlib/scaling.py b/pvlib/scaling.py
+new file mode 100644
+index 0000000..b9e482e
+--- /dev/null
++++ b/pvlib/scaling.py
+@@ -0,0 +1,6 @@
++# scaling.py
++def wavelet_smoothing(irradiance_data):
++    # Placeholder for actual WVM implementation
++    # This is a simplified example to demonstrate the concept
++    smoothed_irradiance = irradiance_data * 0.5  # Example smoothing
++    return smoothed_irradiance
+\ No newline at end of file
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 0000000..c18f5ec
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,22 @@
++import numpy as np
++get_sky_index
++
++from pvlib.scaling import wavelet_smoothing
++
++def apply_wavelet_smoothing(irradiance_data):
++    # Simulate a clear sky index calculation
++    clear_sky_index = get_sky_index(irradiance_data)
++    
++    # Apply WVM to spatially smooth irradiance
++    smoothed_irradiance = wavelet_smoothing(irradiance_data)
++    
++    return smoothed_irradiance
++
++# Example irradiance data
++irradiance_data = np.random.rand(10, 10)
++
++# Apply WVM
++smoothed_irradiance = apply_wavelet_smoothing(irradiance_data)
++
++print("Original Irradiance:\n", irradiance_data)
++print("\nSmoothed Irradiance:\n", smoothed_irradiance)
+\ No newline at end of file

@@ -1,0 +1,38 @@
+{
+  "instance_id": "pvlib__pvlib-python-1048",
+  "condition": "base",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pvlib__pvlib-python-1048",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-3B-Instruct-base",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261130T202120-f39148aa/predictions.jsonl",
+  "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+  "agent_run": "results/benchmark_agent/20261130T202120-f39148aa",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pvlib__pvlib-python-1048",
+    "base_image": "cs6158/runtime:repair-pvlib__pvlib-python-1048-numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_rc8pbvwtgvzuok1k_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:ecf90e3e86ead3ba98124aee1226062596d538b67c8490ed4dbf2f70cb2b49e3",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:e20b68850535d20572e2355a94899e11bbaf345ac834f13b854f8d1b306ec2fa",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T184123-9aecb9c9",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T184203-76a4f8b6",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T184225-18b9e9ac",
+    "reused_preparation": {
+      "source": "results/benchmark_local_15b_checkout_prompt_v1/development/tasks/pvlib__pvlib-python-1048/prepared.json",
+      "source_sha256": "a18f96d51df3ea50ca1ed1bdd4de011722889e19fa485fe89e5d157545f4c599",
+      "review_run": "results/benchmark_preparation_reuse/20261130T194455-c6be422c",
+      "scope": "Environment and controls only; no predictions, metrics or token ledgers copied"
+    }
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T203145-f859bc14"
+}

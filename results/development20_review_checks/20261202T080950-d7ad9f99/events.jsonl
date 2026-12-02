@@ -1,0 +1,2 @@
+{"time": "2026-12-02T08:09:51.312525+00:00", "event": "run_started", "config": {"report": "results/development20_detailed_review/20261202T075052-3d63dc3a/report.md"}}
+{"time": "2026-12-02T08:09:51.598968+00:00", "event": "run_finished", "status": "passed", "error": null}

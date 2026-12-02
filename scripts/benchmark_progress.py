@@ -90,7 +90,7 @@ def agent_details(item,key,condition,suite,agents):
 def snapshot(state,suite='development',max_tasks=None):
     state=project_path(state);protocol=read_record(state/'protocol.json')
     if not isinstance(protocol,dict):return {'state':str(state.relative_to(ROOT)),'error':'Study is not planned or protocol is unreadable'}
-    frozen=protocol.get('frozen_development_ids' if suite=='development' else 'frozen_final_ids',[])
+    frozen=protocol.get(f'frozen_{suite}_ids',[])
     ids=frozen[:max_tasks] if max_tasks else frozen
     parents=[]
     for stage in ('cloud_benchmark_prepare','cloud_benchmark_predict','cloud_benchmark_grade','benchmark_preparation_reuse'):
@@ -174,7 +174,7 @@ def render(report,now=None):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--state',action='append',required=True,help='Repeat for multiple model studies')
-    parser.add_argument('--suite',choices=['development','final'],default='development')
+    parser.add_argument('--suite',choices=['development','development20','final'],default='development')
     parser.add_argument('--max-tasks',type=int,help='Show only the first N frozen tasks (for the current batch)')
     parser.add_argument('--watch',action='store_true');parser.add_argument('--interval',type=float,default=5)
     parser.add_argument('--json',action='store_true')

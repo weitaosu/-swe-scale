@@ -1,0 +1,20 @@
+{
+  "version": "development20_v1",
+  "seed": 6158,
+  "source": "SWE-bench dev",
+  "selection": "Five historical anchors plus 15 additions across all six repositories. Stratified by reference non-test Python files/changed lines, target-test families and regression coverage; ties by SHA256('6158:'+instance_id).",
+  "anchors": [
+    "pvlib__pvlib-python-807", "pydicom__pydicom-1048", "sqlfluff__sqlfluff-2907",
+    "pylint-dev__astroid-1741", "pvlib__pvlib-python-1048"
+  ],
+  "instance_ids": [
+    "pvlib__pvlib-python-807", "pydicom__pydicom-1048", "sqlfluff__sqlfluff-2907",
+    "pylint-dev__astroid-1741", "pvlib__pvlib-python-1048",
+    "marshmallow-code__marshmallow-1359", "marshmallow-code__marshmallow-1229",
+    "pvlib__pvlib-python-1782", "pvlib__pvlib-python-1739", "pydicom__pydicom-811",
+    "pydicom__pydicom-1033", "pydicom__pydicom-938", "pylint-dev__astroid-1903",
+    "pylint-dev__astroid-983", "pyvista__pyvista-4417", "pyvista__pyvista-4406",
+    "pyvista__pyvista-4329", "sqlfluff__sqlfluff-4151", "sqlfluff__sqlfluff-2625",
+    "sqlfluff__sqlfluff-4997"
+  ]
+}

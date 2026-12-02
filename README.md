@@ -1,5 +1,16 @@
 # CS6158 Qwen QLoRA and SWE agent study
 
+[Development20](docs/development20.md) adds calibrated partial credit, regression
+and agent diagnostics to the official verdict, using five historical anchors
+and fifteen prespecified new tasks.
+
+**November 30 agent evaluation:** The completed local 1.5B development run
+scored **0/5 base and 0/5 LoRA**. A follow-up found extra inference-only prompt
+text, lost indentation in editor calls, and image permission changes appearing
+in exported patches. See the [diagnosis and controls](BENCHMARK_AGENT_AUDIT.md#november-30-local-15b-zero-score-investigation)
+and [updated evaluation procedure](cloud/EVALUATION_NERSC.md). These changes
+require fresh benchmark state and ledgers; earlier results retain their original protocol.
+
 ## Moving servers and preserving trained weights
 
 **A normal Git push does not back up ignored checkpoint files.** The verified

@@ -1,0 +1,12 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/partial_report.py",
+    "report"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/inference_image_preflight/20261201T192716-525a1d06/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/inference_image_preflight/20261201T192716-525a1d06/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 16.700027499000043
+}

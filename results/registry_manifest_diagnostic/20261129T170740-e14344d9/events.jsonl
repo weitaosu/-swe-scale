@@ -1,0 +1,2 @@
+{"time": "2026-11-29T17:07:40.903890+00:00", "event": "run_started", "config": {"task": "sqlfluff__sqlfluff-2907", "metadata_only": true}}
+{"time": "2026-11-29T17:07:42.777154+00:00", "event": "run_finished", "status": "passed", "error": null}

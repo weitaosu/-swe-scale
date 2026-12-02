@@ -1,0 +1,2 @@
+{"time": "2026-11-30T19:44:37.794896+00:00", "event": "run_started", "config": {"source": "artifacts/nersc/nersc-20261129T014403Z", "commit": "5a10c8f58708ef212e679689f20abb441ee988fb", "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1", "inference_files": ["adapter_config.json", "adapter_model.safetensors", "experiment.json"]}}
+{"time": "2026-11-30T19:44:43.450922+00:00", "event": "run_finished", "status": "passed", "error": null}

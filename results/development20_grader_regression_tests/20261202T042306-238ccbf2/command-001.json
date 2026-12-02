@@ -1,0 +1,21 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "-m",
+    "pytest",
+    "--capture=sys",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_grader_regression_tests/20261202T042306-238ccbf2/tmp",
+    "-q",
+    "tests/test_partial_grading.py"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_grader_regression_tests/20261202T042306-238ccbf2/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_grader_regression_tests/20261202T042306-238ccbf2/command-001.stderr.log",
+  "returncode": 1,
+  "error_type": "RuntimeError",
+  "error": "Command failed (1): /mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python\n/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python: No module named pytest\n",
+  "elapsed_seconds": 0.2662647460019798
+}

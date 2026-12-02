@@ -1,0 +1,3 @@
+{"time": "2026-12-01T21:20:30.576597+00:00", "event": "run_started", "config": {"command": "predict", "suite": "development20", "state": "results/partial_eval_tool_guide_v2_3b", "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1", "instance_id": "pydicom__pydicom-1048", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T21:20:37.102428+00:00", "event": "development20_calibration", "instance_id": "pydicom__pydicom-1048", "calibration": "results/development_partial_calibrate/20261130T221232-159b2500/calibration.json"}
+{"time": "2026-12-01T21:24:38.078349+00:00", "event": "run_finished", "status": "passed", "error": null}

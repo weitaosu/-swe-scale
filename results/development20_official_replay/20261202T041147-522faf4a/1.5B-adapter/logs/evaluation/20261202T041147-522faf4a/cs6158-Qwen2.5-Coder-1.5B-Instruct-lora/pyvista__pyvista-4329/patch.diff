@@ -1,0 +1,13 @@
+diff --git a/examples/00-load/create-poly.py b/examples/00-load/create-poly.py
+index 243d57a6..c2d979d7 100644
+--- a/examples/00-load/create-poly.py
++++ b/examples/00-load/create-poly.py
+@@ -22,7 +22,7 @@ import pyvista as pv
+ vertices = np.array([[0, 0, 0], [1, 0, 0], [1, 1, 0], [0, 1, 0], [0.5, 0.5, -1]])
+ 
+ # mesh faces
+-faces = np.hstack(
++faces = []
+     [
+         [4, 0, 1, 2, 3],  # square
+         [3, 0, 1, 4],  # triangle

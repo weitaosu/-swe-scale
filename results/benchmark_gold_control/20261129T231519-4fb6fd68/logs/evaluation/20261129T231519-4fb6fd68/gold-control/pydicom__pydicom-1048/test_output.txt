@@ -1,0 +1,2559 @@
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z '' ']'
++++ export CONDA_SHLVL=0
++++ CONDA_SHLVL=0
++++ '[' -n '' ']'
++++++ dirname /opt/miniconda3/bin/conda
+++++ dirname /opt/miniconda3/bin
++++ PATH=/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export PATH
++++ '[' -z '' ']'
++++ PS1=
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1=
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=1
++++ CONDA_SHLVL=1
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''2'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_1='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=2
+++ CONDA_SHLVL=2
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_1=/opt/miniconda3
+++ CONDA_PREFIX_1=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /testbed
++ git config --global --add safe.directory /testbed
++ cd /testbed
++ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   pydicom/data/data_manager.py
+	modified:   pydicom/dataset.py
+	modified:   pydicom/dicomdir.py
+	modified:   pydicom/filereader.py
+	modified:   pydicom/fileutil.py
+	modified:   pydicom/filewriter.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
++ git show
+commit 600820a47d3fc9e43ab430a8a1e07d6e7eaed186
+Author: SWE-bench <setup@swebench.config>
+Date:   Tue May 6 23:43:57 2025 +0000
+
+    SWE-bench
++ git -c core.fileMode=false diff 00c248441ffb8b7d46c6d855b723e696a8f5aada
+diff --git a/pydicom/data/data_manager.py b/pydicom/data/data_manager.py
+index 9101a3591..e186c545b 100644
+--- a/pydicom/data/data_manager.py
++++ b/pydicom/data/data_manager.py
+@@ -5,6 +5,8 @@ import fnmatch
+ import os
+ from os.path import abspath, dirname, join
+ 
++from pydicom.fileutil import path_from_pathlike
++
+ DATA_ROOT = abspath(dirname(__file__))
+ 
+ 
+@@ -13,7 +15,7 @@ def get_files(base, pattern):
+ 
+     Parameters
+     ----------
+-    base : str
++    base : str or PathLike
+         Base directory to recursively search.
+ 
+     pattern : str
+@@ -26,6 +28,7 @@ def get_files(base, pattern):
+         The list of filenames matched.
+     """
+ 
++    base = path_from_pathlike(base)
+     # if the user forgot to add them
+     pattern = "*" + pattern + "*"
+ 
+diff --git a/pydicom/dataset.py b/pydicom/dataset.py
+index 0d28f46f9..a8dc9c3b3 100644
+--- a/pydicom/dataset.py
++++ b/pydicom/dataset.py
+@@ -35,6 +35,7 @@ from pydicom.datadict import dictionary_VR
+ from pydicom.datadict import (tag_for_keyword, keyword_for_tag,
+                               repeater_has_keyword)
+ from pydicom.dataelem import DataElement, DataElement_from_raw, RawDataElement
++from pydicom.fileutil import path_from_pathlike
+ from pydicom.pixel_data_handlers.util import (
+     convert_color_space, reshape_pixel_array, get_image_pixel_ids
+ )
+@@ -1733,7 +1734,7 @@ class Dataset(dict):
+ 
+         Parameters
+         ----------
+-        filename : str or file-like
++        filename : str or PathLike or file-like
+             Name of file or the file-like to write the new DICOM file to.
+         write_like_original : bool, optional
+             If ``True`` (default), preserves the following information from
+@@ -2238,7 +2239,7 @@ class FileDataset(Dataset):
+ 
+         Parameters
+         ----------
+-        filename_or_obj : str or BytesIO or None
++        filename_or_obj : str or PathLike or BytesIO or None
+             Full path and filename to the file, memory buffer object, or
+             ``None`` if is a :class:`io.BytesIO`.
+         dataset : Dataset or dict
+@@ -2263,6 +2264,7 @@ class FileDataset(Dataset):
+         self.is_implicit_VR = is_implicit_VR
+         self.is_little_endian = is_little_endian
+         filename = None
++        filename_or_obj = path_from_pathlike(filename_or_obj)
+         if isinstance(filename_or_obj, str):
+             filename = filename_or_obj
+             self.fileobj_type = open
+diff --git a/pydicom/dicomdir.py b/pydicom/dicomdir.py
+index 1925c24c6..4e6b55035 100644
+--- a/pydicom/dicomdir.py
++++ b/pydicom/dicomdir.py
+@@ -28,7 +28,7 @@ class DicomDir(FileDataset):
+ 
+         Parameters
+         ----------
+-        filename_or_obj : str or None
++        filename_or_obj : str or PathLike or file-like or None
+             Full path and filename to the file of ``None`` if
+             :class:`io.BytesIO`.
+         dataset : dataset.Dataset
+diff --git a/pydicom/filereader.py b/pydicom/filereader.py
+index 887cc9379..ebf6b1b2f 100644
+--- a/pydicom/filereader.py
++++ b/pydicom/filereader.py
+@@ -19,7 +19,7 @@ from pydicom.dataset import (Dataset, FileDataset)
+ from pydicom.dicomdir import DicomDir
+ from pydicom.errors import InvalidDicomError
+ from pydicom.filebase import DicomFile
+-from pydicom.fileutil import read_undefined_length_value
++from pydicom.fileutil import read_undefined_length_value, path_from_pathlike
+ from pydicom.misc import size_in_bytes
+ from pydicom.sequence import Sequence
+ from pydicom.tag import (ItemTag, SequenceDelimiterTag, TupleTag, Tag, BaseTag)
+@@ -769,7 +769,7 @@ def dcmread(fp, defer_size=None, stop_before_pixels=False,
+ 
+     Parameters
+     ----------
+-    fp : str or file-like
++    fp : str or PathLike or file-like
+         Either a file-like object, or a string containing the file name. If a
+         file-like object, the caller is responsible for closing it.
+     defer_size : int or str or None, optional
+@@ -829,6 +829,7 @@ def dcmread(fp, defer_size=None, stop_before_pixels=False,
+     """
+     # Open file if not already a file object
+     caller_owns_file = True
++    fp = path_from_pathlike(fp)
+     if isinstance(fp, str):
+         # caller provided a file name; we own the file handle
+         caller_owns_file = False
+diff --git a/pydicom/fileutil.py b/pydicom/fileutil.py
+index affcc7d70..5ce003e73 100644
+--- a/pydicom/fileutil.py
++++ b/pydicom/fileutil.py
+@@ -1,6 +1,8 @@
+ # Copyright 2008-2018 pydicom authors. See LICENSE file for details.
+ """Functions for reading to certain bytes, e.g. delimiters."""
+-
++import os
++import pathlib
++import sys
+ from struct import pack, unpack
+ 
+ from pydicom.misc import size_in_bytes
+@@ -93,7 +95,7 @@ def read_undefined_length_value(fp,
+                                 is_little_endian,
+                                 delimiter_tag,
+                                 defer_size=None,
+-                                read_size=1024*8):
++                                read_size=1024 * 8):
+     """Read until `delimiter_tag` and return the value up to that point.
+ 
+     On completion, the file will be set to the first byte after the delimiter
+@@ -260,3 +262,32 @@ def read_delimiter_item(fp, delimiter):
+     if length != 0:
+         logger.warn("Expected delimiter item to have length 0, "
+                     "got %d at file position 0x%x", length, fp.tell() - 4)
++
++
++def path_from_pathlike(file_object):
++    """Returns the path if `file_object` is a path-like object, otherwise the
++    original `file_object`.
++
++    Parameters
++    ----------
++    file_object: str or PathLike or file-like
++
++    Returns
++    -------
++    str or file-like
++        the string representation of the given path object, or the object
++        itself in case of an object not representing a path.
++
++    ..note:
++
++        ``PathLike`` objects have been introduced in Python 3.6. In Python 3.5,
++        only objects of type :class:`pathlib.Path` are considered.
++    """
++    if sys.version_info < (3, 6):
++        if isinstance(file_object, pathlib.Path):
++            return str(file_object)
++        return file_object
++    try:
++        return os.fspath(file_object)
++    except TypeError:
++        return file_object
+diff --git a/pydicom/filewriter.py b/pydicom/filewriter.py
+index 7279df77b..0e1216686 100644
+--- a/pydicom/filewriter.py
++++ b/pydicom/filewriter.py
+@@ -11,6 +11,7 @@ from pydicom.charset import (
+ from pydicom.dataelem import DataElement_from_raw
+ from pydicom.dataset import Dataset, validate_file_meta
+ from pydicom.filebase import DicomFile, DicomFileLike, DicomBytesIO
++from pydicom.fileutil import path_from_pathlike
+ from pydicom.multival import MultiValue
+ from pydicom.tag import (Tag, ItemTag, ItemDelimiterTag, SequenceDelimiterTag,
+                          tag_in_exception)
+@@ -810,7 +811,7 @@ def dcmwrite(filename, dataset, write_like_original=True):
+ 
+     Parameters
+     ----------
+-    filename : str or file-like
++    filename : str or PathLike or file-like
+         Name of file or the file-like to write the new DICOM file to.
+     dataset : pydicom.dataset.FileDataset
+         Dataset holding the DICOM information; e.g. an object read with
+@@ -883,6 +884,7 @@ def dcmwrite(filename, dataset, write_like_original=True):
+ 
+     caller_owns_file = True
+     # Open file if not already a file object
++    filename = path_from_pathlike(filename)
+     if isinstance(filename, str):
+         fp = DicomFile(filename, 'wb')
+         # caller provided a file name; we own the file handle
++ source /opt/miniconda3/bin/activate
+++ _CONDA_ROOT=/opt/miniconda3
+++ . /opt/miniconda3/etc/profile.d/conda.sh
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ '[' -z x ']'
+++ conda activate
+++ local cmd=activate
+++ case "$cmd" in
+++ __conda_activate activate
+++ '[' -n '' ']'
+++ local ask_conda
++++ PS1='(testbed) '
++++ __conda_exe shell.posix activate
++++ /opt/miniconda3/bin/conda shell.posix activate
+++ ask_conda='PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ eval 'PS1='\''(base) '\''
+export PATH='\''/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3'\''
+export CONDA_SHLVL='\''3'\''
+export CONDA_DEFAULT_ENV='\''base'\''
+export CONDA_PROMPT_MODIFIER='\''(base) '\''
+export CONDA_PREFIX_2='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++++ PS1='(base) '
++++ export PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ PATH=/opt/miniconda3/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
++++ export CONDA_PREFIX=/opt/miniconda3
++++ CONDA_PREFIX=/opt/miniconda3
++++ export CONDA_SHLVL=3
++++ CONDA_SHLVL=3
++++ export CONDA_DEFAULT_ENV=base
++++ CONDA_DEFAULT_ENV=base
++++ export 'CONDA_PROMPT_MODIFIER=(base) '
++++ CONDA_PROMPT_MODIFIER='(base) '
++++ export CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ CONDA_PREFIX_2=/opt/miniconda3/envs/testbed
++++ export CONDA_EXE=/opt/miniconda3/bin/conda
++++ CONDA_EXE=/opt/miniconda3/bin/conda
++++ export _CE_M=
++++ _CE_M=
++++ export _CE_CONDA=
++++ _CE_CONDA=
++++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ __conda_hashr
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
++ conda activate testbed
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate testbed
++ '[' -n '' ']'
++ local ask_conda
+++ PS1='(base) '
+++ __conda_exe shell.posix activate testbed
+++ /opt/miniconda3/bin/conda shell.posix activate testbed
++ ask_conda='PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
++ eval 'PS1='\''(testbed) '\''
+export PATH='\''/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'\''
+export CONDA_PREFIX='\''/opt/miniconda3/envs/testbed'\''
+export CONDA_SHLVL='\''4'\''
+export CONDA_DEFAULT_ENV='\''testbed'\''
+export CONDA_PROMPT_MODIFIER='\''(testbed) '\''
+export CONDA_PREFIX_3='\''/opt/miniconda3'\''
+export CONDA_EXE='\''/opt/miniconda3/bin/conda'\''
+export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+export CONDA_PYTHON_EXE='\''/opt/miniconda3/bin/python'\'''
+++ PS1='(testbed) '
+++ export PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ PATH=/opt/miniconda3/envs/testbed/bin:/opt/miniconda3/condabin:/opt/miniconda3/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+++ export CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ CONDA_PREFIX=/opt/miniconda3/envs/testbed
+++ export CONDA_SHLVL=4
+++ CONDA_SHLVL=4
+++ export CONDA_DEFAULT_ENV=testbed
+++ CONDA_DEFAULT_ENV=testbed
+++ export 'CONDA_PROMPT_MODIFIER=(testbed) '
+++ CONDA_PROMPT_MODIFIER='(testbed) '
+++ export CONDA_PREFIX_3=/opt/miniconda3
+++ CONDA_PREFIX_3=/opt/miniconda3
+++ export CONDA_EXE=/opt/miniconda3/bin/conda
+++ CONDA_EXE=/opt/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/opt/miniconda3/bin/python
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ python -m pip install -e .
+Obtaining file:///testbed
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: pydicom
+  Attempting uninstall: pydicom
+    Found existing installation: pydicom 2.0.0.dev0
+    Uninstalling pydicom-2.0.0.dev0:
+      Successfully uninstalled pydicom-2.0.0.dev0
+  DEPRECATION: Legacy editable install of pydicom==2.0.0.dev0 from file:///testbed (setup.py develop) is deprecated. pip 25.0 will enforce this behaviour change. A possible replacement is to add a pyproject.toml or enable --use-pep517, and use setuptools >= 64. If the resulting installation is not behaving as expected, try using --config-settings editable_mode=compat. Please consult the setuptools documentation for more information. Discussion can be found at https://github.com/pypa/pip/issues/11457
+  Running setup.py develop for pydicom
+Successfully installed pydicom
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
++ git checkout 00c248441ffb8b7d46c6d855b723e696a8f5aada pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+error: pathspec 'pydicom/tests/test_fileutil.py' did not match any file(s) known to git
++ git apply -v -
+Checking patch pydicom/tests/test_filereader.py...
+Checking patch pydicom/tests/test_fileutil.py...
+Checking patch pydicom/tests/test_filewriter.py...
+Applied patch pydicom/tests/test_filereader.py cleanly.
+Applied patch pydicom/tests/test_fileutil.py cleanly.
+Applied patch pydicom/tests/test_filewriter.py cleanly.
++ : '>>>>> Start Test Output'
++ pytest -rA pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+============================= test session starts ==============================
+platform linux -- Python 3.8.20, pytest-8.3.5, pluggy-1.5.0
+rootdir: /testbed
+collected 260 items
+
+pydicom/tests/test_filereader.py ...........................F........F.. [ 15%]
+...FFFF...............................FFFFFFFFFFFFsFFFFF.........        [ 40%]
+pydicom/tests/test_fileutil.py ...                                       [ 41%]
+pydicom/tests/test_filewriter.py FFFFFFFFFFFF.FFFFFFFFFFFFFF.FFFF....... [ 56%]
+...........................F..F.....................................FFFF [ 83%]
+FFFFFFFFFFFFF.FFFFFF......F.....F...FFFF.F                               [100%]
+
+=================================== FAILURES ===================================
+____________________ TestReader.test_long_specific_char_set ____________________
+
+encodings = ['ISO 2022IR 100', 'ISO 2022IR 100', 'ISO 2022IR 100', 'ISO 2022IR 100', 'ISO 2022IR 100', 'ISO 2022IR 100', ...]
+
+    def convert_encodings(encodings):
+        """Convert DICOM `encodings` into corresponding Python encodings.
+    
+        Handles some common spelling mistakes and issues a warning in this case.
+    
+        Handles stand-alone encodings: if they are the first encodings,
+        additional encodings are ignored, if they are not the first encoding,
+        they are ignored. In both cases, a warning is issued.
+    
+        Invalid encodings are replaced with the default encoding with a
+        respective warning issued, if
+        :func:`enforce_valid_values<pydicom.config.enforce_valid_values>` is
+        ``False``, otherwise an exception is raised.
+    
+        Parameters
+        ----------
+        encodings : list of str
+            The list of encodings as read from (0008,0005) *Specific Character
+            Set*.
+    
+        Returns
+        -------
+        list of str
+            A :class:`list` of Python encodings corresponding to the DICOM
+            encodings. If an encoding is already a Python encoding, it is returned
+            unchanged. Encodings with common spelling errors are replaced by the
+            correct encoding, and invalid encodings are replaced with the default
+            encoding if
+            :func:`enforce_valid_values<pydicom.config.enforce_valid_values>` is
+            ``False``.
+    
+        Raises
+        ------
+        LookupError
+            If `encodings` contains a value that could not be converted and
+            :func:`enforce_valid_values<pydicom.config.enforce_valid_values>` is
+            ``True``.
+        """
+    
+        # If a list if passed, we don't want to modify the list in place so copy it
+        encodings = encodings[:]
+    
+        if isinstance(encodings, str):
+            encodings = [encodings]
+        elif not encodings[0]:
+            encodings[0] = 'ISO_IR 6'
+    
+        py_encodings = []
+        for encoding in encodings:
+            try:
+>               py_encodings.append(python_encoding[encoding])
+E               KeyError: 'ISO 2022IR 100'
+
+pydicom/charset.py:648: KeyError
+
+During handling of the above exception, another exception occurred:
+
+encoding = 'ISO 2022IR 100'
+
+    def _python_encoding_for_corrected_encoding(encoding):
+        """Try to replace the given invalid encoding with a valid encoding by
+        checking for common spelling errors, and return the correct Python
+        encoding for that encoding. Otherwise check if the
+        encoding is already a valid Python encoding, and return that. If both
+        attempts fail, return the default encoding.
+        Issue a warning for the invalid encoding except for the case where it is
+        already converted.
+        """
+        # standard encodings
+        patched = None
+        if re.match('^ISO[^_]IR', encoding) is not None:
+            patched = 'ISO_IR' + encoding[6:]
+        # encodings with code extensions
+        elif re.match('^(?=ISO.2022.IR.)(?!ISO 2022 IR )',
+                      encoding) is not None:
+            patched = 'ISO 2022 IR ' + encoding[12:]
+    
+        if patched:
+            # handle encoding patched for common spelling errors
+            try:
+                py_encoding = python_encoding[patched]
+                _warn_about_invalid_encoding(encoding, patched)
+                return py_encoding
+            except KeyError:
+                _warn_about_invalid_encoding(encoding)
+                return default_encoding
+    
+        # fallback: assume that it is already a python encoding
+        try:
+>           codecs.lookup(encoding)
+E           LookupError: unknown encoding: ISO 2022IR 100
+
+pydicom/charset.py:689: LookupError
+
+During handling of the above exception, another exception occurred:
+
+tag = (0008, 0005)
+
+    @contextmanager
+    def tag_in_exception(tag):
+        """Use `tag` within a context.
+    
+        Used to include the tag details in the traceback message when an exception
+        is raised within the context.
+    
+        Parameters
+        ----------
+        tag : BaseTag
+            The tag to use in the context.
+        """
+        try:
+>           yield
+
+pydicom/tag.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pydicom/filewriter.py:543: in write_dataset
+    write_data_element(fp, dataset.get_item(tag), dataset_encoding)
+pydicom/filewriter.py:462: in write_data_element
+    encodings = convert_encodings(encodings)
+pydicom/charset.py:651: in convert_encodings
+    _python_encoding_for_corrected_encoding(encoding))
+pydicom/charset.py:692: in _python_encoding_for_corrected_encoding
+    _warn_about_invalid_encoding(encoding)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+encoding = 'ISO 2022IR 100', patched_encoding = None
+
+    def _warn_about_invalid_encoding(encoding, patched_encoding=None):
+        """Issue a warning for the given invalid encoding.
+        If patched_encoding is given, it is mentioned as the
+        replacement encoding, other the default encoding.
+        If no replacement encoding is given, and config.enforce_valid_values
+        is set, LookupError is raised.
+        """
+        if patched_encoding is None:
+            if config.enforce_valid_values:
+>               raise LookupError(
+                    "Unknown encoding '{}'".format(encoding))
+E               LookupError: Unknown encoding 'ISO 2022IR 100'
+
+pydicom/charset.py:705: LookupError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filereader.TestReader object at 0x7fa9545d41f0>
+
+    def test_long_specific_char_set(self):
+        """Test that specific character set is read even if it is longer
+         than defer_size"""
+        ds = Dataset()
+    
+        long_specific_char_set_value = ['ISO 2022IR 100'] * 9
+        ds.add(DataElement(0x00080005, 'CS', long_specific_char_set_value))
+    
+        msg = (
+            r"Unknown encoding 'ISO 2022IR 100' - using default encoding "
+            r"instead"
+        )
+    
+        fp = BytesIO()
+        file_ds = FileDataset(fp, ds)
+        with pytest.warns(UserWarning, match=msg):
+>           file_ds.save_as(fp, write_like_original=True)
+
+pydicom/tests/test_filereader.py:458: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pydicom/dataset.py:1795: in save_as
+    pydicom.dcmwrite(filename, self, write_like_original)
+pydicom/filewriter.py:935: in dcmwrite
+    write_dataset(fp, get_item(dataset, slice(0x00010000, None)))
+pydicom/filewriter.py:543: in write_dataset
+    write_data_element(fp, dataset.get_item(tag), dataset_encoding)
+/opt/miniconda3/envs/testbed/lib/python3.8/contextlib.py:131: in __exit__
+    self.gen.throw(type, value, traceback)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+tag = (0008, 0005)
+
+    @contextmanager
+    def tag_in_exception(tag):
+        """Use `tag` within a context.
+    
+        Used to include the tag details in the traceback message when an exception
+        is raised within the context.
+    
+        Parameters
+        ----------
+        tag : BaseTag
+            The tag to use in the context.
+        """
+        try:
+            yield
+        except Exception as ex:
+            stack_trace = traceback.format_exc()
+            msg = 'With tag {0} got exception: {1}\n{2}'.format(
+                tag,
+                str(ex),
+                stack_trace)
+>           raise type(ex)(msg)
+E           LookupError: With tag (0008, 0005) got exception: Unknown encoding 'ISO 2022IR 100'
+E           Traceback (most recent call last):
+E             File "/testbed/pydicom/charset.py", line 648, in convert_encodings
+E               py_encodings.append(python_encoding[encoding])
+E           KeyError: 'ISO 2022IR 100'
+E           
+E           During handling of the above exception, another exception occurred:
+E           
+E           Traceback (most recent call last):
+E             File "/testbed/pydicom/charset.py", line 689, in _python_encoding_for_corrected_encoding
+E               codecs.lookup(encoding)
+E           LookupError: unknown encoding: ISO 2022IR 100
+E           
+E           During handling of the above exception, another exception occurred:
+E           
+E           Traceback (most recent call last):
+E             File "/testbed/pydicom/tag.py", line 27, in tag_in_exception
+E               yield
+E             File "/testbed/pydicom/filewriter.py", line 543, in write_dataset
+E               write_data_element(fp, dataset.get_item(tag), dataset_encoding)
+E             File "/testbed/pydicom/filewriter.py", line 462, in write_data_element
+E               encodings = convert_encodings(encodings)
+E             File "/testbed/pydicom/charset.py", line 651, in convert_encodings
+E               _python_encoding_for_corrected_encoding(encoding))
+E             File "/testbed/pydicom/charset.py", line 692, in _python_encoding_for_corrected_encoding
+E               _warn_about_invalid_encoding(encoding)
+E             File "/testbed/pydicom/charset.py", line 705, in _warn_about_invalid_encoding
+E               raise LookupError(
+E           LookupError: Unknown encoding 'ISO 2022IR 100'
+
+pydicom/tag.py:34: LookupError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filereader.TestReader object at 0x7fa9545d41f0>
+
+    def test_long_specific_char_set(self):
+        """Test that specific character set is read even if it is longer
+         than defer_size"""
+        ds = Dataset()
+    
+        long_specific_char_set_value = ['ISO 2022IR 100'] * 9
+        ds.add(DataElement(0x00080005, 'CS', long_specific_char_set_value))
+    
+        msg = (
+            r"Unknown encoding 'ISO 2022IR 100' - using default encoding "
+            r"instead"
+        )
+    
+        fp = BytesIO()
+        file_ds = FileDataset(fp, ds)
+        with pytest.warns(UserWarning, match=msg):
+>           file_ds.save_as(fp, write_like_original=True)
+E           Failed: DID NOT WARN. No warnings of type (<class 'UserWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+pydicom/tests/test_filereader.py:458: Failed
+________________ TestReader.test_file_meta_dataset_implicit_vr _________________
+
+self = <pydicom.tests.test_filereader.TestReader object at 0x7fa9545f33d0>
+
+    def test_file_meta_dataset_implicit_vr(self):
+        """Test reading a file meta dataset that is implicit VR"""
+    
+        bytestream = (b'\x02\x00\x10\x00\x12\x00\x00\x00'
+                      b'\x31\x2e\x32\x2e\x38\x34\x30\x2e'
+                      b'\x31\x30\x30\x30\x38\x2e\x31\x2e'
+                      b'\x32\x00')
+        fp = BytesIO(bytestream)
+        with pytest.warns(UserWarning):
+>           ds = dcmread(fp, force=True)
+
+pydicom/tests/test_filereader.py:619: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pydicom/filereader.py:863: in dcmread
+    dataset = read_partial(fp, stop_when, defer_size=defer_size,
+pydicom/filereader.py:663: in read_partial
+    file_meta_dataset = _read_file_meta_info(fileobj)
+pydicom/filereader.py:519: in _read_file_meta_info
+    file_meta = read_dataset(fp, is_implicit_VR=False, is_little_endian=True,
+pydicom/filereader.py:355: in read_dataset
+    is_implicit_VR = _is_implicit_vr(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+fp = <_io.BytesIO object at 0x7fa954a32e50>, implicit_vr_is_assumed = False
+is_little_endian = True
+stop_when = <function _read_file_meta_info.<locals>._not_group_0002 at 0x7fa9549a1790>
+
+    def _is_implicit_vr(fp, implicit_vr_is_assumed, is_little_endian, stop_when):
+        """Check if the real VR is explicit or implicit.
+    
+        Parameters
+        ----------
+        fp : an opened file object
+        implicit_vr_is_assumed : bool
+            True if implicit VR is assumed.
+            If this does not match with the real transfer syntax, a user warning
+            will be issued.
+        is_little_endian : bool
+            True if file has little endian transfer syntax.
+            Needed to interpret the first tag.
+        stop_when : None, optional
+            Optional call_back function which can terminate reading.
+            Needed to check if the next tag still belongs to the read dataset.
+    
+        Returns
+        -------
+        True if implicit VR is used, False otherwise.
+        """
+        tag_bytes = fp.read(4)
+        vr = fp.read(2)
+        if len(vr) < 2:
+            return implicit_vr_is_assumed
+    
+        # it is sufficient to check if the VR is in valid ASCII range, as it is
+        # extremely unlikely that the tag length accidentally has such a
+        # representation - this would need the first tag to be longer than 16kB
+        # (e.g. it should be > 0x4141 = 16705 bytes)
+        found_implicit = not (0x40 < vr[0] < 0x5B and 0x40 < vr[1] < 0x5B)
+    
+        if found_implicit != implicit_vr_is_assumed:
+            # first check if the tag still belongs to the dataset if stop_when
+            # is given - if not, the dataset is empty and we just return
+            endian_chr = "<" if is_little_endian else ">"
+            tag = TupleTag(unpack(endian_chr + "HH", tag_bytes))
+            if stop_when is not None and stop_when(tag, vr, 0):
+                return found_implicit
+    
+            # got to the real problem - warn or raise depending on config
+            found_vr = 'implicit' if found_implicit else 'explicit'
+            expected_vr = 'implicit' if not found_implicit else 'explicit'
+            message = ('Expected {0} VR, but found {1} VR - using {1} VR for '
+                       'reading'.format(expected_vr, found_vr))
+            if config.enforce_valid_values:
+>               raise InvalidDicomError(message)
+E               pydicom.errors.InvalidDicomError: Expected explicit VR, but found implicit VR - using implicit VR for reading
+
+pydicom/filereader.py:303: InvalidDicomError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filereader.TestReader object at 0x7fa9545f33d0>
+
+    def test_file_meta_dataset_implicit_vr(self):
+        """Test reading a file meta dataset that is implicit VR"""
+    
+        bytestream = (b'\x02\x00\x10\x00\x12\x00\x00\x00'
+                      b'\x31\x2e\x32\x2e\x38\x34\x30\x2e'
+                      b'\x31\x30\x30\x30\x38\x2e\x31\x2e'
+                      b'\x32\x00')
+        fp = BytesIO(bytestream)
+        with pytest.warns(UserWarning):
+>           ds = dcmread(fp, force=True)
+E           Failed: DID NOT WARN. No warnings of type (<class 'UserWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+pydicom/tests/test_filereader.py:619: Failed
+___________ TestIncorrectVR.test_implicit_vr_expected_explicit_used ____________
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb520>
+
+    def test_implicit_vr_expected_explicit_used(self):
+        msg = ('Expected implicit VR, but found explicit VR - '
+               'using explicit VR for reading')
+    
+        with pytest.warns(UserWarning, match=msg):
+            ds = read_dataset(
+>               self.ds_explicit, is_implicit_VR=True, is_little_endian=True
+            )
+E           AttributeError: 'TestIncorrectVR' object has no attribute 'ds_explicit'
+
+pydicom/tests/test_filereader.py:704: AttributeError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb520>
+
+    def test_implicit_vr_expected_explicit_used(self):
+        msg = ('Expected implicit VR, but found explicit VR - '
+               'using explicit VR for reading')
+    
+        with pytest.warns(UserWarning, match=msg):
+>           ds = read_dataset(
+                self.ds_explicit, is_implicit_VR=True, is_little_endian=True
+            )
+E           Failed: DID NOT WARN. No warnings of type (<class 'UserWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+pydicom/tests/test_filereader.py:703: Failed
+________ TestIncorrectVR.test_implicit_vr_expected_explicit_used_strict ________
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb250>
+
+    def test_implicit_vr_expected_explicit_used_strict(self):
+        config.enforce_valid_values = True
+        msg = ('Expected implicit VR, but found explicit VR - '
+               'using explicit VR for reading')
+    
+        with pytest.raises(InvalidDicomError, match=msg):
+            read_dataset(
+>               self.ds_explicit, is_implicit_VR=True, is_little_endian=True
+            )
+E           AttributeError: 'TestIncorrectVR' object has no attribute 'ds_explicit'
+
+pydicom/tests/test_filereader.py:716: AttributeError
+___________ TestIncorrectVR.test_explicit_vr_expected_implicit_used ____________
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb3a0>
+
+    def test_explicit_vr_expected_implicit_used(self):
+        msg = ('Expected explicit VR, but found implicit VR - '
+               'using implicit VR for reading')
+    
+        with pytest.warns(UserWarning, match=msg):
+            ds = read_dataset(
+>               self.ds_implicit, is_implicit_VR=False, is_little_endian=True
+            )
+E           AttributeError: 'TestIncorrectVR' object has no attribute 'ds_implicit'
+
+pydicom/tests/test_filereader.py:725: AttributeError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb3a0>
+
+    def test_explicit_vr_expected_implicit_used(self):
+        msg = ('Expected explicit VR, but found implicit VR - '
+               'using implicit VR for reading')
+    
+        with pytest.warns(UserWarning, match=msg):
+>           ds = read_dataset(
+                self.ds_implicit, is_implicit_VR=False, is_little_endian=True
+            )
+E           Failed: DID NOT WARN. No warnings of type (<class 'UserWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+pydicom/tests/test_filereader.py:724: Failed
+________ TestIncorrectVR.test_explicit_vr_expected_implicit_used_strict ________
+
+self = <pydicom.tests.test_filereader.TestIncorrectVR object at 0x7fa9545fb9d0>
+
+    def test_explicit_vr_expected_implicit_used_strict(self):
+        config.enforce_valid_values = True
+        msg = ('Expected explicit VR, but found implicit VR - '
+               'using implicit VR for reading')
+        with pytest.raises(InvalidDicomError, match=msg):
+            read_dataset(
+>               self.ds_implicit, is_implicit_VR=False, is_little_endian=True
+            )
+E           AttributeError: 'TestIncorrectVR' object has no attribute 'ds_implicit'
+
+pydicom/tests/test_filereader.py:736: AttributeError
+_______________ TestReadDataElement.test_read_OD_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a3a0>
+
+    def test_read_OD_implicit_little(self):
+        """Check creation of OD DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:886: AttributeError
+_______________ TestReadDataElement.test_read_OD_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a190>
+
+    def test_read_OD_explicit_little(self):
+        """Check creation of OD DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:895: AttributeError
+_______________ TestReadDataElement.test_read_OL_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a040>
+
+    def test_read_OL_implicit_little(self):
+        """Check creation of OL DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:904: AttributeError
+_______________ TestReadDataElement.test_read_OL_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a580>
+
+    def test_read_OL_explicit_little(self):
+        """Check creation of OL DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:913: AttributeError
+_______________ TestReadDataElement.test_read_UC_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a5b0>
+
+    def test_read_UC_implicit_little(self):
+        """Check creation of DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:922: AttributeError
+_______________ TestReadDataElement.test_read_UC_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a9a0>
+
+    def test_read_UC_explicit_little(self):
+        """Check creation of DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:934: AttributeError
+_______________ TestReadDataElement.test_read_UR_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a520>
+
+    def test_read_UR_implicit_little(self):
+        """Check creation of DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:946: AttributeError
+_______________ TestReadDataElement.test_read_UR_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491ae50>
+
+    def test_read_UR_explicit_little(self):
+        """Check creation of DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:958: AttributeError
+_______________________ TestReadDataElement.test_read_AE _______________________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491a550>
+
+    def test_read_AE(self):
+        """Check creation of AE DataElement from byte data works correctly."""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:970: AttributeError
+_______________ TestReadDataElement.test_read_OV_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa95491af40>
+
+    def test_read_OV_implicit_little(self):
+        """Check reading element with VR of OV encoded as implicit"""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:975: AttributeError
+_______________ TestReadDataElement.test_read_OV_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa954941f40>
+
+    def test_read_OV_explicit_little(self):
+        """Check reading element with VR of OV encoded as explicit"""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:990: AttributeError
+_______________ TestReadDataElement.test_read_SV_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa954941100>
+
+    def test_read_SV_implicit_little(self):
+        """Check reading element with VR of SV encoded as implicit"""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:1005: AttributeError
+_______________ TestReadDataElement.test_read_UV_implicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa954941490>
+
+    def test_read_UV_implicit_little(self):
+        """Check reading element with VR of UV encoded as implicit"""
+>       ds = dcmread(self.fp, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp'
+
+pydicom/tests/test_filereader.py:1044: AttributeError
+_______________ TestReadDataElement.test_read_UV_explicit_little _______________
+
+self = <pydicom.tests.test_filereader.TestReadDataElement object at 0x7fa954941670>
+
+    def test_read_UV_explicit_little(self):
+        """Check reading element with VR of UV encoded as explicit"""
+>       ds = dcmread(self.fp_ex, force=True)
+E       AttributeError: 'TestReadDataElement' object has no attribute 'fp_ex'
+
+pydicom/tests/test_filereader.py:1063: AttributeError
+_______________________ TestDeferredRead.test_time_check _______________________
+
+self = <pydicom.tests.test_filereader.TestDeferredRead object at 0x7fa954941a60>
+
+    def test_time_check(self):
+        """Deferred read warns if file has been modified"""
+>       ds = dcmread(self.testfile_name, defer_size='2 kB')
+E       AttributeError: 'TestDeferredRead' object has no attribute 'testfile_name'
+
+pydicom/tests/test_filereader.py:1096: AttributeError
+______________________ TestDeferredRead.test_file_exists _______________________
+
+self = <pydicom.tests.test_filereader.TestDeferredRead object at 0x7fa954941bb0>
+
+    def test_file_exists(self):
+        """Deferred read raises error if file no longer exists."""
+>       ds = dcmread(self.testfile_name, defer_size=2000)
+E       AttributeError: 'TestDeferredRead' object has no attribute 'testfile_name'
+
+pydicom/tests/test_filereader.py:1108: AttributeError
+____________________ TestDeferredRead.test_values_identical ____________________
+
+self = <pydicom.tests.test_filereader.TestDeferredRead object at 0x7fa954941d30>
+
+    def test_values_identical(self):
+        """Deferred values exactly matches normal read."""
+>       ds_norm = dcmread(self.testfile_name)
+E       AttributeError: 'TestDeferredRead' object has no attribute 'testfile_name'
+
+pydicom/tests/test_filereader.py:1115: AttributeError
+___________________________ TestWriteFile.testRTPlan ___________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954603cd0>
+
+    def testRTPlan(self):
+        """Input file, write back and verify
+           them identical (RT Plan file)"""
+>       self.compare(rtplan_name)
+
+pydicom/tests/test_filewriter.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954603cd0>
+in_filename = '/testbed/pydicom/data/test_files/rtplan.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+___________________________ TestWriteFile.testRTDose ___________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954603fd0>
+
+    def testRTDose(self):
+        """Input file, write back and
+           verify them identical (RT Dose file)"""
+>       self.compare(rtdose_name)
+
+pydicom/tests/test_filewriter.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954603fd0>
+in_filename = '/testbed/pydicom/data/test_files/rtdose.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________________________ TestWriteFile.testCT _____________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8e80>
+
+    def testCT(self):
+        """Input file, write back and
+           verify them identical (CT file)....."""
+>       self.compare(ct_name)
+
+pydicom/tests/test_filewriter.py:119: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8e80>
+in_filename = '/testbed/pydicom/data/test_files/CT_small.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________________________ TestWriteFile.testMR _____________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d87c0>
+
+    def testMR(self):
+        """Input file, write back and verify
+           them identical (MR file)....."""
+>       self.compare(mr_name)
+
+pydicom/tests/test_filewriter.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d87c0>
+in_filename = '/testbed/pydicom/data/test_files/MR_small.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+__________________________ TestWriteFile.testUnicode ___________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8b80>
+
+    def testUnicode(self):
+        """Ensure decoded string DataElements
+           are written to file properly"""
+>       self.compare(unicode_name)
+
+pydicom/tests/test_filewriter.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8b80>
+in_filename = '/testbed/pydicom/data/charset_files/chrH31.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+__________________________ TestWriteFile.testMultiPN ___________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8a60>
+
+    def testMultiPN(self):
+        """Ensure multiple Person Names are written
+           to the file correctly."""
+>       self.compare(multiPN_name)
+
+pydicom/tests/test_filewriter.py:134: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8a60>
+in_filename = '/testbed/pydicom/data/charset_files/chrFrenMulti.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+__________________________ TestWriteFile.testJPEG2000 __________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8340>
+
+    def testJPEG2000(self):
+        """Input file, write back and verify
+           them identical (JPEG2K file)."""
+>       self.compare(jpeg_name)
+
+pydicom/tests/test_filewriter.py:139: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8340>
+in_filename = '/testbed/pydicom/data/test_files/JPEG2000.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+___________________ TestWriteFile.test_pathlib_path_filename ___________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d83d0>
+
+    def test_pathlib_path_filename(self):
+        """Check that file can be written using pathlib.Path"""
+        ds = dcmread(Path(ct_name))
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:144: AttributeError
+_____________________ TestWriteFile.testListItemWriteBack ______________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954603970>
+
+    def testListItemWriteBack(self):
+        """Change item in a list and confirm
+          it is written to file"""
+        DS_expected = 0
+        CS_expected = "new"
+        SS_expected = 999
+        ds = dcmread(ct_name)
+        ds.ImagePositionPatient[2] = DS_expected
+        ds.ImageType[1] = CS_expected
+        ds[(0x0043, 0x1012)].value[0] = SS_expected
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:159: AttributeError
+______________________ TestWriteFile.testwrite_short_uid _______________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d89a0>
+
+    def testwrite_short_uid(self):
+        ds = dcmread(rtplan_name)
+        ds.SOPInstanceUID = "1.2"
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:170: AttributeError
+________________________ TestWriteFile.test_write_no_ts ________________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8040>
+
+    def test_write_no_ts(self):
+        """Test reading a file with no ts and writing it out identically."""
+        ds = dcmread(no_ts)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:178: AttributeError
+___________________ TestWriteFile.test_write_double_filemeta ___________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d88b0>
+
+    def test_write_double_filemeta(self):
+        """Test writing file meta from Dataset doesn't work"""
+        ds = dcmread(ct_name)
+        ds.TransferSyntaxUID = '1.1'
+        with pytest.raises(ValueError):
+>           ds.save_as(self.file_out)
+E           AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:190: AttributeError
+_________________ TestWriteFile.test_write_removes_grouplength _________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa9545d8580>
+
+    def test_write_removes_grouplength(self):
+        ds = dcmread(color_pl_name)
+        assert 0x00080000 in ds
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:209: AttributeError
+___________________ TestWriteFile.test_write_empty_sequence ____________________
+
+self = <pydicom.tests.test_filewriter.TestWriteFile object at 0x7fa954042130>
+
+    def test_write_empty_sequence(self):
+        """Make sure that empty sequence is correctly written."""
+        # regression test for #1030
+        ds = read_file(get_testdata_file('test-SR.dcm'))
+>       ds.save_as(self.file_out)
+E       AttributeError: 'TestWriteFile' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:219: AttributeError
+_____________________ TestScratchWriteDateTime.testRTPlan ______________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da700>
+
+    def testRTPlan(self):
+        """Input file, write back and verify
+           them identical (RT Plan file)"""
+>       self.compare(rtplan_name)
+
+pydicom/tests/test_filewriter.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da700>
+in_filename = '/testbed/pydicom/data/test_files/rtplan.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________________ TestScratchWriteDateTime.testRTDose ______________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da6d0>
+
+    def testRTDose(self):
+        """Input file, write back and
+           verify them identical (RT Dose file)"""
+>       self.compare(rtdose_name)
+
+pydicom/tests/test_filewriter.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da6d0>
+in_filename = '/testbed/pydicom/data/test_files/rtdose.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_______________________ TestScratchWriteDateTime.testCT ________________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da910>
+
+    def testCT(self):
+        """Input file, write back and
+           verify them identical (CT file)....."""
+>       self.compare(ct_name)
+
+pydicom/tests/test_filewriter.py:119: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da910>
+in_filename = '/testbed/pydicom/data/test_files/CT_small.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_______________________ TestScratchWriteDateTime.testMR ________________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da100>
+
+    def testMR(self):
+        """Input file, write back and verify
+           them identical (MR file)....."""
+>       self.compare(mr_name)
+
+pydicom/tests/test_filewriter.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da100>
+in_filename = '/testbed/pydicom/data/test_files/MR_small.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________________ TestScratchWriteDateTime.testUnicode _____________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da460>
+
+    def testUnicode(self):
+        """Ensure decoded string DataElements
+           are written to file properly"""
+>       self.compare(unicode_name)
+
+pydicom/tests/test_filewriter.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da460>
+in_filename = '/testbed/pydicom/data/charset_files/chrH31.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________________ TestScratchWriteDateTime.testMultiPN _____________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da7f0>
+
+    def testMultiPN(self):
+        """Ensure multiple Person Names are written
+           to the file correctly."""
+>       self.compare(multiPN_name)
+
+pydicom/tests/test_filewriter.py:134: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da7f0>
+in_filename = '/testbed/pydicom/data/charset_files/chrFrenMulti.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+____________________ TestScratchWriteDateTime.testJPEG2000 _____________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da9d0>
+
+    def testJPEG2000(self):
+        """Input file, write back and verify
+           them identical (JPEG2K file)."""
+>       self.compare(jpeg_name)
+
+pydicom/tests/test_filewriter.py:139: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da9d0>
+in_filename = '/testbed/pydicom/data/test_files/JPEG2000.dcm'
+
+    def compare(self, in_filename):
+        """Read Dataset from in_filename, write to file, compare"""
+        with open(in_filename, 'rb') as f:
+            bytes_in = BytesIO(f.read())
+            bytes_in.seek(0)
+    
+        ds = dcmread(bytes_in)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:93: AttributeError
+_____________ TestScratchWriteDateTime.test_pathlib_path_filename ______________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545dac40>
+
+    def test_pathlib_path_filename(self):
+        """Check that file can be written using pathlib.Path"""
+        ds = dcmread(Path(ct_name))
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:144: AttributeError
+________________ TestScratchWriteDateTime.testListItemWriteBack ________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa96413b100>
+
+    def testListItemWriteBack(self):
+        """Change item in a list and confirm
+          it is written to file"""
+        DS_expected = 0
+        CS_expected = "new"
+        SS_expected = 999
+        ds = dcmread(ct_name)
+        ds.ImagePositionPatient[2] = DS_expected
+        ds.ImageType[1] = CS_expected
+        ds[(0x0043, 0x1012)].value[0] = SS_expected
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:159: AttributeError
+_________________ TestScratchWriteDateTime.testwrite_short_uid _________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa96413b160>
+
+    def testwrite_short_uid(self):
+        ds = dcmread(rtplan_name)
+        ds.SOPInstanceUID = "1.2"
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:170: AttributeError
+__________________ TestScratchWriteDateTime.test_write_no_ts ___________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa96413b280>
+
+    def test_write_no_ts(self):
+        """Test reading a file with no ts and writing it out identically."""
+        ds = dcmread(no_ts)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:178: AttributeError
+_____________ TestScratchWriteDateTime.test_write_double_filemeta ______________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa96413b2b0>
+
+    def test_write_double_filemeta(self):
+        """Test writing file meta from Dataset doesn't work"""
+        ds = dcmread(ct_name)
+        ds.TransferSyntaxUID = '1.1'
+        with pytest.raises(ValueError):
+>           ds.save_as(self.file_out)
+E           AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:190: AttributeError
+___________ TestScratchWriteDateTime.test_write_removes_grouplength ____________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa96413b4f0>
+
+    def test_write_removes_grouplength(self):
+        ds = dcmread(color_pl_name)
+        assert 0x00080000 in ds
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:209: AttributeError
+______________ TestScratchWriteDateTime.test_write_empty_sequence ______________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545da040>
+
+    def test_write_empty_sequence(self):
+        """Make sure that empty sequence is correctly written."""
+        # regression test for #1030
+        ds = read_file(get_testdata_file('test-SR.dcm'))
+>       ds.save_as(self.file_out)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:219: AttributeError
+_________________ TestScratchWriteDateTime.test_multivalue_DA __________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWriteDateTime object at 0x7fa9545dac10>
+
+    def test_multivalue_DA(self):
+        """Write DA/DT/TM data elements.........."""
+        multi_DA_expected = (date(1961, 8, 4), date(1963, 11, 22))
+        DA_expected = date(1961, 8, 4)
+        tzinfo = timezone(timedelta(seconds=-21600), '-0600')
+        multi_DT_expected = (datetime(1961, 8, 4), datetime(
+            1963, 11, 22, 12, 30, 0, 0,
+            timezone(timedelta(seconds=-21600), '-0600')))
+        multi_TM_expected = (time(1, 23, 45), time(11, 11, 11))
+        TM_expected = time(11, 11, 11, 1)
+        ds = dcmread(datetime_name)
+        # Add date/time data elements
+        ds.CalibrationDate = MultiValue(DA, multi_DA_expected)
+        ds.DateOfLastCalibration = DA(DA_expected)
+        ds.ReferencedDateTime = MultiValue(DT, multi_DT_expected)
+        ds.CalibrationTime = MultiValue(TM, multi_TM_expected)
+        ds.TimeOfLastCalibration = TM(TM_expected)
+>       ds.save_as(self.file_out, write_like_original=True)
+E       AttributeError: 'TestScratchWriteDateTime' object has no attribute 'file_out'
+
+pydicom/tests/test_filewriter.py:253: AttributeError
+______________________ TestWriteDataElement.test_empty_AT ______________________
+
+self = <pydicom.tests.test_filewriter.TestWriteDataElement object at 0x7fa9545da970>
+
+    def test_empty_AT(self):
+        """Write empty AT correctly.........."""
+        # Was issue 74
+        data_elem = DataElement(0x00280009, "AT", [])
+        expected = hex2bytes((
+            " 28 00 09 00"  # (0028,0009) Frame Increment Pointer
+            " 00 00 00 00"  # length 0
+        ))
+>       write_data_element(self.f1, data_elem)
+E       AttributeError: 'TestWriteDataElement' object has no attribute 'f1'
+
+pydicom/tests/test_filewriter.py:308: AttributeError
+______________ TestWriteAmbiguousVR.test_write_explicit_vr_raises ______________
+
+self = <pydicom.tests.test_filewriter.TestWriteAmbiguousVR object at 0x7fa96412dca0>
+
+    def test_write_explicit_vr_raises(self):
+        """Test writing explicit vr raises exception if unsolved element."""
+        ds = Dataset()
+        ds.PerimeterValue = b'\x00\x01'
+        with pytest.raises(ValueError):
+>           write_dataset(self.fp, ds)
+E           AttributeError: 'TestWriteAmbiguousVR' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1047: AttributeError
+__________________ TestScratchWrite.testImpl_LE_deflen_write ___________________
+
+self = <pydicom.tests.test_filewriter.TestScratchWrite object at 0x7fa96412d940>
+
+    def testImpl_LE_deflen_write(self):
+        """Scratch Write for implicit VR little endian, defined length SQs"""
+>       file_ds = FileDataset("test", self.ds)
+E       AttributeError: 'TestScratchWrite' object has no attribute 'ds'
+
+pydicom/tests/test_filewriter.py:1141: AttributeError
+__________________ TestWriteNonStandard.test_preamble_default __________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e5a90>
+
+    def test_preamble_default(self):
+        """Test that the default preamble is written correctly when present."""
+        ds = dcmread(ct_name)
+        ds.preamble = b'\x00' * 128
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1766: AttributeError
+__________________ TestWriteNonStandard.test_preamble_custom ___________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e5670>
+
+    def test_preamble_custom(self):
+        """Test that a custom preamble is written correctly when present."""
+        ds = dcmread(ct_name)
+        ds.preamble = b'\x01\x02\x03\x04' + b'\x00' * 124
+>       self.fp.seek(0)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1774: AttributeError
+____________________ TestWriteNonStandard.test_no_preamble _____________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e5af0>
+
+    def test_no_preamble(self):
+        """Test no preamble or prefix is written if preamble absent."""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds.preamble
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1784: AttributeError
+____________________ TestWriteNonStandard.test_ds_unchanged ____________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e59d0>
+
+    def test_ds_unchanged(self):
+        """Test writing the dataset doesn't change it."""
+        ds = dcmread(rtplan_name)
+        ref_ds = dcmread(rtplan_name)
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1796: AttributeError
+________________ TestWriteNonStandard.test_file_meta_unchanged _________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa954443250>
+
+    def test_file_meta_unchanged(self):
+        """Test no file_meta elements are added if missing."""
+        ds = dcmread(rtplan_name)
+        ds.file_meta = Dataset()
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1806: AttributeError
+______________________ TestWriteNonStandard.test_dataset _______________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa954443460>
+
+    def test_dataset(self):
+        """Test dataset written OK with no preamble or file meta"""
+        ds = dcmread(ct_name)
+        del ds.preamble
+        del ds.file_meta
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1814: AttributeError
+__________________ TestWriteNonStandard.test_preamble_dataset __________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9544435b0>
+
+    def test_preamble_dataset(self):
+        """Test dataset written OK with no file meta"""
+        ds = dcmread(ct_name)
+        del ds.file_meta
+        preamble = ds.preamble[:]
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1831: AttributeError
+__________________ TestWriteNonStandard.test_filemeta_dataset __________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9544433d0>
+
+    def test_filemeta_dataset(self):
+        """Test file meta written OK if preamble absent."""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds.preamble
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1846: AttributeError
+_____________ TestWriteNonStandard.test_preamble_filemeta_dataset ______________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa954443df0>
+
+    def test_preamble_filemeta_dataset(self):
+        """Test non-standard file meta written with preamble OK"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1864: AttributeError
+_________________ TestWriteNonStandard.test_commandset_dataset _________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e5730>
+
+    def test_commandset_dataset(self):
+        """Test written OK with command set/dataset"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds.preamble
+        del ds.file_meta
+        ds.is_little_endian = True
+        ds.is_implicit_VR = True
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1891: AttributeError
+____________ TestWriteNonStandard.test_preamble_commandset_dataset _____________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545e5b20>
+
+    def test_preamble_commandset_dataset(self):
+        """Test written OK with preamble/command set/dataset"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds.file_meta
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1918: AttributeError
+________ TestWriteNonStandard.test_preamble_commandset_filemeta_dataset ________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa95491a820>
+
+    def test_preamble_commandset_filemeta_dataset(self):
+        """Test written OK with preamble/command set/file meta/dataset"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1940: AttributeError
+____________ TestWriteNonStandard.test_commandset_filemeta_dataset _____________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa96412dee0>
+
+    def test_commandset_filemeta_dataset(self):
+        """Test written OK with command set/file meta/dataset"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds.preamble
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1960: AttributeError
+_____________________ TestWriteNonStandard.test_commandset _____________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9545d81c0>
+
+    def test_commandset(self):
+        """Test written OK with command set"""
+        ds = dcmread(ct_name)
+        del ds[:]
+        del ds.preamble
+        del ds.file_meta
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:1985: AttributeError
+________________ TestWriteNonStandard.test_commandset_filemeta _________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa95496c940>
+
+    def test_commandset_filemeta(self):
+        """Test dataset written OK with command set/file meta"""
+        ds = dcmread(ct_name)
+        preamble = ds.preamble[:]
+        del ds[:]
+        del ds.preamble
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2011: AttributeError
+________________ TestWriteNonStandard.test_preamble_commandset _________________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa954443610>
+
+    def test_preamble_commandset(self):
+        """Test written OK with preamble/command set"""
+        ds = dcmread(ct_name)
+        del ds[:]
+        del ds.file_meta
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2035: AttributeError
+____________ TestWriteNonStandard.test_preamble_commandset_filemeta ____________
+
+self = <pydicom.tests.test_filewriter.TestWriteNonStandard object at 0x7fa9544431c0>
+
+    def test_preamble_commandset_filemeta(self):
+        """Test written OK with preamble/command set/file meta"""
+        ds = dcmread(ct_name)
+        del ds[:]
+        ds.CommandGroupLength = 8
+        ds.MessageID = 1
+        ds.MoveDestination = 'SOME_SCP'
+        ds.Status = 0x0000
+>       ds.save_as(self.fp, write_like_original=True)
+E       AttributeError: 'TestWriteNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2058: AttributeError
+_______ TestWriteFileMetaInfoNonStandard.test_transfer_syntax_not_added ________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf100>
+
+    def test_transfer_syntax_not_added(self):
+        """Test that the TransferSyntaxUID isn't added if missing"""
+        ds = dcmread(no_ts)
+>       write_file_meta_info(self.fp, ds.file_meta, enforce_standard=False)
+E       AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2092: AttributeError
+______________ TestWriteFileMetaInfoNonStandard.test_bad_elements ______________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf3d0>
+
+    def test_bad_elements(self):
+        """Test that non-group 2 elements aren't written to the file meta."""
+        meta = Dataset()
+        meta.PatientID = '12345678'
+        meta.MediaStorageSOPClassUID = '1.1'
+        meta.MediaStorageSOPInstanceUID = '1.2'
+        meta.TransferSyntaxUID = '1.3'
+        meta.ImplementationClassUID = '1.4'
+        with pytest.raises(ValueError):
+>           write_file_meta_info(self.fp, meta, enforce_standard=False)
+E           AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2110: AttributeError
+____________ TestWriteFileMetaInfoNonStandard.test_missing_elements ____________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf520>
+
+    def test_missing_elements(self):
+        """Test that missing required elements doesn't raise ValueError."""
+        meta = Dataset()
+>       write_file_meta_info(self.fp, meta, enforce_standard=False)
+E       AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2115: AttributeError
+__________ TestWriteFileMetaInfoNonStandard.test_group_length_updated __________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf820>
+
+    def test_group_length_updated(self):
+        """Test that FileMetaInformationGroupLength gets updated if present."""
+        meta = Dataset()
+        meta.FileMetaInformationGroupLength = 100
+        meta.MediaStorageSOPClassUID = '1.1'
+        meta.MediaStorageSOPInstanceUID = '1.2'
+        meta.TransferSyntaxUID = '1.3'
+        meta.ImplementationClassUID = '1.4'
+>       write_file_meta_info(self.fp, meta, enforce_standard=False)
+E       AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2133: AttributeError
+___________ TestWriteFileMetaInfoNonStandard.test_filelike_position ____________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf7f0>
+
+    def test_filelike_position(self):
+        """Test that the file-like's ending position is OK."""
+        # 8 + 4 bytes MediaStorageSOPClassUID
+        # 8 + 4 bytes MediaStorageSOPInstanceUID
+        # 8 + 4 bytes TransferSyntaxUID
+        # 8 + 4 bytes ImplementationClassUID
+        # 48 bytes total
+        meta = Dataset()
+        meta.MediaStorageSOPClassUID = '1.1'
+        meta.MediaStorageSOPInstanceUID = '1.2'
+        meta.TransferSyntaxUID = '1.3'
+        meta.ImplementationClassUID = '1.4'
+>       write_file_meta_info(self.fp, meta, enforce_standard=False)
+E       AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2163: AttributeError
+_____________ TestWriteFileMetaInfoNonStandard.test_meta_unchanged _____________
+
+self = <pydicom.tests.test_filewriter.TestWriteFileMetaInfoNonStandard object at 0x7fa9541bf9a0>
+
+    def test_meta_unchanged(self):
+        """Test that the meta dataset doesn't change when writing it"""
+        # Empty
+        meta = Dataset()
+>       write_file_meta_info(self.fp, meta, enforce_standard=False)
+E       AttributeError: 'TestWriteFileMetaInfoNonStandard' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2178: AttributeError
+______________ TestWritePN.test_single_byte_multi_charset_groups _______________
+
+self = <pydicom.tests.test_filewriter.TestWritePN object at 0x7fa9541bfa60>
+
+    def test_single_byte_multi_charset_groups(self):
+        """Test component groups with different encodings"""
+        fp = DicomBytesIO()
+        fp.is_little_endian = True
+        encodings = ['latin_1', 'iso_ir_126']
+        # data element with encoded value
+        encoded = (b'Dionysios=\x1b\x2d\x46'
+                   b'\xc4\xe9\xef\xed\xf5\xf3\xe9\xef\xf2')
+        elem = DataElement(0x00100010, 'PN', encoded)
+        write_PN(fp, elem)
+        assert encoded == fp.getvalue()
+    
+        # regression test: make sure no warning is issued, e.g. the
+        # PersonName value has not saved the default encoding
+        fp = DicomBytesIO()
+        fp.is_little_endian = True
+>       with pytest.warns(None) as warnings:
+
+pydicom/tests/test_filewriter.py:2289: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = WarningsChecker(record=True), expected_warning = None, match_expr = None
+
+    def __init__(
+        self,
+        expected_warning: type[Warning] | tuple[type[Warning], ...] = Warning,
+        match_expr: str | Pattern[str] | None = None,
+        *,
+        _ispytest: bool = False,
+    ) -> None:
+        check_ispytest(_ispytest)
+        super().__init__(_ispytest=True)
+    
+        msg = "exceptions must be derived from Warning, not %s"
+        if isinstance(expected_warning, tuple):
+            for exc in expected_warning:
+                if not issubclass(exc, Warning):
+                    raise TypeError(msg % type(exc))
+            expected_warning_tup = expected_warning
+        elif isinstance(expected_warning, type) and issubclass(
+            expected_warning, Warning
+        ):
+            expected_warning_tup = (expected_warning,)
+        else:
+>           raise TypeError(msg % type(expected_warning))
+E           TypeError: exceptions must be derived from Warning, not <class 'NoneType'>
+
+/opt/miniconda3/envs/testbed/lib/python3.8/site-packages/_pytest/recwarn.py:279: TypeError
+_____________________ TestWriteText.test_invalid_encoding ______________________
+
+self = <pydicom.tests.test_filewriter.TestWriteText object at 0x7fa954447ee0>
+
+    def test_invalid_encoding(self):
+        """Test encoding text with invalid encodings"""
+        fp = DicomBytesIO()
+        fp.is_little_endian = True
+        # data element with decoded value
+        elem = DataElement(0x00081039, 'LO', u'Dionysios Διονυσιος')
+        msg = 'Failed to encode value with encodings: iso-2022-jp'
+        if 'PyPy' in python_implementation():
+            # PyPy seems to have a different implementation of
+            # replacement mode with regard to escape sequences
+            expected = b'Dionysios \x1b$B&$&I&O&M&T&R&I&O?\x1b(B '
+        else:
+            expected = b'Dionysios \x1b$B&$&I&O&M&T&R&I&O\x1b(B? '
+        with pytest.warns(UserWarning, match=msg):
+            # encode with one invalid encoding
+>           write_text(fp, elem, encodings=['iso-2022-jp'])
+
+pydicom/tests/test_filewriter.py:2420: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pydicom/filewriter.py:313: in write_text
+    val = encode_string(val, encodings)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+value = 'Dionysios Διονυσιος', encodings = ['iso-2022-jp']
+
+    def encode_string(value, encodings):
+        """Encode a unicode string `value` into :class:`bytes` using `encodings`.
+    
+        .. versionadded:: 1.2
+    
+        Parameters
+        ----------
+        value : str
+            The unicode string as presented to the user.
+        encodings : list of str
+            The encodings needed to encode the string as a list of Python
+            encodings, converted from the encodings in (0008,0005) *Specific
+            Character Set*.
+    
+        Returns
+        -------
+        bytes
+            The encoded string. If `value` could not be encoded with any of
+            the given encodings, and
+            :func:`enforce_valid_values<pydicom.config.enforce_valid_values>` is
+            ``False``, a warning is issued, and `value` is encoded using the first
+            encoding with replacement characters, resulting in data loss.
+    
+        Raises
+        ------
+        UnicodeEncodeError
+            If  :func:`enforce_valid_values<pydicom.config.enforce_valid_values>`
+            is ``True`` and `value` could not be encoded with the supplied
+            encodings.
+        """
+        for i, encoding in enumerate(encodings):
+            try:
+                encoded = _encode_string_impl(value, encoding)
+    
+                if i > 0 and encoding not in handled_encodings:
+                    escape_sequence = _get_escape_sequence_for_encoding(
+                            encoding, encoded=encoded)
+                    encoded = escape_sequence + encoded
+                if encoding in need_tail_escape_sequence_encodings:
+                    encoded += _get_escape_sequence_for_encoding(encodings[0])
+                return encoded
+            except UnicodeError:
+                continue
+        else:
+            # if we have more than one encoding, we retry encoding by splitting
+            # `value` into chunks that can be encoded with one of the encodings
+            if len(encodings) > 1:
+                try:
+                    return _encode_string_parts(value, encodings)
+                except ValueError:
+                    pass
+            # all attempts failed - raise or warn and encode with replacement
+            # characters
+            if config.enforce_valid_values:
+                # force raising a valid UnicodeEncodeError
+>               value.encode(encodings[0])
+E               UnicodeEncodeError: 'iso2022_jp' codec can't encode character '\u03c2' in position 18: illegal multibyte sequence
+
+pydicom/charset.py:499: UnicodeEncodeError
+
+During handling of the above exception, another exception occurred:
+
+self = <pydicom.tests.test_filewriter.TestWriteText object at 0x7fa954447ee0>
+
+    def test_invalid_encoding(self):
+        """Test encoding text with invalid encodings"""
+        fp = DicomBytesIO()
+        fp.is_little_endian = True
+        # data element with decoded value
+        elem = DataElement(0x00081039, 'LO', u'Dionysios Διονυσιος')
+        msg = 'Failed to encode value with encodings: iso-2022-jp'
+        if 'PyPy' in python_implementation():
+            # PyPy seems to have a different implementation of
+            # replacement mode with regard to escape sequences
+            expected = b'Dionysios \x1b$B&$&I&O&M&T&R&I&O?\x1b(B '
+        else:
+            expected = b'Dionysios \x1b$B&$&I&O&M&T&R&I&O\x1b(B? '
+        with pytest.warns(UserWarning, match=msg):
+            # encode with one invalid encoding
+            write_text(fp, elem, encodings=['iso-2022-jp'])
+>           assert expected == fp.getvalue()
+E           Failed: DID NOT WARN. No warnings of type (<class 'UserWarning'>,) were emitted.
+E            Emitted warnings: [].
+
+pydicom/tests/test_filewriter.py:2421: Failed
+______ TestWriteUndefinedLengthPixelData.test_little_endian_correct_data _______
+
+self = <pydicom.tests.test_filewriter.TestWriteUndefinedLengthPixelData object at 0x7fa9544479a0>
+
+    def test_little_endian_correct_data(self):
+        """Pixel data starting with an item tag is written."""
+>       self.fp.is_little_endian = True
+E       AttributeError: 'TestWriteUndefinedLengthPixelData' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2493: AttributeError
+________ TestWriteUndefinedLengthPixelData.test_big_endian_correct_data ________
+
+self = <pydicom.tests.test_filewriter.TestWriteUndefinedLengthPixelData object at 0x7fa9548051c0>
+
+    def test_big_endian_correct_data(self):
+        """Pixel data starting with an item tag is written."""
+>       self.fp.is_little_endian = False
+E       AttributeError: 'TestWriteUndefinedLengthPixelData' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2511: AttributeError
+_____ TestWriteUndefinedLengthPixelData.test_little_endian_incorrect_data ______
+
+self = <pydicom.tests.test_filewriter.TestWriteUndefinedLengthPixelData object at 0x7fa954805130>
+
+    def test_little_endian_incorrect_data(self):
+        """Writing pixel data not starting with an item tag raises."""
+>       self.fp.is_little_endian = True
+E       AttributeError: 'TestWriteUndefinedLengthPixelData' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2528: AttributeError
+_______ TestWriteUndefinedLengthPixelData.test_big_endian_incorrect_data _______
+
+self = <pydicom.tests.test_filewriter.TestWriteUndefinedLengthPixelData object at 0x7fa954805400>
+
+    def test_big_endian_incorrect_data(self):
+        """Writing pixel data not starting with an item tag raises."""
+>       self.fp.is_little_endian = False
+E       AttributeError: 'TestWriteUndefinedLengthPixelData' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2544: AttributeError
+_ TestWriteUndefinedLengthPixelData.test_writing_too_big_data_in_explicit_encoding _
+
+self = <pydicom.tests.test_filewriter.TestWriteUndefinedLengthPixelData object at 0x7fa9548057f0>
+
+    def test_writing_too_big_data_in_explicit_encoding(self):
+        """Data too large to be written in explicit transfer syntax."""
+>       self.fp.is_little_endian = True
+E       AttributeError: 'TestWriteUndefinedLengthPixelData' object has no attribute 'fp'
+
+pydicom/tests/test_filewriter.py:2571: AttributeError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_numbers_tag
+PASSED pydicom/tests/test_filereader.py::TestReader::test_UTF8_filename
+PASSED pydicom/tests/test_filereader.py::TestReader::test_pathlib_path_filename
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTPlan
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTDose
+PASSED pydicom/tests/test_filereader.py::TestReader::test_CT
+PASSED pydicom/tests/test_filereader.py::TestReader::test_CT_PixelData
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_force
+PASSED pydicom/tests/test_filereader.py::TestReader::test_RTStruct
+PASSED pydicom/tests/test_filereader.py::TestReader::test_dir
+PASSED pydicom/tests/test_filereader.py::TestReader::test_MR
+PASSED pydicom/tests/test_filereader.py::TestReader::test_deflate
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_pixels_read
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_specific_tags_with_unknown_length_tag
+PASSED pydicom/tests/test_filereader.py::TestReader::test_tag_with_unknown_length_tag_too_short
+PASSED pydicom/tests/test_filereader.py::TestReader::test_private_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_nested_private_SQ
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_meta_group_length
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_transfer_syntax_in_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_little_endian_no_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_explicit_VR_big_endian_no_meta
+PASSED pydicom/tests/test_filereader.py::TestReader::test_planar_config
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_explicit_vr
+PASSED pydicom/tests/test_filereader.py::TestReader::test_correct_ambiguous_vr_compressed
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_preamble_file_meta_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_preamble_command_group_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_group_length_wrong
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_command_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_preamble_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_meta_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_commandset_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_no_dataset
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_file
+PASSED pydicom/tests/test_filereader.py::TestReader::test_empty_specific_character_set
+PASSED pydicom/tests/test_filereader.py::TestReader::test_dcmread_does_not_raise
+PASSED pydicom/tests/test_filereader.py::TestReader::test_lut_descriptor
+PASSED pydicom/tests/test_filereader.py::TestIncorrectVR::test_seq_item_looks_like_explicit_VR
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x41_0]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[@A-0x40 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[[A-0x5b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[`A-0x60 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[{A-0x7b 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\xffA-0xff 0x41]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[A\x00-0x41 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Z\x00-0x5a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[a\x00-0x61 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[z\x00-0x7a 0x00]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00A-0x00 0x41_1]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00Z-0x00 0x5a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00a-0x00 0x61]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[\x00z-0x00 0x7a]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AA-AA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[AZ-AZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZA-ZA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[ZZ-ZZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Aa-Aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Az-Az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aA-aA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aZ-aZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[aa-aa]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[az-az]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Za-Za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[Zz-Zz]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zA-zA]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zZ-zZ]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[za-za]
+PASSED pydicom/tests/test_filereader.py::TestUnknownVR::test_fail_decode_msg[zz-zz]
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_zipped_deferred
+PASSED pydicom/tests/test_filereader.py::TestDeferredRead::test_filelike_deferred
+PASSED pydicom/tests/test_filereader.py::TestReadTruncatedFile::testReadFileWithMissingPixelData
+PASSED pydicom/tests/test_filereader.py::TestReadTruncatedFile::testReadFileWithMissingPixelDataArray
+PASSED pydicom/tests/test_filereader.py::TestFileLike::test_read_file_given_file_object
+PASSED pydicom/tests/test_filereader.py::TestFileLike::test_read_file_given_file_like_object
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_explicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_little_endian_implicit
+PASSED pydicom/tests/test_filereader.py::TestDataElementGenerator::test_big_endian_explicit
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path
+PASSED pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like
+PASSED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_ffff_ffff
+PASSED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_ffff_ffff
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_empty_LO
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DA
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DA
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_TM
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_TM
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_DT
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_multi_DT
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_ascii_vr_with_padding
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OD_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_OL_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UC_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UR_explicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_UN_implicit_little
+PASSED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_write_unknown_vr_raises
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_representation_vm_one
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_representation_vm_three
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_pixel_data
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_waveform_bits_allocated
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_lut_descriptor
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_overlay
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_sequence
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_write_new_ambiguous
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_explicit_using_attribute
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_explicit_using_index
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_implicit_using_attribute
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVR::test_ambiguous_element_in_sequence_implicit_using_index
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_not_ambiguous
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_not_ambiguous_raw_data_element
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_correct_ambiguous_data_element
+PASSED pydicom/tests/test_filewriter.py::TestCorrectAmbiguousVRElement::test_correct_ambiguous_raw_data_element
+PASSED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_little_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_preamble_default
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_preamble_custom
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_no_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_none_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_bad_preamble
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_prefix
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_prefix_none
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_ds_changed
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raw_elements_preserved_implicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raw_elements_preserved_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_implicit_to_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_dataset
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_dataset_with_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_implicit_to_explicit_vr_using_destination
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_explicit_to_implicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_big_to_little_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_little_to_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_changed_character_set
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_private_tag_vr_from_implicit_data
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_convert_rgb_from_implicit_to_explicit_vr
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_not_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_transfer_syntax_raises
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_media_storage_sop_class_uid_added
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_write_no_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_raise_no_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_add_file_meta
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_standard
+PASSED pydicom/tests/test_filewriter.py::TestWriteToStandard::test_commandset_no_written
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_bad_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_missing_elements
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_group_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_group_length_updated
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_version
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_implementation_version_name_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_implementation_class_uid_length
+PASSED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoToStandard::test_filelike_position
+PASSED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_read_write_identical
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_empty_value
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_list
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_singleton
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_exception
+PASSED pydicom/tests/test_filewriter.py::TestWriteNumbers::test_write_big_endian
+PASSED pydicom/tests/test_filewriter.py::TestWritePN::test_no_encoding
+PASSED pydicom/tests/test_filewriter.py::TestWritePN::test_single_byte_multi_charset_values
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_no_encoding
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_encode_mixed_charsets_text
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_byte_multi_charset_text_multivalue
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding_enforce_standard
+PASSED pydicom/tests/test_filewriter.py::TestWriteText::test_single_value_with_delimiters
+PASSED pydicom/tests/test_filewriter.py::TestWriteDT::test_format_dt
+PASSED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_to_gzip
+SKIPPED [1] pydicom/tests/test_filereader.py:1022: No public elements with VR of SV
+FAILED pydicom/tests/test_filereader.py::TestReader::test_long_specific_char_set
+FAILED pydicom/tests/test_filereader.py::TestReader::test_file_meta_dataset_implicit_vr
+FAILED pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used
+FAILED pydicom/tests/test_filereader.py::TestIncorrectVR::test_implicit_vr_expected_explicit_used_strict
+FAILED pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used
+FAILED pydicom/tests/test_filereader.py::TestIncorrectVR::test_explicit_vr_expected_implicit_used_strict
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OD_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OL_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UC_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UR_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_AE - ...
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_OV_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_SV_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_implicit_little
+FAILED pydicom/tests/test_filereader.py::TestReadDataElement::test_read_UV_explicit_little
+FAILED pydicom/tests/test_filereader.py::TestDeferredRead::test_time_check - ...
+FAILED pydicom/tests/test_filereader.py::TestDeferredRead::test_file_exists
+FAILED pydicom/tests/test_filereader.py::TestDeferredRead::test_values_identical
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testRTPlan - Attribut...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testRTDose - Attribut...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testCT - AttributeErr...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testMR - AttributeErr...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testUnicode - Attribu...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testMultiPN - Attribu...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testJPEG2000 - Attrib...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::test_pathlib_path_filename
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testListItemWriteBack
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::testwrite_short_uid
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_no_ts - At...
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_double_filemeta
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_removes_grouplength
+FAILED pydicom/tests/test_filewriter.py::TestWriteFile::test_write_empty_sequence
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTPlan
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testRTDose
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testCT - A...
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMR - A...
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testUnicode
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testMultiPN
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testJPEG2000
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_pathlib_path_filename
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testListItemWriteBack
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::testwrite_short_uid
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_no_ts
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_double_filemeta
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_removes_grouplength
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_write_empty_sequence
+FAILED pydicom/tests/test_filewriter.py::TestScratchWriteDateTime::test_multivalue_DA
+FAILED pydicom/tests/test_filewriter.py::TestWriteDataElement::test_empty_AT
+FAILED pydicom/tests/test_filewriter.py::TestWriteAmbiguousVR::test_write_explicit_vr_raises
+FAILED pydicom/tests/test_filewriter.py::TestScratchWrite::testImpl_LE_deflen_write
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_default
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_custom
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_no_preamble
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_ds_unchanged
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_file_meta_unchanged
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_filemeta_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_filemeta_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta_dataset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_commandset_filemeta
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset
+FAILED pydicom/tests/test_filewriter.py::TestWriteNonStandard::test_preamble_commandset_filemeta
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_transfer_syntax_not_added
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_bad_elements
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_missing_elements
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_group_length_updated
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_filelike_position
+FAILED pydicom/tests/test_filewriter.py::TestWriteFileMetaInfoNonStandard::test_meta_unchanged
+FAILED pydicom/tests/test_filewriter.py::TestWritePN::test_single_byte_multi_charset_groups
+FAILED pydicom/tests/test_filewriter.py::TestWriteText::test_invalid_encoding
+FAILED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_correct_data
+FAILED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_correct_data
+FAILED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_little_endian_incorrect_data
+FAILED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_big_endian_incorrect_data
+FAILED pydicom/tests/test_filewriter.py::TestWriteUndefinedLengthPixelData::test_writing_too_big_data_in_explicit_encoding
+================== 85 failed, 174 passed, 1 skipped in 2.01s ===================
+>>>>> Test Exit Code: 1
++ SWEBENCH_TEST_EXIT_CODE=1
++ : '>>>>> End Test Output'
++ echo '>>>>> Test Exit Code: 1'
++ git checkout 00c248441ffb8b7d46c6d855b723e696a8f5aada pydicom/tests/test_filereader.py pydicom/tests/test_fileutil.py pydicom/tests/test_filewriter.py
+error: pathspec 'pydicom/tests/test_fileutil.py' did not match any file(s) known to git

@@ -1,0 +1,21 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/swebench_entry.py",
+    "--dataset_name",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_grade/20261130T224351-eac0ea7f/grading_dataset.json",
+    "--predictions_path",
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_grade/20261130T224351-eac0ea7f/predictions.jsonl",
+    "--max_workers",
+    "1",
+    "--run_id",
+    "20261130T224351-eac0ea7f",
+    "--instance_ids",
+    "marshmallow-code__marshmallow-1359"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_grade/20261130T224351-eac0ea7f",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_grade/20261130T224351-eac0ea7f/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/benchmark_grade/20261130T224351-eac0ea7f/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 45.52246666700012
+}

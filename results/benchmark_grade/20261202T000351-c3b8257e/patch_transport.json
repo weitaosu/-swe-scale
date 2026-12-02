@@ -1,0 +1,12 @@
+{
+  "instance_id": "sqlfluff__sqlfluff-2907",
+  "changed": false,
+  "crlf_pairs_normalized": 0,
+  "final_newline_added": false,
+  "original_sha256": "e1d72a82a026ecbb198c24c89088c253488600d2162d9514cfdb6880f61b71ff",
+  "submitted_sha256": "e1d72a82a026ecbb198c24c89088c253488600d2162d9514cfdb6880f61b71ff",
+  "original_characters": 2008,
+  "submitted_characters": 2008,
+  "scope": "Patch transport framing only; no hunk counts, paths or line contents repaired",
+  "saved_prediction_unchanged": true
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "20261202T005334-47c02d29",
+  "stage": "cloud_benchmark_grade",
+  "started_at": "2026-12-02T00:53:34.759074+00:00",
+  "status": "passed",
+  "config": {
+    "command": "grade",
+    "suite": "development20",
+    "state": "results/partial_eval_tool_guide_v2_7b",
+    "adapter": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "instance_id": "pydicom__pydicom-938",
+    "max_tasks": 1,
+    "base_url": "http://127.0.0.1:8615/v1"
+  },
+  "config_sha256": "043fd2ecd5737cc00a132bfbe1fbf851f30b358e824187292d4aaa2e8c8caf4b",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]",
+  "platform": "Linux-5.15.153.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "executable": "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+  "argv": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/scripts/cloud_benchmark.py",
+    "grade",
+    "--suite",
+    "development20",
+    "--state",
+    "results/partial_eval_tool_guide_v2_7b",
+    "--adapter",
+    "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1",
+    "--instance-id",
+    "pydicom__pydicom-938"
+  ],
+  "project_root": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "pid": 202947,
+  "parent_pid": 157961,
+  "condition_id": null,
+  "source_snapshot_sha256": "49a799828ee92a1d84984117ef9feaf37b111dab489dd9ebf19288472b2aed23",
+  "source_snapshot_timestamp_policy": "Out-of-range filesystem mtimes are clamped to ZIP-supported dates; file contents are unchanged.",
+  "ended_at": "2026-12-02T00:54:36.295003+00:00",
+  "elapsed_seconds": 60.67555129500033
+}

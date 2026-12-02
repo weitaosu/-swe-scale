@@ -1,0 +1,2 @@
+{"time": "2026-11-30T22:12:42.121655+00:00", "event": "run_started", "config": {"command": "calibrate", "prepared": "results/benchmark_local_3b_checkout_prompt_v1/development/tasks/pylint-dev__astroid-1741/prepared.json", "baseline": "results/partial_control/20261130T220516-388fc89c/observed.json"}}
+{"time": "2026-11-30T22:12:42.254881+00:00", "event": "run_finished", "status": "passed", "error": null}

@@ -1,0 +1,42 @@
+{
+  "base_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+  "base_image_id": "sha256:1d78eff1b8b9bf3e909fbe36005826d8ae5f62f273a27e41da546acc5a78c423",
+  "base_repo_digests": [
+    "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417@sha256:4dffd322cbc377cea8da3b7bb13d377fa1353dea6d636a4e27bbbd9904623e36"
+  ],
+  "parent_image": "swebench/sweb.eval.x86_64.pyvista_1776_pyvista-4417:latest",
+  "parent_image_id": "sha256:1d78eff1b8b9bf3e909fbe36005826d8ae5f62f273a27e41da546acc5a78c423",
+  "image": "cs6158/pyvista__pyvista-4417-vtk-9.2.6",
+  "image_id": "sha256:15164e319c9b0e2fcf36aab2edb24be98d7b49a2c4eb1567faa553edc5e93daa",
+  "dependency_pins": {
+    "vtk": "9.2.6"
+  },
+  "versions_before": {
+    "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "7.4.4",
+      "numpy": "1.25.2",
+      "vtk": "9.4.2"
+    }
+  },
+  "versions_after": {
+    "python": "3.9.21 (main, Dec 11 2024, 16:24:11) \n[GCC 11.2.0]",
+    "filesystem_encoding": "utf-8",
+    "packages": {
+      "pytest": "7.4.4",
+      "numpy": "1.25.2",
+      "vtk": "9.2.6"
+    }
+  },
+  "reason": "Historical task dependency compatibility; testbed pins: vtk==9.2.6",
+  "scope": "Dependency-only image layer; task source, tests and scoring unchanged",
+  "status": "gold_and_blank_controls_passed",
+  "failed_control": "results/benchmark_gold_control/20261130T223912-6e0b5bb6",
+  "run": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/task_environment_repair/20261130T230728-2914d28b",
+  "controls": {
+    "gold": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230738-0e610942/grade_validation.json",
+    "blank": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/grade/20261130T230824-3dc9965b/grade_validation.json",
+    "blank_note": "Official harness short-circuits empty predictions; this checks denominator/empty handling, not an executed test-negative control."
+  }
+}

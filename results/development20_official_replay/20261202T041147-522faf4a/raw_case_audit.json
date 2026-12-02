@@ -1,0 +1,518 @@
+{
+  "results/partial_control/20261130T220446-be738e21/logs/evaluation/20261130T220446-be738e21/untouched/pvlib__pvlib-python-807/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "5d3c475f18fcac6e060e7aabc3f1b86471cdf19a597edc548d08293717d056c2",
+    "statuses": {
+      "COLLECTION_ERROR": 12
+    }
+  },
+  "results/benchmark_gold_control/20261130T183604-55bdecdf/logs/evaluation/20261130T183604-55bdecdf/gold-control/pvlib__pvlib-python-807/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "6a5af1de4c5710549398108b1807f5074cb37bbd903ac6195a165d5a5a6b04d3",
+    "statuses": {
+      "PASSED": 12
+    }
+  },
+  "results/partial_control/20261130T220447-e222f0db/logs/evaluation/20261130T220447-e222f0db/untouched/pydicom__pydicom-1048/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "8541e0bbacbdac81dbb084407cc473c38e3edd814922ff33cb78b6c8d7c863d1",
+    "statuses": {
+      "COLLECTION_ERROR": 3
+    }
+  },
+  "results/benchmark_gold_control/20261130T180726-15609797/logs/evaluation/20261130T180726-15609797/gold-control/pydicom__pydicom-1048/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "747d6afbd31323babc7e5601c2f2aa315d36e49b94f71e053af7786fdd449a93",
+    "statuses": {
+      "PASSED": 3
+    }
+  },
+  "results/partial_control/20261130T220517-008c140e/logs/evaluation/20261130T220517-008c140e/untouched/sqlfluff__sqlfluff-2907/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "f525490b8343fee027b01c4c4842f556e1fb3ca9dde15b9601a8b9f6170f63c1",
+    "statuses": {
+      "PASSED": 55,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T183755-c5d0b86e/logs/evaluation/20261130T183755-c5d0b86e/gold-control/sqlfluff__sqlfluff-2907/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "d7c0826b58f7c5a450caf1dc92fc8f0176003af1a46ffc300645ea676ae14a1d",
+    "statuses": {
+      "PASSED": 56
+    }
+  },
+  "results/partial_control/20261130T220516-388fc89c/logs/evaluation/20261130T220516-388fc89c/untouched/pylint-dev__astroid-1741/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "ebfa94871f9ffa86f3a140f262e621450b432be4c280809f3d33e8742d2a905e",
+    "statuses": {
+      "COLLECTION_ERROR": 14
+    }
+  },
+  "results/benchmark_gold_control/20261130T183939-d271b918/logs/evaluation/20261130T183939-d271b918/gold-control/pylint-dev__astroid-1741/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "6a242b5d94e4e67c346899e86da79f30853059c02e00ddff1f0c5b662144ed91",
+    "statuses": {
+      "PASSED": 14
+    }
+  },
+  "results/partial_control/20261130T220446-e5a1aaa6/logs/evaluation/20261130T220446-e5a1aaa6/untouched/pvlib__pvlib-python-1048/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "15440f54b82e201e573fc88fca0bc1cded3c6ac19938857bcc1988170679b616",
+    "statuses": {
+      "COLLECTION_ERROR": 5
+    }
+  },
+  "results/benchmark_gold_control/20261130T184123-9aecb9c9/logs/evaluation/20261130T184123-9aecb9c9/gold-control/pvlib__pvlib-python-1048/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "24f054e82a62a50136189d78ac2f549ddea7978d391ca64fdfc6b22ca9a3deec",
+    "statuses": {
+      "PASSED": 5
+    }
+  },
+  "results/partial_control/20261130T221330-958e3d85/logs/evaluation/20261130T221330-958e3d85/untouched/marshmallow-code__marshmallow-1359/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "77decfc6d57664b8ed15867b988840e9278a8bdea4de662ef6a0140fc723b469",
+    "statuses": {
+      "PASSED": 76,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T220552-8871b913/logs/evaluation/20261130T220552-8871b913/gold-control/marshmallow-code__marshmallow-1359/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "fb580abec6ccf81d860afd5cfd92bf3c33f5b716adada07606048268a43e1e7f",
+    "statuses": {
+      "PASSED": 77
+    }
+  },
+  "results/partial_control/20261130T221642-81c894d3/logs/evaluation/20261130T221642-81c894d3/untouched/marshmallow-code__marshmallow-1229/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "9ba9f1d945c626b643a8b3b4873d9d4ca1b804427e1f42bc7f69005a925b812a",
+    "statuses": {
+      "PASSED": 61,
+      "FAILED": 8
+    }
+  },
+  "results/benchmark_gold_control/20261130T221045-33f6d407/logs/evaluation/20261130T221045-33f6d407/gold-control/marshmallow-code__marshmallow-1229/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "fa395650547d15475569ca7037a89fb7e6602e3847bb351fa2f64457625cf488",
+    "statuses": {
+      "PASSED": 69
+    }
+  },
+  "results/partial_control/20261130T230849-3be0abff/logs/evaluation/20261130T230849-3be0abff/untouched/pvlib__pvlib-python-1782/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "1258a07ef74b5c4cc481657c06f5efe916aa994ff25ececabe11e675d61bad06",
+    "statuses": {
+      "PASSED": 32,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T224431-a295abc3/logs/evaluation/20261130T224431-a295abc3/gold-control/pvlib__pvlib-python-1782/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "46768f3ac1dd85b202722334c1a597e0225be46698d2fa97b00e3f49e1775f20",
+    "statuses": {
+      "PASSED": 33
+    }
+  },
+  "results/partial_control/20261130T230936-9b2623fd/logs/evaluation/20261130T230936-9b2623fd/untouched/pvlib__pvlib-python-1739/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "4b9c4106e6846ac698103f761fd6d16dd18b72deb7a7cbc4ef19b0216ccd4578",
+    "statuses": {
+      "PASSED": 14,
+      "FAILED": 5
+    }
+  },
+  "results/benchmark_gold_control/20261130T225050-22f91c5e/logs/evaluation/20261130T225050-22f91c5e/gold-control/pvlib__pvlib-python-1739/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "6be502b879d1cca0314674c5802e010dd656820b700e251627c67d62555a720a",
+    "statuses": {
+      "PASSED": 19
+    }
+  },
+  "results/partial_control/20261130T231034-0e095cf3/logs/evaluation/20261130T231034-0e095cf3/untouched/pydicom__pydicom-811/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "39820379de2808b2fd98cb97e949707a35a3b0a2149aa7f29b1eb7b24257ee2d",
+    "statuses": {
+      "PASSED": 86,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T225733-6311c1c3/logs/evaluation/20261130T225733-6311c1c3/gold-control/pydicom__pydicom-811/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "b1b3f8dd80338ba61bffbe01556619e50232b46fe8b8536fcb87b35bf93201df",
+    "statuses": {
+      "PASSED": 87
+    }
+  },
+  "results/partial_control/20261130T224848-78a026b1/logs/evaluation/20261130T224848-78a026b1/untouched/pydicom__pydicom-1033/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "60b9375d945b554679e18a5e7d320fe5b32f18ba82afe36c9d3d40c0d54c19ae",
+    "statuses": {
+      "PASSED": 18,
+      "FAILED": 3
+    }
+  },
+  "results/benchmark_gold_control/20261130T221838-039c3096/logs/evaluation/20261130T221838-039c3096/gold-control/pydicom__pydicom-1033/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "a2f14beb8de88203a5017ff4c72a51493bdba0de6fe9274c928429d03ec18dc6",
+    "statuses": {
+      "PASSED": 21
+    }
+  },
+  "results/partial_control/20261130T235450-83ed9093/logs/evaluation/20261130T235450-83ed9093/untouched/pydicom__pydicom-938/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "443a16ed83bb834974d9b920cd56485d0b514c1a67b901da450abb60c3d787c1",
+    "statuses": {
+      "PASSED": 33,
+      "FAILED": 4
+    }
+  },
+  "results/benchmark_gold_control/20261130T232849-1398db79/logs/evaluation/20261130T232849-1398db79/gold-control/pydicom__pydicom-938/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "c4716f28ee833e8966caada222539203e46d27eab64fa7700a5fcbbf8776f846",
+    "statuses": {
+      "PASSED": 37
+    }
+  },
+  "results/partial_control/20261130T224929-fdbc4cae/logs/evaluation/20261130T224929-fdbc4cae/untouched/pylint-dev__astroid-1903/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "eedb514cb88ce3dc0f9908f68c76ccd0ff5208d03aa6d553eded177ef13675bf",
+    "statuses": {
+      "PASSED": 10,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T222847-b9608ebd/logs/evaluation/20261130T222847-b9608ebd/gold-control/pylint-dev__astroid-1903/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "b864372a271156c20190f43dad158327c663bcead5cfd99d59e427166332b5e1",
+    "statuses": {
+      "PASSED": 11
+    }
+  },
+  "results/partial_control/20261130T224929-e1b6807c/logs/evaluation/20261130T224929-e1b6807c/untouched/pylint-dev__astroid-983/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "522df22a132e5340202bff43b07d36edfbe3bffee7528ba36f9b3da711d45264",
+    "statuses": {
+      "PASSED": 441,
+      "FAILED": 3
+    }
+  },
+  "results/benchmark_gold_control/20261130T223328-360b17d7/logs/evaluation/20261130T223328-360b17d7/gold-control/pylint-dev__astroid-983/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "b5a4a9edcd4248c73ba70969bc8fbf81a244c53da624596abf9d15b19963da8f",
+    "statuses": {
+      "PASSED": 444
+    }
+  },
+  "results/partial_control/20261130T235526-2036c778/logs/evaluation/20261130T235526-2036c778/untouched/pyvista__pyvista-4417/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "81999a61b881bee0378be583e14d062b87c3e8f98e855aa34a84a5e6a615be85",
+    "statuses": {
+      "PASSED": 49,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T230900-5fa99d87/logs/evaluation/20261130T230900-5fa99d87/gold-control/pyvista__pyvista-4417/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "8f312c9be4ca5c32c7e91dfc291a30c2ec81552db7ce51aebad249ee708e2282",
+    "statuses": {
+      "PASSED": 50
+    }
+  },
+  "results/partial_control/20261130T235607-2f89754f/logs/evaluation/20261130T235607-2f89754f/untouched/pyvista__pyvista-4406/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "7bd03088476a20a3ce34e5660170edb307a5c40a2daba2d93c7c731cc8843ae7",
+    "statuses": {
+      "PASSED": 6,
+      "FAILED": 2
+    }
+  },
+  "results/benchmark_gold_control/20261130T231533-d0d481a5/logs/evaluation/20261130T231533-d0d481a5/gold-control/pyvista__pyvista-4406/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "82326cea83339bb438ae44deda2d20a3d25af3fd86f9751d8f95f3764d92d2d3",
+    "statuses": {
+      "PASSED": 8
+    }
+  },
+  "results/partial_control/20261130T235645-342081bc/logs/evaluation/20261130T235645-342081bc/untouched/pyvista__pyvista-4329/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "fe17f24dd826b0ffd7a90e17bbef5730583700ae83e565141a1bb5248acf3282",
+    "statuses": {
+      "PASSED": 195,
+      "FAILED": 3
+    }
+  },
+  "results/benchmark_gold_control/20261130T232133-c7bfc11a/logs/evaluation/20261130T232133-c7bfc11a/gold-control/pyvista__pyvista-4329/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "3635d10d88b9c554cc7091533c1526eba92b1ec69c1373691f4f015806b6cad0",
+    "statuses": {
+      "PASSED": 198
+    }
+  },
+  "results/partial_control/20261130T235724-46ce5421/logs/evaluation/20261130T235724-46ce5421/untouched/sqlfluff__sqlfluff-4151/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "ff5f236e7de5782c0da8e828e838aeae899714bd53b50c44bb548af383130835",
+    "statuses": {
+      "PASSED": 126,
+      "FAILED": 1
+    }
+  },
+  "results/benchmark_gold_control/20261130T233324-ae2ffce8/logs/evaluation/20261130T233324-ae2ffce8/gold-control/sqlfluff__sqlfluff-4151/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "2fedf10c16ea4ef4022b7d98f621e85a2ed890906e7eb995cba30a43c96903d8",
+    "statuses": {
+      "PASSED": 127
+    }
+  },
+  "results/partial_control/20261130T235814-0291b8d6/logs/evaluation/20261130T235814-0291b8d6/untouched/sqlfluff__sqlfluff-2625/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "7e0d1840b97064659a80a31cf19aea688d2653a2f1290e883c09f36381b5ac67",
+    "statuses": {
+      "PASSED": 90,
+      "FAILED": 5
+    }
+  },
+  "results/benchmark_gold_control/20261130T233826-2fa2e17c/logs/evaluation/20261130T233826-2fa2e17c/gold-control/sqlfluff__sqlfluff-2625/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "74f27fce42f639f07b371330bde95e32926f4c98667d9465cae6fbf6828744df",
+    "statuses": {
+      "PASSED": 95
+    }
+  },
+  "results/partial_control/20261130T235908-ba567ef2/logs/evaluation/20261130T235908-ba567ef2/untouched/sqlfluff__sqlfluff-4997/test_output.txt": {
+    "kind": "untouched",
+    "cases_sha256": "1caca977f377ce26cd8902973c2b9e4353b7981b4e77477f72e8b5ca3b2b9cba",
+    "statuses": {
+      "PASSED": 30,
+      "FAILED": 6
+    }
+  },
+  "results/benchmark_gold_control/20261130T234315-8a562c0a/logs/evaluation/20261130T234315-8a562c0a/gold-control/sqlfluff__sqlfluff-4997/test_output.txt": {
+    "kind": "gold",
+    "cases_sha256": "5eefa48e443c6d8165fff9d8fd1cf5f34f2ae08a2d0a2121afbc05fa0576c971",
+    "statuses": {
+      "PASSED": 36
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "4c3bad799f64ce7da59811f17097369c2e749c4c46de09cd25647fbfd5f82ecb",
+    "statuses": {
+      "FAILED": 12
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ebfa94871f9ffa86f3a140f262e621450b432be4c280809f3d33e8742d2a905e",
+    "statuses": {
+      "COLLECTION_ERROR": 14
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1048/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "15440f54b82e201e573fc88fca0bc1cded3c6ac19938857bcc1988170679b616",
+    "statuses": {
+      "COLLECTION_ERROR": 5
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1782/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "1258a07ef74b5c4cc481657c06f5efe916aa994ff25ececabe11e675d61bad06",
+    "statuses": {
+      "PASSED": 32,
+      "FAILED": 1
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pvlib__pvlib-python-1739/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "4b9c4106e6846ac698103f761fd6d16dd18b72deb7a7cbc4ef19b0216ccd4578",
+    "statuses": {
+      "PASSED": 14,
+      "FAILED": 5
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/1.5B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-1.5B-Instruct-lora/pyvista__pyvista-4329/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "fe17f24dd826b0ffd7a90e17bbef5730583700ae83e565141a1bb5248acf3282",
+    "statuses": {
+      "PASSED": 195,
+      "FAILED": 3
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "4c3bad799f64ce7da59811f17097369c2e749c4c46de09cd25647fbfd5f82ecb",
+    "statuses": {
+      "FAILED": 12
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "f525490b8343fee027b01c4c4842f556e1fb3ca9dde15b9601a8b9f6170f63c1",
+    "statuses": {
+      "PASSED": 55,
+      "FAILED": 1
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ebfa94871f9ffa86f3a140f262e621450b432be4c280809f3d33e8742d2a905e",
+    "statuses": {
+      "COLLECTION_ERROR": 14
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-811/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "b1b3f8dd80338ba61bffbe01556619e50232b46fe8b8536fcb87b35bf93201df",
+    "statuses": {
+      "PASSED": 87
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-1033/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "60b9375d945b554679e18a5e7d320fe5b32f18ba82afe36c9d3d40c0d54c19ae",
+    "statuses": {
+      "PASSED": 18,
+      "FAILED": 3
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pydicom__pydicom-938/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "443a16ed83bb834974d9b920cd56485d0b514c1a67b901da450abb60c3d787c1",
+    "statuses": {
+      "PASSED": 33,
+      "FAILED": 4
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pylint-dev__astroid-983/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "66208e907c19f86c8fa64b65f55234709df457e862a9ef7a53250401a13d1651",
+    "statuses": {
+      "PASSED": 414,
+      "FAILED": 30
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/pyvista__pyvista-4406/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "7bd03088476a20a3ce34e5660170edb307a5c40a2daba2d93c7c731cc8843ae7",
+    "statuses": {
+      "PASSED": 6,
+      "FAILED": 2
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-4151/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ff5f236e7de5782c0da8e828e838aeae899714bd53b50c44bb548af383130835",
+    "statuses": {
+      "PASSED": 126,
+      "FAILED": 1
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/3B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-3B-Instruct-lora/sqlfluff__sqlfluff-2625/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "7e0d1840b97064659a80a31cf19aea688d2653a2f1290e883c09f36381b5ac67",
+    "statuses": {
+      "PASSED": 90,
+      "FAILED": 5
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-807/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "1c5c37cea8b74de62bd5df137978f38d4b48a1a0051fd32dcec965febecc1b23",
+    "statuses": {
+      "NOT_OBSERVED": 12
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-1048/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "8541e0bbacbdac81dbb084407cc473c38e3edd814922ff33cb78b6c8d7c863d1",
+    "statuses": {
+      "COLLECTION_ERROR": 3
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/sqlfluff__sqlfluff-2907/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "f525490b8343fee027b01c4c4842f556e1fb3ca9dde15b9601a8b9f6170f63c1",
+    "statuses": {
+      "PASSED": 55,
+      "FAILED": 1
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-1741/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ebfa94871f9ffa86f3a140f262e621450b432be4c280809f3d33e8742d2a905e",
+    "statuses": {
+      "COLLECTION_ERROR": 14
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/marshmallow-code__marshmallow-1359/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "2f578a681073eebee29d276a0911ddd162fcbfcd6696ff3616ba4bc3851cb29e",
+    "statuses": {
+      "PASSED": 71,
+      "FAILED": 6
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-1782/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ce364e34003cc5a99c8daea86f25b08d4ba23f29bc869b3024990053cd20a900",
+    "statuses": {
+      "NOT_OBSERVED": 33
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pvlib__pvlib-python-1739/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "4b9c4106e6846ac698103f761fd6d16dd18b72deb7a7cbc4ef19b0216ccd4578",
+    "statuses": {
+      "PASSED": 14,
+      "FAILED": 5
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-811/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "39820379de2808b2fd98cb97e949707a35a3b0a2149aa7f29b1eb7b24257ee2d",
+    "statuses": {
+      "PASSED": 86,
+      "FAILED": 1
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pydicom__pydicom-938/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "443a16ed83bb834974d9b920cd56485d0b514c1a67b901da450abb60c3d787c1",
+    "statuses": {
+      "PASSED": 33,
+      "FAILED": 4
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-1903/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "b864372a271156c20190f43dad158327c663bcead5cfd99d59e427166332b5e1",
+    "statuses": {
+      "PASSED": 11
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pylint-dev__astroid-983/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "a4eca354728debfc59cd9df3be77c5c84a555de5287d1d42c8ec34bcb2c4c32c",
+    "statuses": {
+      "PASSED": 440,
+      "FAILED": 4
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/pyvista__pyvista-4417/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "ae0d7b1e30a9c388dbd2d76def553b742b0270edeae6f5aeef33c33709e256ea",
+    "statuses": {
+      "NOT_OBSERVED": 50
+    }
+  },
+  "results/development20_official_replay/20261202T041147-522faf4a/7B-adapter/logs/evaluation/20261202T041147-522faf4a/cs6158-Qwen2.5-Coder-7B-Instruct-lora/sqlfluff__sqlfluff-2625/test_output.txt": {
+    "kind": "prediction",
+    "cases_sha256": "7e0d1840b97064659a80a31cf19aea688d2653a2f1290e883c09f36381b5ac67",
+    "statuses": {
+      "PASSED": 90,
+      "FAILED": 5
+    }
+  }
+}

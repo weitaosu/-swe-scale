@@ -1,0 +1,32 @@
+{
+  "instance_id": "pvlib__pvlib-python-807",
+  "condition": "base",
+  "status": "graded",
+  "prediction": {
+    "instance_id": "pvlib__pvlib-python-807",
+    "model_name_or_path": "cs6158-Qwen2.5-Coder-1.5B-Instruct-base",
+    "model_patch": ""
+  },
+  "predictions_file": "results/benchmark_agent/20261130T184449-5eda4573/predictions.jsonl",
+  "agent_error": "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00",
+  "agent_run": "results/benchmark_agent/20261130T184449-5eda4573",
+  "prepared_image_identity": {
+    "passed": true,
+    "instance_id": "pvlib__pvlib-python-807",
+    "base_image": "cs6158/pvlib-python-807:numpy-1.26.4",
+    "runtime_image": "cs6158/runtime:oh_v0.13.1_9gwl2n4p6cfl3edz_y766p9z6jyxsud5c",
+    "runtime_image_id": "sha256:e8e4a2d655d0d927ea727e4002c47ec35abb03755736d0a572bdc51860b80272",
+    "tool_execution": "view/edit/test/patch passed",
+    "workspace_directory_view": "starting-symlink listing passed",
+    "checkout_validation": "Initial export tree equals frozen tree; full diff contains only the control edit",
+    "base_image_id": "sha256:fb16b68ae7c9bdd8df81eb1cf51393a52adb1fd5dd200720bb44553da96ea39c",
+    "base_repo_digests": [],
+    "gold_control": "results/benchmark_gold_control/20261130T183604-55bdecdf",
+    "gold_passed": true,
+    "blank_control": "results/benchmark_blank_control/20261130T183645-e8606ca1",
+    "new_image_ids": [],
+    "runtime_run": "results/benchmark_runtime_prepare/20261130T183714-39b6d455"
+  },
+  "resolved": false,
+  "grader": "results/benchmark_grade/20261130T193500-a2735587"
+}

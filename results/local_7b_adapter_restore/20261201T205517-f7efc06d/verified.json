@@ -1,0 +1,8 @@
+{
+  "files": {
+    "adapter_config.json": "25da06ceb3bf7fbc1700231c584c645785a1d6a679f005b3f644b6ec66821aa0",
+    "adapter_model.safetensors": "d569190773a1a634a4434caec333ff005979a11d6cb47e4e4c0a71b5c10e5394",
+    "experiment.json": "42e3166187f1d0639304b67b1bf7b34e69b77ff898afc24eb8c3fc32c011fbd6"
+  },
+  "directory": "checkpoints/cloud/qwen-7b-32k-2gpu-step-resume-v1"
+}

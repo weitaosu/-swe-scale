@@ -1,0 +1,13 @@
+{
+  "args": [
+    "/mnt/c/Users/weita/Desktop/SE in AI/proj/.envs/eval/bin/python",
+    "scripts/run_development20.py",
+    "--size",
+    "15b"
+  ],
+  "cwd": "/mnt/c/Users/weita/Desktop/SE in AI/proj",
+  "stdout_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_full_15b/20261130T231945-e6a0f63c/command-001.stdout.log",
+  "stderr_path": "/mnt/c/Users/weita/Desktop/SE in AI/proj/results/development20_full_15b/20261130T231945-e6a0f63c/command-001.stderr.log",
+  "returncode": 0,
+  "elapsed_seconds": 4255.197038050002
+}

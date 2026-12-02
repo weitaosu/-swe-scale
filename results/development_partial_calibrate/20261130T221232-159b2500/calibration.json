@@ -1,0 +1,17 @@
+{
+  "rubric": "development-repair-v1",
+  "rubric_hash": "7282d36164879bcb2a43e4e2245410bb046d5f2a1c138d0ec292509a22f6dd6c",
+  "instance_id": "pydicom__pydicom-1048",
+  "image": "sha256:11bd32e87d634d94419f888c1b5111204843073377576a627f074b9445cdd764",
+  "targets": {
+    "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_non_pathlike_is_returned_unaltered": "COLLECTION_ERROR",
+    "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_pathlib_path": "COLLECTION_ERROR",
+    "pydicom/tests/test_fileutil.py::TestPathFromPathLike::test_path_like": "COLLECTION_ERROR"
+  },
+  "maintained": [],
+  "baseline": "results/partial_control/20261130T220447-e222f0db/observed.json",
+  "gold_log": "results/benchmark_gold_control/20261130T180726-15609797/logs/evaluation/20261130T180726-15609797/gold-control/pydicom__pydicom-1048/test_output.txt",
+  "gold_control": "results/benchmark_gold_control/20261130T180726-15609797",
+  "declared_targets": 258,
+  "declared_regression_checks": 0
+}

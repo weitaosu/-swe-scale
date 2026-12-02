@@ -1,0 +1,19 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..ec44cba3
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,12 @@
++import subprocess
++
++# Simulate the command mentioned in the PR description
++command = ['sqlfluff', 'lint', '--format', 'github-annotation', '--annotation-level', 'failure', '--nofail']
++
++try:
++    # Run the command
++    result = subprocess.run(command, capture_output=True, text=True)
++    print("Output:")
++    print(result.stdout)
++except Exception as e:
++    print(f"Error occurred: {e}")
+\ No newline at end of file

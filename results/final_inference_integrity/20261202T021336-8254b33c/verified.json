@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "episodes": 120,
+  "unique_tasks": 20,
+  "server_checks": {
+    "http_responses": 1701,
+    "model_requests": 1636,
+    "servers": 5
+  },
+  "agent_stops": {
+    "Agent got stuck in a loop": 99,
+    "Agent reached maximum iteration in headless mode. Current iteration: 30.00, max iteration: 30.00": 16,
+    "no agent error": 5
+  },
+  "coverage": "results/development20_matrix/20261202T021358-b6158265/coverage.json",
+  "no_new_inference": true,
+  "results_identical": true
+}

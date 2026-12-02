@@ -1,0 +1,24 @@
+diff --git a/reproduce_error.py b/reproduce_error.py
+new file mode 100644
+index 00000000..ab270bca
+--- /dev/null
++++ b/reproduce_error.py
+@@ -0,0 +1,14 @@
++import os
++from subprocess import run
++
++# Define the target directory and file
++target = 'reproduce_error.sql'
++os.system(f'touch {target}')
++
++# Run the sqlfluff fix command with the --disable_progress_bar flag
++result = run(['sqlfluff', 'fix', target, '--dialect', 'ansi', '--disable_progress_bar', '--force'], capture_output=True, text=True)
++
++# Print the output and error
++print("Output:", result.stdout)
++print("Error:", result.stderr)
++print("Exit Code:", result.returncode)
+\ No newline at end of file
+diff --git a/reproduce_error.sql b/reproduce_error.sql
+new file mode 100644
+index 00000000..e69de29b

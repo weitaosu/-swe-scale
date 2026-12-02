@@ -1,0 +1,2 @@
+{"time": "2026-12-01T22:02:25.871061+00:00", "event": "run_started", "config": {"command": "grade", "suite": "development20", "state": "results/partial_eval_tool_guide_v2_3b", "adapter": "checkpoints/cloud/qwen-3b-32k-1gpu-step-resume-v1", "instance_id": "marshmallow-code__marshmallow-1359", "max_tasks": 1, "base_url": "http://127.0.0.1:8615/v1"}}
+{"time": "2026-12-01T22:03:09.982775+00:00", "event": "run_finished", "status": "passed", "error": null}

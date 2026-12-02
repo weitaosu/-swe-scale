@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "repository": "swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907",
+      "status": 401,
+      "error": "{\"errors\":[{\"code\":\"UNAUTHORIZED\",\"message\":\"authentication required\",\"detail\":[{\"Type\":\"repository\",\"Class\":\"\",\"Name\":\"swebench/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907\",\"Action\":\"pull\"}]}]}\n"
+    },
+    {
+      "repository": "swebench/sweb.eval.x86_64.sqlfluff__sqlfluff-2907",
+      "status": 401,
+      "error": "{\"errors\":[{\"code\":\"UNAUTHORIZED\",\"message\":\"authentication required\",\"detail\":[{\"Type\":\"repository\",\"Class\":\"\",\"Name\":\"swebench/sweb.eval.x86_64.sqlfluff__sqlfluff-2907\",\"Action\":\"pull\"}]}]}\n"
+    },
+    {
+      "repository": "xingyaoww/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907",
+      "status": 401,
+      "error": "{\"errors\":[{\"code\":\"UNAUTHORIZED\",\"message\":\"authentication required\",\"detail\":[{\"Type\":\"repository\",\"Class\":\"\",\"Name\":\"xingyaoww/sweb.eval.x86_64.sqlfluff_1776_sqlfluff-2907\",\"Action\":\"pull\"}]}]}\n"
+    },
+    {
+      "repository": "xingyaoww/sweb.eval.x86_64.sqlfluff__sqlfluff-2907",
+      "status": 401,
+      "error": "{\"errors\":[{\"code\":\"UNAUTHORIZED\",\"message\":\"authentication required\",\"detail\":[{\"Type\":\"repository\",\"Class\":\"\",\"Name\":\"xingyaoww/sweb.eval.x86_64.sqlfluff__sqlfluff-2907\",\"Action\":\"pull\"}]}]}\n"
+    }
+  ],
+  "scope": "Anonymous manifest metadata only; no image layers downloaded"
+}
